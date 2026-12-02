@@ -226,3 +226,29 @@ body #main .butterfly-flap-journey .butterfly-relation-layers path{stroke:#627a6
 body #main .butterfly-flap-journey .butterfly-relation-layers path.is-revealed{opacity:.7}
 body #main .butterfly-flap-journey .butterfly-relation-layers path.is-current{stroke:var(--relation-accent,#76506d);stroke-width:1.8;opacity:1;filter:none}
 @media(prefers-reduced-motion:reduce){body #main .butterfly-flap-journey .butterfly-relation-layers path{transition:none}}
+/* Entrada caminada: el avance depende del scroll, sin reproducción automática. */
+body #main #entrada-hilos.larva-walking-entry{height:190svh;background:#d9e2c8}
+body #main #entrada-hilos.larva-walking-entry .entrance-scene{position:sticky;top:90px;height:calc(100svh - 110px);padding:10px 0;box-sizing:border-box;justify-content:center}
+body #main #entrada-hilos.larva-walking-entry figure{height:min(67svh,650px);width:100vw;flex:none;overflow:hidden}
+body #main #entrada-hilos.larva-walking-entry .entrance-silk,body #main #entrada-hilos.larva-walking-entry .entrance-chrysalis{display:none!important}
+body #main #entrada-hilos.larva-walking-entry .larva-walk-art{width:100%;height:100%;position:absolute;inset:0;overflow:visible}
+body #main #entrada-hilos.larva-walking-entry .entrance-caption{font-size:clamp(1rem,2vw,1.3rem);margin:0}
+@media(max-width:800px){body #main #entrada-hilos.larva-walking-entry{height:165svh}body #main #entrada-hilos.larva-walking-entry .entrance-scene{top:110px;height:calc(100svh - 130px)}body #main #entrada-hilos.larva-walking-entry figure{height:52svh;width:100vw}body #main #entrada-hilos.larva-walking-entry .larva-walk-art{width:160%;max-width:none;left:-30%}}
+@media(prefers-reduced-motion:reduce){body #main #entrada-hilos.larva-walking-entry{height:auto}body #main #entrada-hilos.larva-walking-entry .entrance-scene{position:relative;top:auto;height:auto;padding:25px 0}}
+body.no-motion #main #entrada-hilos.larva-walking-entry{height:auto}body.no-motion #main #entrada-hilos.larva-walking-entry .entrance-scene{position:relative;top:auto;height:auto;padding:25px 0}
+
+/* La escena retiene la mariposa mientras el avance completa las seis palabras. */
+body #main #mariposa .butterfly-flap-journey{height:260svh}
+body #main #mariposa .butterfly-flap-journey .butterfly-layer-scene{position:sticky;top:90px;height:calc(100svh - 110px)}
+.activity-interaction-icon{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;width:1.6em;height:1.6em;vertical-align:middle;margin-right:.45em;color:inherit;pointer-events:none}
+.activity-interaction-icon svg{display:block;width:100%;height:100%}
+.activity-interaction-cue{display:flex;align-items:center;gap:8px;color:#603c54;font-size:1rem;line-height:1.6;font-weight:600;margin:0 0 20px}
+body #main .butterfly-layer-scene .butterfly-invitation h3{font-size:clamp(1.35rem,2.2vw,1.75rem)!important;line-height:1.35;margin:0 0 10px;display:block}
+body #main .butterfly-layer-scene .butterfly-invitation p:not(.butterfly-layer-status){font-size:1.05rem!important;line-height:1.65!important;max-width:850px}
+body #main .butterfly-layer-scene #butterfly-visual .ink-canvas{height:min(58svh,580px)}
+body #main .river-scroll-map .activity-interaction-icon{display:none}
+body #main .design-question-controls .activity-interaction-icon{width:.8em;height:.8em;margin-right:1px}
+@media(max-width:800px){body #main #mariposa .butterfly-flap-journey{height:240svh}body #main #mariposa .butterfly-flap-journey .butterfly-layer-scene{top:110px;height:calc(100svh - 205px)}body #main .butterfly-layer-scene .butterfly-invitation h3{font-size:1.1rem!important;line-height:1.3;margin:0 0 6px}body #main .butterfly-layer-scene .butterfly-invitation p:not(.butterfly-layer-status){font-size:.9rem!important;line-height:1.45!important}body #main .butterfly-layer-scene #butterfly-visual .ink-canvas{height:min(27svh,250px);min-height:170px}.activity-interaction-cue{font-size:.9rem}.activity-interaction-icon{width:1.4em;height:1.4em}}
+@media(prefers-reduced-motion:reduce),(max-height:650px){body #main #mariposa .butterfly-flap-journey{height:auto}body #main #mariposa .butterfly-flap-journey .butterfly-layer-scene{position:relative;top:auto;height:auto}}
+
+@media(max-width:800px){body #main .butterfly-layer-scene #butterfly-visual .ink-node:last-child{max-width:145px}body #main .butterfly-layer-scene #butterfly-visual .ink-node:last-child dt{font-size:.64rem;white-space:nowrap}}

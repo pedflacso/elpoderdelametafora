@@ -10,6 +10,6 @@ Las pruebas `mariposa-audiovisual.cjs` y `colores-vinculos.cjs` verifican reprod
 
 Después de la introducción, la mariposa mantiene su tamaño protagónico. En cada vuelta del video aparece una de las seis partes con su hilo fino hacia el ala correspondiente. Las palabras y sus hilos quedan visibles al avanzar. No se usan resplandores ni trazos gruesos. La secuencia sigue el tiempo real del video y se detiene al pausarlo o salir de la escena.
 
-Los cuatro controles permiten explorar las relaciones: al elegir uno se muestran las seis partes y se destacan dos hilos finos con el color de la relación. Con movimiento reducido, las seis partes aparecen desde el inicio. Ya no se reserva una escena larga para activar cuatro capas con el scroll.
+Los cuatro controles permiten explorar las relaciones: al elegir uno se muestran las seis partes y se destacan dos hilos finos con el color de la relación. Con movimiento reducido, las seis partes aparecen desde el inicio. La escena permanece fija durante el tramo de aparición. El scroll asegura la revelación de las seis partes antes del 80 % del avance para que no se abandone incompleta, aunque se baje más rápido que el aleteo. No se bloquea ni se captura la rueda.
 
 La prueba `mariposa-aleteo.cjs` verifica palabra e hilo por ciclo, pausa de la secuencia, seis partes, trazo fino, selección y ausencia de errores en escritorio y móvil. Sustituye la prueba de capas por scroll.

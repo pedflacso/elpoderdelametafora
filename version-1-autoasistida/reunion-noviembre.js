@@ -203,5 +203,33 @@
  new MutationObserver(syncSelection).observe(interaction.querySelector('.connection-buttons'),{attributes:true,subtree:true,attributeFilter:['aria-pressed']});
  video.addEventListener('timeupdate',()=>{const time=video.currentTime;if(time<previousTime-.3)revealedThisFlap=false;if(!video.paused&&!revealedThisFlap&&time>=.55){revealedThisFlap=true;if(count<6){count++;render();}}previousTime=time;});
  reduced.addEventListener('change',()=>{if(reduced.matches){count=6;render();}});if(reduced.matches||document.body.classList.contains('no-motion'))count=6;
- addEventListener('resize',geometry);addEventListener('scroll',geometry,{passive:true});render();
+ function followScroll(){geometry();if(reduced.matches)return;const rect=interaction.getBoundingClientRect(),travel=interaction.offsetHeight-scene.offsetHeight;if(travel<=0)return;const progress=Math.max(0,Math.min(1,(110-rect.top)/travel));const minimum=Math.min(6,Math.floor(progress/.8*6));if(minimum>count){count=minimum;render();}}
+ addEventListener('resize',followScroll);addEventListener('scroll',followScroll,{passive:true});render();
+})();
+
+/* Entrada: caminar con el scroll por una hoja de papel y grafismos. */
+(()=>{
+ const root=document.getElementById('entrada-hilos'),figure=root?.querySelector('figure');if(!figure)return;
+ root.classList.add('larva-walking-entry');root.setAttribute('aria-label','Entrada al recorrido: una larva camina por una hoja');figure.setAttribute('aria-label','Una larva de trazos finos avanza por una hoja al desplazarse hacia abajo.');
+ const ns='http://www.w3.org/2000/svg',art=document.createElementNS(ns,'svg');art.classList.add('larva-walk-art');art.setAttribute('viewBox','0 0 1200 650');art.setAttribute('preserveAspectRatio','xMidYMid meet');art.setAttribute('aria-hidden','true');
+ art.innerHTML='<defs><linearGradient id="walking-leaf-paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c4d1ad"/><stop offset=".55" stop-color="#dce3c4"/><stop offset="1" stop-color="#b5c6a2"/></linearGradient></defs><g class="walking-landscape"><path d="M-190 475Q170 220 650 275T1530 330Q1130 640 600 585T-190 475Z" fill="url(#walking-leaf-paper)" stroke="#8a9b76" stroke-width="1.3"/><path d="M-210 481Q560 350 1530 330" fill="none" stroke="#718765" stroke-width="2"/><g class="walking-leaf-veins" fill="none" stroke="#8c9c7a" stroke-width="1.1"></g><path d="M-180 490Q530 365 1520 340" fill="none" stroke="#f1efdb" stroke-width="1" opacity=".8"/></g><g class="walking-larva" fill="none" stroke="#424b3d" stroke-width="1.3" stroke-linecap="round"><g class="walking-body"></g><path class="walking-antenna" d="M269-62q28-34 50-22m-44 27q35-13 54-2"/><path class="walking-belly" d="M5 2Q140 17 274-6" opacity=".4"/></g>';
+ const landscape=art.querySelector('.walking-landscape'),veins=art.querySelector('.walking-leaf-veins'),larva=art.querySelector('.walking-larva'),body=art.querySelector('.walking-body');
+ for(let i=0;i<12;i++){const x=-70+i*140,y=442-(x+70)*.066;veins.insertAdjacentHTML('beforeend',`<path d="M${x} ${y} Q${x+55} ${y-65} ${x+100} ${y-135}M${x+18} ${y}Q${x+60} ${y+70} ${x+130} ${y+127}" opacity="${.38+i%3*.1}"/>`);}
+ const segments=[];for(let i=0;i<9;i++){const g=document.createElementNS(ns,'g');g.innerHTML=`<ellipse cx="${i*31}" cy="-35" rx="${i===8?26:28}" ry="${i===8?34:36}"/><path d="M${i*31-8}-68q-29 24-12 51t40 1" opacity=".33"/><path d="M${i*31-5}0q-5 10-13 11" opacity=".65"/>`;body.append(g);segments.push(g);}figure.append(art);
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)');let queued=false;
+ function update(){queued=false;const r=root.getBoundingClientRect(),still=reduced.matches||document.body.classList.contains('no-motion'),p=still?.55:Math.max(0,Math.min(1,(115-r.top)/Math.max(1,root.offsetHeight-innerHeight+115)));root.dataset.walkProgress=p.toFixed(3);const wave=p*Math.PI*16,x=-100+p*980,y=438-x*.066;landscape.setAttribute('transform',`translate(${-p*170} ${p*8})`);larva.setAttribute('transform',`translate(${x-p*170} ${y+p*8}) rotate(-4)`);segments.forEach((segment,i)=>{const lift=still?0:Math.max(0,Math.sin(wave-i*.46))*15;segment.setAttribute('transform',`translate(${still?0:Math.sin(wave-i*.46)*3} ${-lift})`);});root.querySelector('.entrance-caption').textContent=p<.8?'Un recorrido empieza a tomar forma':'Larva · Las partes están disponibles.';}
+ function schedule(){if(!queued){queued=true;requestAnimationFrame(update);}}
+ addEventListener('scroll',schedule,{passive:true});addEventListener('resize',schedule);reduced.addEventListener('change',schedule);new MutationObserver(schedule).observe(document.body,{attributes:true,attributeFilter:['class']});update();
+})();
+
+/* Una señal común para reconocer las actividades interactivas del recorrido. */
+(()=>{
+ const icon=()=>{const span=document.createElement('span');span.className='activity-interaction-icon';span.setAttribute('aria-hidden','true');span.innerHTML='<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m8 8 5 20 4-8 8-4Z"/><path d="M7 2v3M2 7h3m0-3 2 2m6-3-2 3"/></svg>';return span;};
+ function mount(){document.querySelectorAll('[data-connection],[data-case-open],[data-meta-step],.design-question-controls button,[data-river-component-prev],[data-river-component-next],.river-scroll-map [data-river-stop],.river-scroll-stop details>summary').forEach(el=>{if(el.querySelector(':scope>.activity-interaction-icon'))return;el.prepend(icon());el.classList.add('activity-interaction-control');});
+ const title=document.getElementById('butterfly-invitation-title');if(title&&!title.querySelector('.activity-interaction-icon'))title.prepend(icon());
+ const hints=[['.river-scroll-journey>header','Explorá el río: avanzá con el scroll o elegí una parada del mapa.'],['.case-scenario-gateway','Explorá el caso: entrá al escenario para investigar.'],['.river-carousel-scene','Explorá los componentes con el scroll o las flechas.']];
+ hints.forEach(([selector,text])=>{const host=document.querySelector(selector);if(!host||host.querySelector(':scope>.activity-interaction-cue'))return;const cue=document.createElement('p');cue.className='activity-interaction-cue';cue.append(icon(),document.createTextNode(text));host.prepend(cue);});
+ const invitation=document.querySelector('.butterfly-invitation>p');if(invitation&&!invitation.dataset.activityHint){invitation.dataset.activityHint='true';invitation.textContent='Cada aleteo suma una palabra y su hilo. Hacé clic en una relación para explorar su explicación.';}
+ }
+ mount();new MutationObserver(mount).observe(document.getElementById('main'),{childList:true,subtree:true});
 })();
