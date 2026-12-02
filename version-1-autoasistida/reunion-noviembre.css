@@ -166,3 +166,14 @@ body #main #tu-objeto .proposal-relations-disclosure>summary{padding:22px;font-s
 body #main #tu-objeto .proposal-relations-disclosure .proposal-relation-graphic{border:0;background:transparent;padding:10px 22px 26px;margin:0;box-shadow:none}
 body #main #tu-objeto .proposal-relations-disclosure .proposal-relation-graphic>h3{display:none}
 .proposal-pdf-download{margin-top:30px}
+/* El mapa audiovisual mantiene su proporción: los puntos siguen el cauce. */
+body #main .river-scroll-map .audiovisual-river-map{aspect-ratio:1080/2064;min-height:0;width:min(100%,calc((100svh - 230px)*.5233));margin:20px auto 10px;overflow:hidden;background:#ead7a4}
+.audiovisual-river-landscape,.audiovisual-river-trace{position:absolute;inset:0;width:100%;height:100%;border-radius:inherit;pointer-events:none}
+.audiovisual-river-trace{z-index:1}.audiovisual-river-trace path{fill:none;stroke:#76506d;stroke-width:10;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:calc(1 - var(--river-trace,.02));opacity:.8;transition:stroke-dashoffset .7s ease}
+body #main .audiovisual-river-map .expedition-stop{transform:translate(-50%,-50%);z-index:2;min-width:44px;min-height:44px;justify-content:center}
+body #main .audiovisual-river-map .stop-label{display:none}body #main .audiovisual-river-map .stop-pin{width:32px;height:32px}
+body #main .audiovisual-river-map .stop-0{left:19%;top:20%}body #main .audiovisual-river-map .stop-1{left:36%;top:29%}body #main .audiovisual-river-map .stop-2{left:55%;top:40%}body #main .audiovisual-river-map .stop-3{left:73%;top:74%}
+.audiovisual-river-current{text-align:center;min-height:2em;font-weight:600;color:#603c54;font-size:.9rem}
+body #main .river-scroll-stop .audiovisual-river-detail{display:block;width:100%;height:auto;max-height:none;object-fit:contain;background:transparent}
+@media(max-width:800px){body #main .river-scroll-map .audiovisual-river-map{width:min(100%,290px)}.audiovisual-river-current{margin-bottom:24px}}
+@media(prefers-reduced-motion:reduce){.audiovisual-river-trace path{transition:none}}
