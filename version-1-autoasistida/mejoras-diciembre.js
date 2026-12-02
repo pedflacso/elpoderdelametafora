@@ -59,3 +59,21 @@
  function resize(){allCards.forEach((c,i)=>{c.style.setProperty('--stack-order',String(i));c.classList.toggle('stack-card-tall',c.scrollHeight>innerHeight-235);});schedule();}
  addEventListener('scroll',schedule,{passive:true});addEventListener('resize',resize);new ResizeObserver(resize).observe(root);resize();
 })();
+
+/* Capas de ancho completo: dibujo y lectura alternan dentro de una misma pantalla. */
+(()=>{
+ const root=document.getElementById('crisalida');if(!root)return;root.classList.add('concept-full-width-layers');
+ const cards=[...root.querySelectorAll('.concept-stack-card')],names=C.components.map(item=>item.name);
+ cards.forEach((card,i)=>{
+  card.classList.add('concept-full-layer');card.dataset.layerSide=i%2?'right':'left';
+  const copy=document.createElement('div');copy.className='concept-layer-copy';const label=card.querySelector('.concept-stack-label'),heading=card.querySelector('.concept-stack-title'),body=card.querySelector('.concept-stack-body');copy.append(label,heading,body);
+  const drawing=document.createElement('figure');drawing.className='concept-layer-art';drawing.setAttribute('aria-hidden','true');
+  const phase=Number(card.dataset.stackPhase),image=document.createElement('img');image.src=C.inkArt[phase===0?'larva':'crisalida'].src;image.alt='';image.className='concept-layer-organism';
+  const ns='http://www.w3.org/2000/svg',threads=document.createElementNS(ns,'svg');threads.setAttribute('viewBox','0 0 600 450');threads.setAttribute('preserveAspectRatio','none');threads.classList.add('concept-layer-threads');
+  names.forEach((name,n)=>{const right=n%2===1,y=[80,225,365][Math.floor(n/2)],path=document.createElementNS(ns,'path');path.setAttribute('d',`M${right?510:90} ${y} Q${right?410:190} ${y} ${right?365:235} ${180+n*16}`);threads.append(path);const word=document.createElement('span');word.className='concept-layer-part part-'+n;word.textContent=name;drawing.append(word);});drawing.prepend(image,threads);
+  const reading=card.querySelector('.concept-stack-drawing-reading');reading.classList.add('concept-layer-caption');card.prepend(drawing,copy);
+ });
+ let queued=false;const reduced=matchMedia('(prefers-reduced-motion:reduce)');
+ function update(){queued=false;cards.forEach(card=>{const r=card.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;const progress=Math.max(-1,Math.min(1,(innerHeight*.55-r.top)/Math.max(1,r.height))),direction=card.dataset.layerSide==='left'?1:-1;card.style.setProperty('--layer-shift',reduced.matches?'0px':(progress*direction*18).toFixed(2)+'px');card.style.setProperty('--copy-shift',reduced.matches?'0px':(-progress*direction*5).toFixed(2)+'px');});}
+ function schedule(){if(!queued){queued=true;requestAnimationFrame(update);}}addEventListener('scroll',schedule,{passive:true});addEventListener('resize',schedule);reduced.addEventListener('change',schedule);update();
+})();

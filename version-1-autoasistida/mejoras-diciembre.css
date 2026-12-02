@@ -107,3 +107,30 @@ body #main #crisalida .concept-stack-body p.small{font-size:.88rem!important;lin
 @media(max-width:800px){body #main #crisalida .concept-stack-card.concept-reading-plate{top:calc(170px + var(--phase-card-index,0)*2px)}}
 body #main #crisalida .concept-stack-card.stack-card-tall{top:auto}
 @media(prefers-reduced-motion:reduce),(max-height:650px){body #main #crisalida .concept-stack-card.concept-reading-plate{top:auto}}
+/* Se elimina la columna fija: cada tarjetón es una capa de todo el ancho. */
+body #main #crisalida.concept-full-width-layers>.story-grid{display:block!important;width:100%;max-width:none;grid-template-columns:none!important}
+body #main #crisalida.concept-full-width-layers #concept-visual{display:none!important}
+body #main #crisalida.concept-full-width-layers>.story-grid>div{width:100%;max-width:none;min-width:0}
+body #main #crisalida.concept-full-width-layers .concept-visible-sequence{width:100%;max-width:none;min-width:0}
+body #main #crisalida.concept-full-width-layers .concept-sequence-heading{max-width:none;width:100%;min-height:145px;padding-left:35px}
+body #main #crisalida.concept-full-width-layers .concept-stack-card.concept-reading-plate{width:100%;max-width:none;min-height:60svh;padding:38px 40px 30px;transform:none!important;margin-bottom:30svh!important;overflow:clip;border-radius:5px 26px 8px 20px}
+.concept-layer-copy{position:relative;z-index:2;width:57%;min-width:0;transform:translateX(var(--copy-shift,0px))}
+.concept-full-layer[data-layer-side="left"] .concept-layer-copy{margin-right:auto}
+.concept-full-layer[data-layer-side="right"] .concept-layer-copy{margin-left:auto}
+.concept-layer-art{position:absolute;z-index:1;top:4%;bottom:17%;width:47%;margin:0;transform:translateX(var(--layer-shift,0px));pointer-events:none}
+.concept-full-layer[data-layer-side="left"] .concept-layer-art{right:1%}
+.concept-full-layer[data-layer-side="right"] .concept-layer-art{left:1%}
+.concept-layer-organism{position:absolute;left:19%;top:13%;width:62%;height:72%;object-fit:contain;opacity:.78}
+.concept-full-layer[data-stack-phase="0"] .concept-layer-organism{left:12%;width:76%;top:22%;height:52%}
+.concept-layer-threads{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:#657d64;stroke-width:1.2;opacity:.65}
+.concept-layer-part{position:absolute;z-index:1;display:block;padding:5px 8px;background:#faf7edc9;color:#315b4f;font-size:.72rem;line-height:1.4;max-width:140px;border-radius:1px 7px 2px 5px}
+.concept-layer-part:nth-of-type(odd){left:0}.concept-layer-part:nth-of-type(even){right:0}
+.concept-layer-part.part-0,.concept-layer-part.part-1{top:13%}.concept-layer-part.part-2,.concept-layer-part.part-3{top:46%}.concept-layer-part.part-4,.concept-layer-part.part-5{top:79%}
+body #main #crisalida.concept-full-width-layers .concept-layer-caption{display:block;position:relative;z-index:2;max-width:100%;margin:28px 0 0;padding:18px 0 0;border-top:1px solid #617b5b40;font-size:.9rem;line-height:1.7;color:#3e5949;clear:both}
+body #main #crisalida.concept-full-width-layers .concept-stack-body p,body #main #crisalida.concept-full-width-layers .concept-stack-body .concept-text-plate{font-size:1.05rem!important;line-height:1.85!important}
+body #main #crisalida.concept-full-width-layers .concept-stack-title{font-size:clamp(1.5rem,2.4vw,2rem);line-height:1.35;max-width:640px}
+body #main #crisalida.concept-full-width-layers .optional-borges-reference{max-width:100%}
+@media(max-width:800px){body #main #crisalida.concept-full-width-layers .concept-stack-card.concept-reading-plate{min-height:0;padding:25px 23px 22px;margin-bottom:23svh!important}.concept-layer-art{position:relative;inset:auto!important;width:100%;height:150px;margin:0 0 18px;transform:none}.concept-layer-copy{width:100%;transform:none}.concept-layer-part{font-size:.6rem;padding:3px 5px;max-width:110px}.concept-layer-organism{top:2%;height:94%;width:40%;left:30%}.concept-full-layer[data-stack-phase="0"] .concept-layer-organism{top:14%;height:70%;width:68%;left:16%}body #main #crisalida.concept-full-width-layers .concept-stack-title{font-size:1.4rem}body #main #crisalida.concept-full-width-layers .concept-stack-body p,body #main #crisalida.concept-full-width-layers .concept-stack-body .concept-text-plate{font-size:1rem!important;line-height:1.75!important}.concept-full-layer[data-layer-side="right"] .concept-layer-art{transform:translateX(3px)}body #main #crisalida.concept-full-width-layers .concept-layer-caption{font-size:.83rem;line-height:1.65;margin-top:22px;padding-top:16px}}
+@media(prefers-reduced-motion:reduce),(max-height:650px){.concept-layer-copy,.concept-layer-art{transform:none!important}body #main #crisalida.concept-full-width-layers .concept-stack-card.concept-reading-plate{position:relative!important;top:auto;margin-bottom:30px!important}}
+@media(min-width:801px){.concept-layer-copy{width:52%}.concept-layer-art{width:42%;top:8%;bottom:23%}}
+@media(min-width:801px){.concept-full-layer[data-layer-side="left"] .concept-layer-art{right:3%}.concept-full-layer[data-layer-side="right"] .concept-layer-art{left:3%}}

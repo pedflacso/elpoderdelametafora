@@ -23,6 +23,15 @@ Se aplica el documento entregado por el equipo el 2 de diciembre, junto con el e
 
 Nombrar, Relacionar y Diseñar conservan su estructura y sus textos. Se organizan en tarjetones sucesivos que quedan fijos y se superponen dentro de cada etapa. Nombrar usa rosa/lila, Relacionar verde azulado y Diseñar ocre. Las tarjetas largas mantienen lectura normal para que no se corte contenido; con movimiento reducido todas mantienen lectura normal.
 
-La ilustración original de larva/crisálida permanece junto a la lectura y cambia de énfasis según la etapa. Un dibujo de planificación y la leyenda «Qué cuenta el dibujo» explican la capa de sentido de la tarjeta actual. La leyenda se muestra junto a la ilustración en escritorio y dentro del tarjetón en móvil.
+La ilustración original de larva/crisálida forma parte de cada capa, con sus seis etiquetas e hilos finos. La leyenda explica qué añade el dibujo a la tarjeta actual.
 
 La expedición permanece dentro de Diseñar, fuera del apilado, a su ancho completo. La prueba `crisalida-tarjetones.cjs` verifica superposición, colores, integridad de los textos, correspondencia con el dibujo, movimiento reducido y conservación del río.
+
+
+## Capas de ancho completo
+
+Se elimina la división fija entre ilustración y lectura. Cada tarjetón ocupa el ancho de contenido del sitio e integra dibujo, texto y leyenda en un fondo común. La ubicación de texto y dibujo alterna de izquierda a derecha y un desplazamiento suave acompaña el scroll. Las capas siguen superponiéndose dentro de cada etapa, con los colores rosa/lila, verde azulado y ocre.
+
+En móvil, la composición se ordena verticalmente dentro de la misma capa para mantener la lectura; las tarjetas largas y la preferencia de movimiento reducido conservan desplazamiento normal. La expedición permanece dentro de Diseñar, fuera del apilado, a ancho completo.
+
+`crisalida-ancho-completo.cjs` verifica el ancho real de todas las capas, alternancia, separación entre dibujo y texto, las seis partes, integridad del contenido y conservación del río en escritorio y móvil.
