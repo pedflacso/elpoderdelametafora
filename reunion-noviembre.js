@@ -179,10 +179,9 @@
  const root=document.getElementById('butterfly-visual'),canvas=root?.querySelector('.ink-canvas');if(!canvas)return;
  root.classList.add('has-audiovisual-butterfly');
  const video=document.createElement('video');video.className='audiovisual-butterfly';video.src='videos/mariposa-verde.mp4';video.poster='imagenes/mariposa-animacion-poster.webp';video.muted=true;video.loop=true;video.playsInline=true;video.preload='metadata';video.setAttribute('aria-hidden','true');video.setAttribute('tabindex','-1');canvas.prepend(video);
- const button=document.createElement('button');button.type='button';button.className='butterfly-motion-toggle secondary';root.append(button);
  const reduced=matchMedia('(prefers-reduced-motion: reduce)');let paused=reduced.matches||document.body.classList.contains('no-motion'),visible=false;
- function sync(){button.textContent=paused?'Reproducir animación':'Pausar animación';button.setAttribute('aria-label',button.textContent+' de la mariposa');if(visible&&!paused&&!document.hidden)video.play().catch(()=>{paused=true;button.textContent='Reproducir animación';button.setAttribute('aria-label','Reproducir animación de la mariposa');});else video.pause();}
- button.addEventListener('click',()=>{paused=!paused;sync();});reduced.addEventListener('change',()=>{paused=reduced.matches;sync();});document.addEventListener('visibilitychange',sync);
+ function sync(){if(visible&&!paused&&!document.hidden)video.play().catch(()=>{paused=true;});else video.pause();}
+ reduced.addEventListener('change',()=>{paused=reduced.matches;sync();});document.addEventListener('visibilitychange',sync);
  new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;sync();},{threshold:.15}).observe(root);sync();
 })();
 
