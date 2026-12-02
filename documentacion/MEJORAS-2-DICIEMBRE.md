@@ -18,3 +18,11 @@ Se aplica el documento entregado por el equipo el 2 de diciembre, junto con el e
 `eclosion-podcast.cjs`: recorrido, escenario Moodle/actividad, guía en Unidad 1, audios manuales y notas persistentes en escritorio, tableta y móvil con movimiento reducido.
 
 `grafico-propuesta.cjs`: cierre centrado en la metáfora, relaciones desplegables y descarga única de PDF en escritorio y móvil.
+
+## Tarjetones por etapa
+
+Nombrar, Relacionar y Diseñar conservan su estructura y sus textos. Se organizan en tarjetones sucesivos que quedan fijos y se superponen dentro de cada etapa. Nombrar usa rosa/lila, Relacionar verde azulado y Diseñar ocre. Las tarjetas largas mantienen lectura normal para que no se corte contenido; con movimiento reducido todas mantienen lectura normal.
+
+La ilustración original de larva/crisálida permanece junto a la lectura y cambia de énfasis según la etapa. Un dibujo de planificación y la leyenda «Qué cuenta el dibujo» explican la capa de sentido de la tarjeta actual. La leyenda se muestra junto a la ilustración en escritorio y dentro del tarjetón en móvil.
+
+La expedición permanece dentro de Diseñar, fuera del apilado, a su ancho completo. La prueba `crisalida-tarjetones.cjs` verifica superposición, colores, integridad de los textos, correspondencia con el dibujo, movimiento reducido y conservación del río.
