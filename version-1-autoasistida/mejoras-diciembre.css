@@ -1,35 +1,3 @@
-/* Crisálida: tres momentos con jerarquía y dibujos de planificación. */
-body #main #crisalida>.concept-legacy-navigation,body #main #crisalida>.concept-detail-archive{display:none!important}
-.concept-scroll-carousel{height:250svh;margin:35px 0 45px;position:relative}
-.concept-carousel-scene{position:sticky;top:100px;min-height:0;height:calc(100svh - 125px);box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;padding:20px 0}
-.concept-carousel-scene>.eyebrow{text-align:center;margin:0 0 20px}
-.concept-carousel-layout{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:36px;align-items:center;min-width:0}
-.concept-planning-art{position:relative;height:min(54svh,510px);min-height:270px}
-.concept-planner{position:absolute;inset:0 0 18%;background:url('imagenes/scrap/escenas-educativas.png') var(--concept-planner-x,0%) 0/300% 200% no-repeat;transition:background-position .6s ease}
-.concept-metamorphosis{position:absolute;bottom:0;left:15%;width:70%;height:34%;isolation:isolate}
-.concept-metamorphosis img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transition:opacity .6s,transform .6s}
-.concept-carousel-chrysalis{opacity:0;transform:scale(.85)}
-[data-concept-moment="1"] .concept-carousel-larva{opacity:.4;transform:translateX(-15%) scale(.85)}
-[data-concept-moment="1"] .concept-carousel-chrysalis{opacity:.55;transform:translateX(20%) scale(.85)}
-[data-concept-moment="2"] .concept-carousel-larva{opacity:0;transform:scale(.85)}
-[data-concept-moment="2"] .concept-carousel-chrysalis{opacity:1;transform:none}
-.concept-carousel-copy{padding:28px;background:#f3eddb;border:1px solid #c5bca6;border-radius:5px 18px 8px 13px;box-shadow:4px 5px 0 #b9c7ab}
-[data-concept-moment="1"] .concept-carousel-copy{background:#e2edf0}[data-concept-moment="2"] .concept-carousel-copy{background:#eee0e8}
-.concept-slide-count{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:#62415a;margin:0 0 10px}
-body #main .concept-carousel-slide h3{font-size:clamp(2rem,4vw,3.4rem);line-height:1.15;margin:0 0 20px;color:#315b4f}
-body #main .concept-carousel-slide h4{font-size:clamp(1.15rem,2vw,1.5rem);line-height:1.4;margin:0 0 16px;color:#62415a}
-.concept-carousel-slide>p:not(.concept-slide-count){font-size:1.05rem;line-height:1.75}
-.concept-slide-question{border-top:1px solid #a7afa0;padding-top:18px;font-weight:600;margin-bottom:0}
-.concept-carousel-controls{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:24px 0 10px}
-.concept-carousel-controls button{min-height:44px;padding:12px 22px;border:1px solid #8a9b80;background:#fbfaf3;color:#315b4f;font:600 1rem/1.4 Roboto,Arial,sans-serif;border-radius:6px}
-.concept-carousel-controls button[aria-current="step"]{background:#315b4f;color:#fff;border-color:#315b4f}
-.concept-carousel-hint{text-align:center;font-size:.85rem;line-height:1.6;margin:5px 0;color:#4e604c}
-.concept-extra-readings{margin:24px 0}
-body #main #crisalida .concept-expanded-reading{background:#faf8ed;margin:16px 0;padding:20px 24px;border:1px solid #b1bca4;border-radius:9px}
-.concept-expanded-reading>summary{font-weight:600;font-size:1.05rem;color:#603f56;cursor:pointer;line-height:1.5}
-body #main #crisalida .concept-expanded-reading .step{margin:20px 0 0!important;padding:0!important;min-height:0!important;position:relative!important;top:auto!important}
-body #main #crisalida .concept-expanded-reading .layer-art{display:none!important}
-body #main #crisalida>.expedition-example{margin-top:45px!important}
 /* Eclosión se nombra y la introducción se desprende del ala. */
 body #main #caso>.eclosion-phase-label{display:block;margin:0 0 18px;color:#62415a;font-weight:700;font-size:1rem;letter-spacing:.13em}
 body #main #caso .layer-case-scene{display:block;position:relative;padding:0;margin:0;min-height:0}
@@ -74,14 +42,34 @@ body #main .case-scenario-preview .case-preview-copy>span{color:#3f594b!importan
 body #main .case-scenario-preview>.activity-interaction-icon{color:#315b4f!important}
 .metaphor-contribution-cards article{background-image:repeating-linear-gradient(7deg,#ffffff18 0 1px,transparent 1px 4px);background-size:auto;background-blend-mode:normal}
 @media(max-width:800px){.concept-planning-art{height:20svh;min-height:130px}.concept-carousel-slide>p:not(.concept-slide-count){font-size:.92rem;line-height:1.55}.concept-carousel-copy{padding:18px}.concept-carousel-controls button{padding:8px;font-size:.8rem}.concept-carousel-controls .activity-interaction-icon{width:1em;height:1em;margin-right:3px}}
-/* Los dibujos se funden entre sí: no se desplaza la lámina de recortes. */
-.concept-planner{background:none;transition:none;inset:0 0 18%;width:82%;max-width:420px;left:50%;transform:translateX(-50%)}
-.concept-planner-frame{position:absolute;inset:0;display:block;background:url('imagenes/scrap/escenas-educativas.png') 0 0/300% 200% no-repeat;opacity:0;transition:opacity .45s ease}
-.concept-planner-frame-1{background-position:50% 0}.concept-planner-frame-2{background-position:100% 0}
-[data-concept-moment="0"] .concept-planner-frame-0,[data-concept-moment="1"] .concept-planner-frame-1,[data-concept-moment="2"] .concept-planner-frame-2{opacity:1}
-body #main .concept-slide-question-detail{background:transparent;border:0;border-top:1px solid #a7afa0;padding:14px 0 0;margin:18px 0 0;border-radius:0;box-shadow:none}
-.concept-slide-question-detail>summary{font-size:.95rem;line-height:1.5;font-weight:600;color:#62415a;cursor:pointer}
-body #main .concept-slide-question-detail .concept-slide-question{border:0;padding:0;margin:14px 0 0;font-size:.95rem;line-height:1.6}
-@media(max-width:800px){.concept-planner{width:165px;max-width:100%;height:135px;inset:0 auto auto 50%}.concept-metamorphosis{height:30%;bottom:0}.concept-carousel-scene{justify-content:flex-start;padding-top:10px}.concept-carousel-controls{gap:5px;flex-wrap:nowrap}.concept-carousel-controls button{padding:8px 6px!important;font-size:.72rem!important;min-width:0;white-space:nowrap;flex:1;min-height:42px}.concept-slide-question-detail>summary{font-size:.85rem}.concept-carousel-hint{font-size:.7rem;line-height:1.5}.concept-carousel-copy{padding:18px}.concept-slide-count{font-size:.72rem}body #main .concept-carousel-slide h3{font-size:1.85rem}body #main .concept-carousel-slide h4{font-size:1rem}.concept-carousel-scene>.eyebrow{font-size:.7rem}}
-@media(prefers-reduced-motion:reduce){.concept-planner-frame{transition:none}}
-@media(max-width:800px){.concept-planning-art{height:140px;min-height:125px}.concept-metamorphosis{height:32%}}
+/* Crisálida recupera su ilustración y su flujo original, con todas las lecturas a la vista. */
+body #main #crisalida .concept-sequence-heading{position:relative;min-height:150px;margin:28px 0 32px;padding:24px 135px 24px 24px;background:#eee1e8;border-left:3px solid #76506d;box-shadow:3px 4px 0 #a6b49730;box-sizing:border-box;isolation:isolate}
+body #main #crisalida #organizar .concept-sequence-heading{background:#dbe6e5;border-color:#456d67}
+body #main #crisalida #dar-forma .concept-sequence-heading{background:#ece5cf;border-color:#a08b57}
+body #main #crisalida .concept-sequence-heading>.eyebrow{font-size:.75rem;line-height:1.5;letter-spacing:.07em;margin:0 0 12px}
+body #main #crisalida .concept-sequence-heading>h3{font:600 clamp(1.8rem,3vw,2.8rem)/1.2 Roboto,Arial,sans-serif;color:#315b4f;margin:0}
+.concept-sequence-planner{position:absolute;right:8px;top:12px;width:125px;height:125px;background:url('imagenes/scrap/escenas-educativas.png') 0 0/300% 200% no-repeat}
+body #main #crisalida .concept-reading-plate{display:block!important;position:relative!important;translate:none!important;transform:none!important;background:#f4efe2;color:#263c30;border:0;border-left:2px solid #b3a58a;padding:25px 26px;margin:30px 0!important;box-shadow:3px 4px 0 #8a9b7a22;isolation:isolate;border-radius:2px 10px 4px 8px}
+body #main #crisalida .concept-reading-plate:before{display:none!important}
+body #main #crisalida .concept-reading-plate.drawer-2{background:#e3ece9;border-color:#83a29c}
+body #main #crisalida .concept-reading-plate.drawer-3{background:#eee1e8;border-color:#ae8ba4}
+body #main #crisalida .concept-plate-title{font-size:1.25rem;line-height:1.4;color:#603f56;margin:0 0 20px}
+body #main #crisalida .concept-reading-plate .drawer-content,body #main #crisalida .concept-reading-plate .thinker-reading-body{display:block;padding:0;background:transparent;border:0}
+body #main #crisalida .concept-text-plate{display:block!important;font-size:1.05rem!important;line-height:1.85!important;margin:22px 0!important;padding:15px 0;opacity:1!important;visibility:visible!important;max-height:none!important;translate:none!important;transform:none!important;color:#263c30}
+body #main #crisalida .concept-visible-sequence>p.concept-text-plate{background:#f4efe2;padding:24px 26px;border-left:2px solid #b3a58a;box-shadow:3px 4px 0 #8a9b7a22}
+body #main #crisalida .concept-visible-sequence>.layer-art{display:none!important}
+/* Recuperar el aire de recortes del módulo para el gráfico de tres aportes. */
+body #main #mariposa .metaphor-contributions-scheme>h3{font-family:Roboto,Arial,sans-serif;font-size:clamp(1.6rem,3vw,2.3rem);font-weight:500;color:#263c30}
+.metaphor-contribution-cards{gap:28px}
+.metaphor-contribution-cards article{position:relative;background:#f2ecd9;border:0;border-radius:0;box-shadow:none;filter:drop-shadow(2px 4px 2px #61745430);padding:34px 28px;clip-path:polygon(1% 3%,8% 1%,18% 2%,29% 0,41% 2%,53% 1%,65% 3%,78% 1%,90% 2%,98% 0,99% 13%,97% 26%,100% 39%,98% 52%,100% 67%,98% 81%,99% 98%,88% 97%,76% 100%,64% 98%,52% 100%,39% 97%,27% 99%,15% 97%,2% 100%,3% 84%,0 69%,2% 56%,0 42%,2% 29%,0 15%);transform:rotate(-1deg)}
+.metaphor-contribution-cards article:nth-child(2){background:#dce8e7;transform:rotate(.8deg)}
+.metaphor-contribution-cards article:nth-child(3){background:#e9dce5;transform:rotate(-.5deg)}
+body #main .metaphor-contribution-cards h4{font-family:Roboto,Arial,sans-serif;font-size:1.45rem;font-weight:600;line-height:1.35;color:#315b4f;margin-bottom:25px}
+body #main .metaphor-contribution-cards p{font-family:Roboto,Arial,sans-serif;font-size:1.05rem;line-height:1.8;color:#263c30}
+body #main .metaphor-contribution-caution{font-family:Roboto,Arial,sans-serif;font-size:1.2rem;line-height:1.8;font-weight:500;background:#f2ecd9;border:0;border-radius:0;box-shadow:none;padding:30px 35px;clip-path:polygon(1% 4%,17% 1%,32% 3%,48% 0,65% 3%,81% 1%,99% 4%,98% 38%,100% 65%,98% 97%,82% 99%,65% 97%,48% 100%,31% 97%,16% 99%,1% 96%,2% 65%,0 35%)}
+@media(max-width:800px){body #main #crisalida .concept-sequence-heading{padding:22px 120px 22px 18px;min-height:135px}.concept-sequence-planner{width:110px;height:110px;top:12px;right:4px}body #main #crisalida .concept-sequence-heading>h3{font-size:1.85rem}body #main #crisalida .concept-reading-plate{padding:22px 20px}body #main #crisalida .concept-visible-sequence>p.concept-text-plate{padding:22px 20px}.metaphor-contribution-cards{gap:22px}.metaphor-contribution-cards article{padding:30px 26px}body #main .metaphor-contribution-cards h4{font-size:1.4rem}body #main .metaphor-contribution-caution{padding:26px;font-size:1.08rem}}
+body #main #crisalida .thinker-reading.concept-reading-plate{background:transparent;border:0;box-shadow:none;padding:0;margin-bottom:35px!important}
+body #main #crisalida .thinker-reading .concept-text-plate{background:#f3eddf;padding:24px 26px;margin:24px 0!important;border-left:2px solid #baa98a;box-shadow:3px 4px 0 #8a9b7a22}
+body #main #crisalida .thinker-reading .aristotle-example{padding:24px 26px;background:#e3ece6;border:0;box-shadow:3px 4px 0 #8a9b7a22;margin:28px 0}
+@media(max-width:800px){body #main #crisalida .thinker-reading .concept-text-plate,body #main #crisalida .thinker-reading .aristotle-example{padding:22px 20px}}
+@media(max-width:800px){.metaphor-contribution-cards article:nth-child(n){transform:none}}
