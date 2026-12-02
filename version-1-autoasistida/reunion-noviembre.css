@@ -183,3 +183,33 @@ body #main #butterfly-visual.has-audiovisual-butterfly .ink-original,body #main 
 body #main #butterfly-visual.has-audiovisual-butterfly .ink-threads{z-index:2}body #main #butterfly-visual.has-audiovisual-butterfly .ink-annotations{z-index:3}
 .butterfly-motion-toggle{display:block;margin:16px auto 0;min-height:44px;font-size:.85rem!important;padding:10px 18px!important}
 @media(max-width:759px){body #main #butterfly-visual.has-audiovisual-butterfly .audiovisual-butterfly{position:relative;inset:auto;display:block;width:100%;height:310px;flex-shrink:0}}
+/* Una escena amplia y cinco momentos: aleteo inicial y cuatro conexiones acumuladas. */
+body #main #mariposa .butterfly-layer-journey{height:460svh;margin:30px 0 70px}
+.butterfly-layer-scene{position:sticky;top:90px;min-height:0;height:calc(100svh - 105px);box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}
+body #main #mariposa .butterfly-layer-scene .butterfly-invitation{margin:0 0 8px;text-align:center}
+body #main #mariposa .butterfly-layer-scene .butterfly-invitation h3{font-size:1.25rem;margin:0 0 8px}
+body #main #mariposa .butterfly-layer-scene .butterfly-invitation p{font-size:.9rem;line-height:1.5;margin:6px auto;max-width:750px}
+body #main #mariposa .butterfly-layer-scene .story-grid{grid-template-columns:minmax(0,2.8fr) minmax(230px,1fr);gap:20px;align-items:center}
+body #main #butterfly-visual.has-audiovisual-butterfly{position:relative;top:auto;width:100%;max-width:none}
+body #main .butterfly-layer-scene #butterfly-visual .ink-canvas{height:min(65svh,650px);min-height:280px;display:block}
+body #main .butterfly-layer-scene #butterfly-visual .audiovisual-butterfly{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+body #main .butterfly-layer-scene #butterfly-visual .ink-threads{opacity:0!important}
+.butterfly-relation-layers{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none;overflow:visible}
+.butterfly-relation-layers path{fill:none;stroke:var(--layer-color);stroke-width:4;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;opacity:0;transition:stroke-dashoffset .8s ease,opacity .5s,stroke-width .5s}
+.butterfly-relation-layers path.is-revealed{stroke-dashoffset:0;opacity:.35}.butterfly-relation-layers path.is-current{opacity:1;stroke-width:6;filter:drop-shadow(0 0 6px var(--layer-color))}
+body #main .butterfly-layer-scene #butterfly-visual .ink-node{opacity:0!important;transition:opacity .5s}
+body #main .butterfly-layer-scene #butterfly-visual .ink-node.layer-visible{opacity:1!important}
+body #main .butterfly-layer-scene #butterfly-visual figcaption{display:none}
+body #main .butterfly-layer-scene .connection-buttons{display:grid;gap:8px;margin:0 0 16px}
+body #main .butterfly-layer-scene .connection-buttons button{font-size:.85rem;padding:12px!important;opacity:.65}
+body #main .butterfly-layer-scene .connection-buttons button.layer-revealed{opacity:1}
+body #main .butterfly-layer-scene #connection-description{padding:16px;font-size:.85rem;line-height:1.6;min-height:0}
+body #main .butterfly-layer-scene #connection-description h3{font-size:1rem;margin:0 0 12px}
+body #main .butterfly-layer-scene #connection-description p{font-size:.85rem;line-height:1.65;margin:0}
+.butterfly-layer-status{color:#603c54;font-weight:600;min-height:1.5em}
+body #main .butterfly-layer-scene .butterfly-motion-toggle{margin:0 auto;font-size:.75rem!important;padding:7px 14px!important}
+@media(max-width:800px){body #main #mariposa .butterfly-layer-scene .story-grid{grid-template-columns:minmax(0,1fr);gap:8px}.butterfly-layer-scene{top:85px;height:calc(100svh - 95px)}body #main .butterfly-layer-scene #butterfly-visual .ink-canvas{height:39svh;min-height:200px}body #main .butterfly-layer-scene #butterfly-visual .ink-annotations{position:absolute;inset:0;display:block;margin:0}body #main .butterfly-layer-scene #butterfly-visual .ink-node{position:absolute;width:auto;max-width:120px}body #main .butterfly-layer-scene #butterfly-visual .ink-node dt{font-size:.68rem;padding:5px}body #main .butterfly-layer-scene #butterfly-visual .ink-node:nth-child(odd){left:0;right:auto;text-align:left}body #main .butterfly-layer-scene #butterfly-visual .ink-node:nth-child(even){right:0;left:auto;text-align:right}body #main .butterfly-layer-scene #butterfly-visual .ink-node:nth-child(-n+2){top:9%;bottom:auto}body #main .butterfly-layer-scene #butterfly-visual .ink-node:nth-child(n+3):nth-child(-n+4){top:45%;bottom:auto}body #main .butterfly-layer-scene #butterfly-visual .ink-node:nth-child(n+5){top:80%;bottom:auto}body #main .butterfly-layer-scene .connection-buttons{grid-template-columns:1fr 1fr;gap:6px;margin:8px 0}body #main .butterfly-layer-scene .connection-buttons button{font-size:.7rem;padding:8px!important}body #main .butterfly-layer-scene #connection-description{padding:12px}body #main .butterfly-layer-scene #connection-description p{font-size:.75rem;line-height:1.5}body #main .butterfly-layer-scene .butterfly-invitation h3{font-size:1rem}body #main .butterfly-layer-scene .butterfly-invitation p{font-size:.75rem}body #main .butterfly-layer-scene #connection-description h3{font-size:.85rem;margin:0 0 6px}}
+@media(max-height:650px){body #main #mariposa .butterfly-layer-journey{height:auto}.butterfly-layer-scene{position:relative;top:auto;height:auto;padding:25px 0}body #main .butterfly-layer-scene #butterfly-visual .ink-canvas{height:350px}}
+@media(prefers-reduced-motion:reduce){.butterfly-relation-layers path,body #main .butterfly-layer-scene #butterfly-visual .ink-node{transition:none!important}.butterfly-relation-layers path.is-current{filter:none}}
+@media(max-width:800px){.butterfly-layer-scene{top:115px;height:calc(100svh - 205px)}body #main .butterfly-layer-scene .butterfly-invitation h3{display:none}body #main .butterfly-layer-scene .butterfly-invitation p{font-size:.75rem!important;line-height:1.4!important;margin:4px auto!important}body #main .butterfly-layer-scene #butterfly-visual .ink-canvas{height:min(30svh,280px);min-height:180px}body #main .butterfly-layer-scene .connection-buttons button{font-size:.65rem!important;min-height:40px;padding:6px!important}body #main .butterfly-layer-scene #connection-description{max-height:155px;overflow:auto}body #main .butterfly-layer-scene #connection-description p{font-size:.72rem!important;line-height:1.45!important}}
+body #main .butterfly-layer-scene .butterfly-relation-layers{max-height:none!important;max-width:none!important;top:0!important;left:0!important;height:100%!important;width:100%!important;transform:none!important}
