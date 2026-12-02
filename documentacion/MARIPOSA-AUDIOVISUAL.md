@@ -6,8 +6,10 @@ Un botón permite pausar/reanudar; la preferencia de movimiento reducido inicia 
 
 Las pruebas `mariposa-audiovisual.cjs` y `colores-vinculos.cjs` verifican reproducción, pausa, movimiento reducido, teclado y coherencia de colores entre botones, etiquetas, líneas y explicación en escritorio y móvil.
 
-## Conexiones en capas
+## Palabras e hilos por aleteo
 
-La introducción «Mariposa» y su párrafo aparecen antes de la animación. La escena siguiente ocupa el espacio principal y permanece visible durante el scroll: primero el aleteo, luego cuatro conexiones acumuladas. La relación actual se dibuja con el color de su botón y un brillo suave; las anteriores quedan atenuadas. Los extremos se calculan desde las etiquetas para conservar las conexiones al cambiar de tamaño de pantalla.
+Después de la introducción, la mariposa mantiene su tamaño protagónico. En cada vuelta del video aparece una de las seis partes con su hilo fino hacia el ala correspondiente. Las palabras y sus hilos quedan visibles al avanzar. No se usan resplandores ni trazos gruesos. La secuencia sigue el tiempo real del video y se detiene al pausarlo o salir de la escena.
 
-Se mantienen los botones de selección y la explicación de cada vínculo, además de la pausa del video y el movimiento reducido. En pantallas bajas se usa una presentación sin fijación; en móvil se compactan los controles para evitar superponerlos con las notas. La prueba `mariposa-capas.cjs` verifica las cinco etapas, acumulación, controles manuales y dimensiones de la escena en escritorio y móvil.
+Los cuatro controles permiten explorar las relaciones: al elegir uno se muestran las seis partes y se destacan dos hilos finos con el color de la relación. Con movimiento reducido, las seis partes aparecen desde el inicio. Ya no se reserva una escena larga para activar cuatro capas con el scroll.
+
+La prueba `mariposa-aleteo.cjs` verifica palabra e hilo por ciclo, pausa de la secuencia, seis partes, trazo fino, selección y ausencia de errores en escritorio y móvil. Sustituye la prueba de capas por scroll.
