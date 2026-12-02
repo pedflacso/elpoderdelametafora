@@ -185,3 +185,23 @@
  button.addEventListener('click',()=>{paused=!paused;sync();});reduced.addEventListener('change',()=>{paused=reduced.matches;sync();});document.addEventListener('visibilitychange',sync);
  new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;sync();},{threshold:.15}).observe(root);sync();
 })();
+
+/* La mariposa ocupa la escena; el scroll construye cuatro capas de relaciones. */
+(()=>{
+ const interaction=document.querySelector('.butterfly-interaction'),visual=document.getElementById('butterfly-visual');if(!interaction||!visual)return;
+ const grid=interaction.querySelector('.story-grid'),buttons=[...interaction.querySelectorAll('[data-connection]')],canvas=visual.querySelector('.ink-canvas'),description=document.getElementById('connection-description');
+ interaction.classList.add('butterfly-layer-journey');const scene=document.createElement('div');scene.className='butterfly-layer-scene';interaction.prepend(scene);scene.append(interaction.querySelector('.butterfly-invitation'),grid);
+ const hint=scene.querySelector('.butterfly-invitation p');if(hint)hint.textContent='Avanzá con el scroll: las conexiones se iluminan y se suman en capas. Podés elegir una para volver a mirarla.';
+ const ns='http://www.w3.org/2000/svg',lines=document.createElementNS(ns,'svg');lines.setAttribute('viewBox','0 0 700 500');lines.setAttribute('preserveAspectRatio','none');lines.setAttribute('aria-hidden','true');lines.classList.add('butterfly-relation-layers');
+ const paths=['M105 75 C220 85 255 215 105 250','M595 75 C525 170 215 355 105 425','M595 250 C465 180 235 320 105 250','M105 250 C255 310 435 400 595 425'];const pairs=[[0,2],[1,4],[3,2],[2,5]],colors=['#98721f','#326f94','#286d5b','#98517f'];
+ paths.forEach((d,i)=>{const p=document.createElementNS(ns,'path');p.setAttribute('d',d);p.setAttribute('pathLength','1');p.style.setProperty('--layer-color',colors[i]);p.dataset.relationLayer=i;lines.append(p);});canvas.append(lines);
+ const status=document.createElement('p');status.className='butterfly-layer-status';status.setAttribute('aria-live','polite');scene.querySelector('.butterfly-invitation').append(status);
+ let step=-1,lastScrollStep=-1,queued=false;
+ function show(value,activate=true){step=value;interaction.dataset.connectionStep=String(value);const revealed=new Set(pairs.slice(0,value+1).flat());lines.querySelectorAll('path').forEach((p,i)=>{p.classList.toggle('is-revealed',i<=value);p.classList.toggle('is-current',i===value);});canvas.querySelectorAll('.ink-node').forEach(node=>{node.classList.toggle('layer-visible',revealed.has(Number(node.dataset.component)));});buttons.forEach((button,i)=>button.classList.toggle('layer-revealed',i<=value));status.textContent=value<0?'Las piezas empiezan a conectarse.':(value+1)+' de 4 · '+buttons[value].textContent;description.hidden=value<0;if(activate&&value>=0)buttons[value].click();}
+ buttons.forEach((button,i)=>button.addEventListener('click',event=>{if(event.isTrusted){show(i,false);lastScrollStep=scrollStep();requestAnimationFrame(geometry);}}));
+ function scrollStep(){const r=interaction.getBoundingClientRect(),travel=interaction.offsetHeight-scene.offsetHeight;return Math.max(-1,Math.min(3,Math.floor((-r.top+100)/Math.max(1,travel)*5)-1));}
+ function geometry(){const r=canvas.getBoundingClientRect();if(!r.width||!r.height)return;const points=[...canvas.querySelectorAll('.ink-node')].map(node=>{const box=node.querySelector('dt').getBoundingClientRect();return {x:((Number(node.dataset.component)%2?box.left:box.right)-r.left)/r.width*700,y:(box.top+box.height/2-r.top)/r.height*500};});lines.querySelectorAll('path').forEach((path,i)=>{const [a,b]=pairs[i].map(n=>points[n]);if(!a||!b)return;const sameSide=Math.abs(a.x-b.x)<100;path.setAttribute('d',sameSide?`M${a.x} ${a.y} C${a.x+220} ${a.y} ${b.x+220} ${b.y} ${b.x} ${b.y}`:`M${a.x} ${a.y} C350 ${a.y} 350 ${b.y} ${b.x} ${b.y}`);});}
+ function update(){queued=false;geometry();const value=scrollStep();if(value!==lastScrollStep){lastScrollStep=value;show(value);}}
+ function schedule(){if(!queued){queued=true;requestAnimationFrame(update);}}
+ addEventListener('scroll',schedule,{passive:true});addEventListener('resize',schedule);show(-1,false);schedule();
+})();
