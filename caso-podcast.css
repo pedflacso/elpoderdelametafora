@@ -87,3 +87,38 @@
 #case-lab-dialog .case-prior-unit-bar .case-unit-location{width:100%;box-sizing:border-box;margin:0}
 @media(min-width:801px){#case-lab-dialog #case-step-unidad1>.case-step-number{margin-bottom:10px}#case-lab-dialog #case-step-unidad1>h2{font-size:1.7rem;margin-bottom:18px}#case-lab-dialog #case-step-unidad1 .moodle-breadcrumb{padding:10px 20px}#case-lab-dialog #case-step-unidad1 .case-unit-location{padding:8px 16px}#case-lab-dialog #case-step-unidad1 .moodle-course-content{padding:20px 24px}#case-lab-dialog #case-step-unidad1 .moodle-label{margin:0 0 10px}#case-lab-dialog #case-step-unidad1 .moodle-course-content>h2{font-size:1.4rem;margin:0 0 18px}#case-lab-dialog #case-step-unidad1 .moodle-unit-section{padding:18px;margin-bottom:0}#case-lab-dialog #case-step-unidad1 .moodle-unit-section>h3{margin:0 0 18px}#case-lab-dialog #case-step-unidad1 .case-guide-location{padding:16px}#case-lab-dialog #case-step-unidad1 .case-guide-location p{margin:0;font-size:.9rem}}
 #case-lab-dialog .audio-transcript{margin:20px 0;padding:16px 18px;border:1px solid #b9c8db;border-radius:8px;background:#f5f7fb;color:#233b59}#case-lab-dialog .audio-transcript>summary{font-size:.9rem;font-weight:600;line-height:1.6;cursor:pointer}#case-lab-dialog .audio-transcript .case-testimony-text{margin-top:18px}
+/* Dos identidades: plataforma Moodle y objeto de aprendizaje contenido. */
+#case-lab-dialog .moodle-shell{font-family:Arial,Helvetica,sans-serif;background:#e7edf3;border:2px solid #7b8ca1;border-radius:8px;color:#243449;box-shadow:0 7px 18px #1d2d4020}
+#case-lab-dialog .moodle-topbar{background:#233449;border-top:5px solid #e99a46;border-bottom:1px solid #142437;color:#fff;padding:16px 22px}
+#case-lab-dialog .moodle-topbar strong{font:700 1.1rem/1.4 Arial,Helvetica,sans-serif;color:#fff}
+#case-lab-dialog .moodle-topbar>span:last-child{font-family:Arial,Helvetica,sans-serif;color:#e0e7f0;font-size:.78rem}
+#case-lab-dialog .moodle-mark{color:#ffb65f}
+#case-lab-dialog .moodle-breadcrumb{background:#dce4ed;color:#33465c;border-bottom:1px solid #aebdce;font:400 .78rem/1.6 Arial,Helvetica,sans-serif}
+#case-lab-dialog .moodle-course-nav{background:#e3e9f0;border-right:1px solid #b4c0cf;color:#34495f;font-family:Arial,Helvetica,sans-serif}
+#case-lab-dialog .moodle-course-content{background:#fff;color:#243449;font-family:Arial,Helvetica,sans-serif}
+#case-lab-dialog .moodle-course-content :is(h2,h3,h4){font-family:Arial,Helvetica,sans-serif;color:#243b56;font-weight:700}
+#case-lab-dialog .moodle-label,#case-lab-dialog .moodle-resource-type{color:#52667c;font-family:Arial,Helvetica,sans-serif}
+#case-lab-dialog .moodle-unit-section{background:#f7f9fc;border-color:#bcc9d7;border-radius:6px}
+#case-lab-dialog .moodle-object-resource{background:#e9f0f7;border-color:#bbcadd}
+#case-lab-dialog .moodle-return-row{margin:0;padding:14px 22px;background:#e7edf3;color:#34495f;font:600 .82rem/1.5 Arial,Helvetica,sans-serif;border-bottom:1px solid #bbc7d5}
+#case-lab-dialog .moodle-shell.with-oa{padding-bottom:24px}
+#case-lab-dialog .case-scroll-step .case-oa{margin:26px 24px;background:#fffaf0;border:2px solid #806477;border-radius:4px 16px 6px 12px;color:#35372c;box-shadow:5px 6px 0 #c8c2c9}
+#case-lab-dialog .case-oa .case-oa-header{padding:22px 28px;background:#eee3bc;border-bottom:1px solid #c7b989;color:#603f56}
+#case-lab-dialog .case-oa .case-oa-header>.oa-label{display:inline-block;margin:0 0 8px;padding:7px 12px;background:#68445d;color:#fffaf0;border-radius:4px;font:700 .78rem/1.4 Arial,Helvetica,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+#case-lab-dialog .case-oa .case-oa-context{margin:0;color:#594f3f;font:400 .85rem/1.5 Arial,Helvetica,sans-serif}
+#case-lab-dialog .case-oa .case-oa-content{background:#fffaf0;padding:clamp(22px,3vw,38px)}
+#case-lab-dialog .case-oa .case-school-situation.case-tp{margin:0;padding:0;background:#fffaf0!important;background-image:none!important;border:0;border-radius:0;box-shadow:none;color:#35372c;font-family:Georgia,'Times New Roman',serif}
+#case-lab-dialog .case-oa .case-tp :is(p,li){font-family:Georgia,'Times New Roman',serif;font-size:1.04rem;line-height:1.85;color:#35372c}
+#case-lab-dialog .case-oa .case-tp-header{margin-bottom:32px;padding-bottom:26px;border-bottom:2px solid #d8caa2}
+#case-lab-dialog .case-oa .case-tp-header>.oa-label{font:700 .75rem/1.5 Arial,Helvetica,sans-serif;letter-spacing:.1em;color:#68445d;text-transform:uppercase}
+#case-lab-dialog .case-oa #case-tp-title{font:700 clamp(1.6rem,3vw,2.3rem)/1.25 Georgia,'Times New Roman',serif;letter-spacing:-.02em;color:#603f56;margin:14px 0 24px}
+#case-lab-dialog .case-oa .case-tp section>h3{font:700 clamp(1.2rem,2vw,1.45rem)/1.35 Georgia,'Times New Roman',serif;color:#603f56;border-left:4px solid #b39b60;padding-left:13px;margin:28px 0 18px}
+#case-lab-dialog .case-oa .case-tp-steps{padding-left:26px}
+#case-lab-dialog .case-oa .case-tp-steps li{padding:0 0 12px}
+#case-lab-dialog .case-oa .case-tp strong{color:#4c3444}
+#case-lab-dialog .case-oa .case-delivery{margin-top:32px;padding:22px;background:#ede6d9;border:1px solid #c8baa3;border-radius:7px}
+#case-lab-dialog .case-oa .case-delivery-slot{background:#fffdf8;border:1px solid #c8baa3;border-radius:5px;padding:18px}
+#case-lab-dialog .case-oa .case-delivery-slot :is(p,strong){font-family:Arial,Helvetica,sans-serif;font-size:.9rem;line-height:1.65;color:#443b32}
+#case-lab-dialog .case-oa .case-delivery .case-simulated-control{font-family:Arial,Helvetica,sans-serif;color:#68717b;background:#f0f1f3}
+@media(max-width:800px){#case-lab-dialog .case-scroll-step .case-oa{margin:18px 10px}#case-lab-dialog .moodle-topbar{padding:14px}#case-lab-dialog .moodle-shell.with-oa{padding-bottom:14px}#case-lab-dialog .case-oa .case-oa-header{padding:18px}#case-lab-dialog .case-oa .case-oa-content{padding:22px 18px}#case-lab-dialog .case-oa .case-tp :is(p,li){font-size:1rem;line-height:1.8}}
+@media(max-width:520px){#case-lab-dialog .case-scroll-step .case-oa{margin:14px 7px;box-shadow:3px 4px 0 #c8c2c9}#case-lab-dialog .case-oa .case-oa-content{padding:20px 14px}#case-lab-dialog .case-oa .case-oa-header{padding:16px 14px}#case-lab-dialog .case-oa .case-delivery{padding:15px 10px}#case-lab-dialog .case-oa .case-delivery-slot{padding:12px}#case-lab-dialog .case-oa #case-tp-title{font-size:1.55rem}}
