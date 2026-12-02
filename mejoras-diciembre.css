@@ -73,3 +73,37 @@ body #main #crisalida .thinker-reading .concept-text-plate{background:#f3eddf;pa
 body #main #crisalida .thinker-reading .aristotle-example{padding:24px 26px;background:#e3ece6;border:0;box-shadow:3px 4px 0 #8a9b7a22;margin:28px 0}
 @media(max-width:800px){body #main #crisalida .thinker-reading .concept-text-plate,body #main #crisalida .thinker-reading .aristotle-example{padding:22px 20px}}
 @media(max-width:800px){.metaphor-contribution-cards article:nth-child(n){transform:none}}
+/* Tarjetones por etapa: cada uno cubre al anterior dentro de su propio tramo. */
+body #main #crisalida .concept-stack-source{display:none!important}
+.concept-card-stack{position:relative;padding:0 0 8svh;isolation:isolate}
+body #main #crisalida .concept-stack-card.concept-reading-plate{position:sticky!important;top:180px;z-index:calc(2 + var(--stack-order,0));box-sizing:border-box;min-height:44svh;margin:0 0 28svh!important;padding:30px 28px 24px;background:#ebdfe9!important;border:1px solid #ae96a7;border-left:4px solid #89647d;border-radius:5px 20px 7px 14px;box-shadow:4px 6px 0 #60745225;translate:none!important;transform:rotate(-.35deg)!important;transition:box-shadow .25s}
+body #main #crisalida #organizar .concept-stack-card.concept-reading-plate{background:#dae8e5!important;border-color:#93aba5;border-left-color:#577f75;transform:rotate(.3deg)!important}
+body #main #crisalida #dar-forma .concept-stack-card.concept-reading-plate{background:#eee5cd!important;border-color:#baad86;border-left-color:#a08b57}
+body #main #crisalida .concept-stack-card.stack-active{box-shadow:5px 8px 0 #60745235}
+body #main #crisalida .concept-stack-card.stack-card-tall{position:relative!important;top:auto}
+.concept-stack-label{font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:#6b4761;margin:0 0 16px}
+body #main #crisalida .concept-stack-title{font-size:1.5rem;line-height:1.35;color:#315b4f;margin:0 0 22px}
+body #main #crisalida .concept-stack-body p,body #main #crisalida .concept-stack-body .concept-text-plate,body #main #crisalida .concept-stack-body .layer-card{display:block!important;font-size:1.02rem!important;line-height:1.8!important;padding:0!important;margin:16px 0!important;min-height:0!important;background:transparent!important;border:0!important;box-shadow:none!important;translate:none!important;transform:none!important;position:relative!important;top:auto!important}
+body #main #crisalida .concept-stack-body .drawer-examples>div{background:#ffffff50;border:0;margin:16px 0;padding:18px;border-radius:6px}
+body #main #crisalida .concept-stack-drawing-reading{font-size:.85rem;line-height:1.7;margin:24px 0 0;padding-top:16px;border-top:1px solid #7d8d7640;color:#49614d}
+body #main #concept-visual .meta-panel,body #main #concept-visual .meta-scene{height:min(53svh,500px)!important}
+body #main #concept-visual{height:auto!important;max-height:none;translate:0 var(--stack-drift,0px)!important}
+body #main #concept-visual .meta-art{max-height:100%}
+body #main #concept-visual>.meta-phase{display:none}
+.concept-stack-meaning{display:flex;gap:16px;align-items:center;padding:18px 20px;margin:10px 0 0;background:#f3ecdf;border-left:3px solid #a3ad8f;border-radius:3px 16px 7px 10px;box-shadow:3px 4px 0 #8a9b7a25}
+.concept-stack-planner{width:105px;height:105px;flex:0 0 105px;background:url('imagenes/scrap/escenas-educativas.png') 0 0/300% 200% no-repeat}
+.concept-stack-meaning strong{font-size:.9rem;color:#603f56}
+.concept-stack-meaning p{font-size:.88rem;line-height:1.7;margin:8px 0 0}
+body #main #crisalida[data-stack-phase="0"] .meta-larva{opacity:1!important;transform:translateY(var(--stack-drift,0px))!important}
+body #main #crisalida[data-stack-phase="0"] .meta-chrysalis{opacity:.08!important}
+body #main #crisalida[data-stack-phase="1"] .meta-larva{opacity:.15!important}
+body #main #crisalida[data-stack-phase="1"] .meta-chrysalis,body #main #crisalida[data-stack-phase="2"] .meta-chrysalis{opacity:1!important}
+body #main #crisalida[data-stack-phase="2"] .meta-larva{opacity:0!important}
+@media(max-width:800px){body #main #crisalida .concept-stack-card.concept-reading-plate{top:170px;min-height:0;padding:25px 22px 22px;margin-bottom:22svh!important;transform:none!important}body #main #crisalida #organizar .concept-stack-card.concept-reading-plate{transform:none!important}body #main #crisalida .concept-stack-title{font-size:1.35rem}body #main #crisalida .concept-stack-body p,body #main #crisalida .concept-stack-body .concept-text-plate,body #main #crisalida .concept-stack-body .layer-card{font-size:1rem!important;line-height:1.75!important}.concept-card-stack{padding-bottom:2svh}body #main #concept-visual{translate:none!important}body #main #concept-visual .meta-panel,body #main #concept-visual .meta-scene{height:auto!important}.concept-stack-meaning{display:none}}
+@media(prefers-reduced-motion:reduce),(max-height:650px){body #main #crisalida .concept-stack-card.concept-reading-plate{position:relative!important;top:auto;margin-bottom:30px!important;transform:none!important;transition:none}body #main #concept-visual{translate:none!important}}
+body #main #crisalida .concept-stack-card.concept-reading-plate{top:calc(180px + var(--phase-card-index,0)*3px)}
+body #main #crisalida .concept-stack-body p.small{font-size:.88rem!important;line-height:1.75!important}
+@media(min-width:801px){body #main #crisalida .concept-stack-drawing-reading{display:none}}
+@media(max-width:800px){body #main #crisalida .concept-stack-card.concept-reading-plate{top:calc(170px + var(--phase-card-index,0)*2px)}}
+body #main #crisalida .concept-stack-card.stack-card-tall{top:auto}
+@media(prefers-reduced-motion:reduce),(max-height:650px){body #main #crisalida .concept-stack-card.concept-reading-plate{top:auto}}
