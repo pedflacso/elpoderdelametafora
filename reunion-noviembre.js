@@ -156,3 +156,20 @@
  mountMetaphorMemory();
 
 })();
+
+/* Arte audiovisual del río: la navegación y las fichas conservan sus controles. */
+(()=>{
+ const journey=document.querySelector('.river-scroll-journey');if(!journey)return;
+ const map=journey.querySelector('.expedition-map');if(!map)return;
+ map.classList.add('audiovisual-river-map');
+ const landscape=map.querySelector('.expedition-landscape');
+ const image=document.createElement('img');image.src='imagenes/expedicion/mapa-vertical.webp';image.alt='Mapa ilustrado del río: desde la montaña, por el valle y la confluencia de un afluente, hasta el mar.';image.width=1080;image.height=2064;image.className='audiovisual-river-landscape';image.loading='lazy';landscape.replaceWith(image);
+ const ns='http://www.w3.org/2000/svg',overlay=document.createElementNS(ns,'svg');overlay.setAttribute('viewBox','0 0 1080 2064');overlay.setAttribute('aria-hidden','true');overlay.classList.add('audiovisual-river-trace');
+ const path=document.createElementNS(ns,'path');path.setAttribute('d','M200 400 Q250 510 390 600 T600 835 Q690 940 650 1110 T650 1380 Q690 1460 790 1530');path.setAttribute('pathLength','1');overlay.append(path);map.append(overlay);
+ const current=document.createElement('p');current.className='audiovisual-river-current';current.setAttribute('aria-live','polite');map.after(current);
+ const links=[...map.querySelectorAll('[data-river-stop]')];links.forEach(link=>{link.setAttribute('aria-label',link.textContent.trim().replace(/\s+/g,' '));link.title=link.querySelector('strong')?.textContent||link.textContent;});
+ const update=()=>{const active=links.findIndex(link=>link.hasAttribute('aria-current'));const i=Math.max(0,active);map.dataset.currentStop=i;map.style.setProperty('--river-trace',String([.02,.22,.43,1][i]));current.textContent=(i+1)+' · '+(links[i]?.querySelector('strong')?.textContent||'');};
+ new MutationObserver(update).observe(map,{subtree:true,attributes:true,attributeFilter:['aria-current']});update();
+ const assets=['naciente-valle','naciente-valle','confluencia','desembocadura'];const descriptions=['La naciente en la montaña y el valle permiten comparar la inclinación.','Comparación entre mucha inclinación en la naciente y menor inclinación en el valle.','El afluente aporta agua al río principal en la confluencia.','El río conecta los tramos recorridos y desemboca en el mar.'];
+ journey.querySelectorAll('.river-scroll-stop').forEach((stop,i)=>{const old=stop.querySelector('.river-stop-art');const img=document.createElement('img');img.src='imagenes/expedicion/'+assets[i]+'.webp';img.alt=descriptions[i];img.className='river-stop-art audiovisual-river-detail';img.width=i===2?540:1600;img.height=i===2?300:889;img.loading='lazy';old.replaceWith(img);});
+})();
