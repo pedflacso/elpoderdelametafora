@@ -218,3 +218,11 @@ body #main #mariposa .butterfly-introduction{min-height:0;padding:30px 0 20px;ma
 body #main #mariposa .butterfly-layer-journey{margin-top:0}
 body #main #mariposa .butterfly-layer-scene{justify-content:flex-start;padding-top:16px}
 @media(max-width:800px){body #main #mariposa .butterfly-introduction{padding:24px 0 16px;margin-bottom:12px}body #main #mariposa .butterfly-introduction>h2{margin-bottom:24px}body #main #mariposa .butterfly-layer-scene{padding-top:8px}}
+
+/* Recuperamos hilos finos: una palabra por aleteo, sin brillo ni trazos gruesos. */
+body #main #mariposa .butterfly-flap-journey{height:auto;margin-bottom:65px}
+body #main #mariposa .butterfly-flap-journey .butterfly-layer-scene{position:relative;top:auto;height:auto;min-height:0}
+body #main .butterfly-flap-journey .butterfly-relation-layers path{stroke:#627a66;stroke-width:1.35;filter:none;transition:stroke-dashoffset .65s ease,opacity .65s ease}
+body #main .butterfly-flap-journey .butterfly-relation-layers path.is-revealed{opacity:.7}
+body #main .butterfly-flap-journey .butterfly-relation-layers path.is-current{stroke:var(--relation-accent,#76506d);stroke-width:1.8;opacity:1;filter:none}
+@media(prefers-reduced-motion:reduce){body #main .butterfly-flap-journey .butterfly-relation-layers path{transition:none}}
