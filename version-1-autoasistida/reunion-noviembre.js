@@ -173,3 +173,15 @@
  const assets=['naciente-valle','naciente-valle','confluencia','desembocadura-corregida'];const descriptions=['La naciente en la montaña y el valle permiten comparar la inclinación.','Comparación entre mucha inclinación en la naciente y menor inclinación en el valle.','El afluente aporta agua al río principal en la confluencia.','El río conecta los tramos recorridos y desemboca en el mar.'];
  journey.querySelectorAll('.river-scroll-stop').forEach((stop,i)=>{const old=stop.querySelector('.river-stop-art');const img=document.createElement('img');img.src='imagenes/expedicion/'+assets[i]+'.webp';img.alt=descriptions[i];img.className='river-stop-art audiovisual-river-detail';img.width=i===2?540:1600;img.height=i===2?300:889;img.loading='lazy';old.replaceWith(img);});
 })();
+
+/* Animación audiovisual bajo las mismas conexiones interactivas. */
+(()=>{
+ const root=document.getElementById('butterfly-visual'),canvas=root?.querySelector('.ink-canvas');if(!canvas)return;
+ root.classList.add('has-audiovisual-butterfly');
+ const video=document.createElement('video');video.className='audiovisual-butterfly';video.src='videos/mariposa-verde.mp4';video.poster='imagenes/mariposa-animacion-poster.webp';video.muted=true;video.loop=true;video.playsInline=true;video.preload='metadata';video.setAttribute('aria-hidden','true');video.setAttribute('tabindex','-1');canvas.prepend(video);
+ const button=document.createElement('button');button.type='button';button.className='butterfly-motion-toggle secondary';root.append(button);
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)');let paused=reduced.matches||document.body.classList.contains('no-motion'),visible=false;
+ function sync(){button.textContent=paused?'Reproducir animación':'Pausar animación';button.setAttribute('aria-label',button.textContent+' de la mariposa');if(visible&&!paused&&!document.hidden)video.play().catch(()=>{paused=true;button.textContent='Reproducir animación';button.setAttribute('aria-label','Reproducir animación de la mariposa');});else video.pause();}
+ button.addEventListener('click',()=>{paused=!paused;sync();});reduced.addEventListener('change',()=>{paused=reduced.matches;sync();});document.addEventListener('visibilitychange',sync);
+ new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;sync();},{threshold:.15}).observe(root);sync();
+})();
