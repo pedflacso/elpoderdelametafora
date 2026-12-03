@@ -3,7 +3,7 @@
  'use strict';
  document.body.classList.add('question-led-journey');
  function mount(){
- // Entrada a la expedición: un título, una indicación y el mapa antes del desglose.
+ // Entrada breve con el mapa como fondo y el desglose original a continuación.
  const expedition=document.querySelector('.expedition-example');
  const journey=expedition?.querySelector('.river-scroll-journey'),sourceMap=journey?.querySelector('.audiovisual-river-map');
  if(sourceMap&&!expedition.dataset.mapFirst){
@@ -16,15 +16,9 @@
   cue.append(document.createTextNode('Avanzá con el scroll: el mapa acompaña las cuatro paradas y sus conexiones.'));
   header.replaceChildren(title,cue);journey.setAttribute('aria-labelledby',title.id);
   expedition.querySelectorAll(':scope>p').forEach(p=>p.remove());
-  const overview=document.createElement('div');overview.className='expedition-opening-map';
-  overview.setAttribute('aria-label','Vista completa del recorrido');
-  const map=sourceMap.cloneNode(true);map.removeAttribute('data-current-stop');
-  map.querySelectorAll('[id]').forEach(e=>e.removeAttribute('id'));
-  map.querySelectorAll('[data-river-stop]').forEach(link=>{link.removeAttribute('data-river-stop');link.removeAttribute('aria-current');});
-  map.querySelector('img').loading='eager';overview.append(map);
   const context=document.createElement('p');context.className='expedition-brief-context';
   context.textContent='En este ejemplo ficticio, una profesora de Geografía propone una expedición para relacionar el relieve y los aportes de agua con los cambios del río. El mapa conecta los lugares; las paradas invitan a observar, comparar y revisar una explicación.';
-  header.after(overview,context);
+  header.append(context);header.classList.add('expedition-map-background');
  }
  const marks=[
   ['.larva-connection-question','funcionen juntas'],
