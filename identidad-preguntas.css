@@ -1,0 +1,116 @@
+@font-face {
+  font-family: 'Lora';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Lora-italic-400.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Lora';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(fonts/Lora-italic-500.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Lora';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Lora-normal-400.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Lora';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(fonts/Lora-normal-500.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Lora';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(fonts/Lora-normal-600.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Source Sans 3';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/SourceSans3-normal-400.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Source Sans 3';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(fonts/SourceSans3-normal-500.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Source Sans 3';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(fonts/SourceSans3-normal-600.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Source Sans 3';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/SourceSans3-normal-700.ttf) format('truetype');
+}
+/* Una familia para leer y actuar; otra para las preguntas que conducen el recorrido. */
+body.question-led-journey{--question-ink:#69465f;--question-green:#315b4f;font-family:'Source Sans 3',Arial,sans-serif}
+body.question-led-journey #main{font-family:'Source Sans 3',Arial,sans-serif;font-size:1.125rem;line-height:1.8}
+body.question-led-journey :is(button,input,textarea,select){font-family:'Source Sans 3',Arial,sans-serif}
+body.question-led-journey #main :is(.lead,.concept-stack-body,.independent-reading,.memory-step,.memory-case-reading){font-family:'Source Sans 3',Arial,sans-serif}
+/* Preguntas abiertas al fondo, sin bordes ni indicios de botón. */
+body.question-led-journey #main .design-question{font-family:'Lora',Georgia,serif!important;font-size:clamp(1.9rem,3.8vw,3rem)!important;font-weight:500!important;line-height:1.28!important;letter-spacing:-.025em;color:var(--question-ink)!important;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;clip-path:none!important;padding:0!important;max-width:960px;cursor:default;transform:none!important}
+body.question-led-journey #main .design-question:before,body.question-led-journey #main .design-question:after{display:none!important}
+body.question-led-journey #main .design-question em{color:var(--question-green);font-weight:500}
+body.question-led-journey #main :is(.larva-connection-question,.larva-metaphor-bridge){margin:50px auto!important;text-align:center;max-width:900px}
+body.question-led-journey #main #crisalida-title{margin:30px 0 55px!important;max-width:920px}
+body.question-led-journey #main #crisalida .question-visual-layer.concept-reading-plate{background:#eee7d0!important;border:0!important;border-radius:0!important;box-shadow:none!important;position:relative!important;top:auto!important;min-height:65svh;margin-bottom:15svh!important;padding:55px 45px!important;overflow:visible}
+body.question-led-journey #main #crisalida #traslado .question-visual-layer{background:#e9dfe7!important}
+body.question-led-journey #main #crisalida #organizar .question-visual-layer{background:#dce7e4!important}
+body.question-led-journey #main #crisalida .question-visual-layer .concept-layer-copy{width:70%;transform:none}
+body.question-led-journey #main #crisalida .question-visual-layer .concept-layer-art{opacity:.22;width:52%;top:10%;bottom:10%}
+body.question-led-journey #main #crisalida .question-visual-layer .concept-stack-body .design-question,body.question-led-journey #main #crisalida .naming-guiding-question{font-size:clamp(1.85rem,3.3vw,2.7rem)!important;line-height:1.3!important;margin:30px 0!important}
+body.question-led-journey #main #crisalida .question-visual-layer .concept-layer-caption{max-width:760px}
+body.question-led-journey #main .river-stop-question{font-size:clamp(1.7rem,2.6vw,2.35rem)!important;margin:30px 0!important}
+body.question-led-journey #main .question-moment-label{font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:#4e6655;font-weight:600;margin-bottom:22px}
+body.question-led-journey #main .investigation-first-hypothesis{padding-block:55px!important}
+body.question-led-journey #main .investigation-first-hypothesis>h3{max-width:850px;margin:0 auto 28px!important;text-align:center}
+body.question-led-journey #main .investigation-first-hypothesis>.question-moment-label{text-align:center}
+/* La caja y sus hilos conservan la secuencia original; las preguntas ganan jerarquía. */
+body.question-led-journey #main .blackbox-node h4.design-question{font-size:clamp(1.45rem,2.05vw,1.9rem)!important;line-height:1.28!important;margin:12px 0!important}
+body.question-led-journey #main .blackbox-node :is(p,summary){font-family:'Source Sans 3',Arial,sans-serif}
+body.question-led-journey #main .reflection-note-entry>h4.design-question{font-size:clamp(1.8rem,3vw,2.6rem)!important;margin-bottom:28px!important}
+body.question-led-journey #main #reencuentro>.design-question{padding-block:35px!important;margin:45px 0!important}
+/* Animación, tiempos, tamaño de escena e hilos de Mariposa se mantienen. */
+body.question-led-journey #main .butterfly-invitation h3{font-family:'Source Sans 3',Arial,sans-serif;font-size:clamp(1.3rem,2vw,1.65rem)!important;line-height:1.35}
+body.question-led-journey #main .butterfly-invitation>p:not(.butterfly-layer-status):not(.design-question){font-size:1.1rem!important;line-height:1.65;max-width:850px;margin:15px auto}
+body.question-led-journey #main .butterfly-guiding-question.design-question{font-size:clamp(1.4rem,2.2vw,1.85rem)!important;line-height:1.3!important;margin:18px auto!important}
+/* Acción principal: verde profundo y una única señal de interacción. */
+body.question-led-journey .journey-primary-action{display:inline-flex!important;align-items:center;justify-content:center;gap:12px;background:#315b4f!important;color:#fffdf4!important;border:1px solid #315b4f!important;border-radius:7px!important;clip-path:none!important;box-shadow:none!important;font-size:1.0625rem!important;font-weight:600!important;line-height:1.5!important;min-height:50px;padding:13px 22px!important;max-width:100%;cursor:pointer}
+body.question-led-journey .journey-primary-action:hover{background:#23483e!important}
+body.question-led-journey .journey-primary-action:focus-visible,body.question-led-journey .journey-explore-action:focus-visible{outline:3px solid #69465f!important;outline-offset:4px}
+body.question-led-journey .journey-primary-action .activity-interaction-icon{width:24px;height:24px;flex:0 0 24px;color:inherit}
+body.question-led-journey #main .case-scenario-preview.journey-primary-action{display:flex!important;margin:30px auto;max-width:860px;text-align:left;padding:22px 28px!important}
+body.question-led-journey #main .case-scenario-preview.journey-primary-action :is(strong,span){color:inherit!important}
+body.question-led-journey #main .case-scenario-preview.journey-primary-action .case-preview-copy{font-size:1.06rem!important;line-height:1.6}
+/* Exploración: familia común y estados explícitos; los colores de cada vínculo se conservan. */
+body.question-led-journey .journey-explore-action{font-family:'Source Sans 3',Arial,sans-serif!important;font-size:1rem!important;font-weight:500!important;line-height:1.5!important;min-height:46px;display:inline-flex;align-items:center;gap:10px;border:1px solid #879d7c!important;border-radius:7px!important;padding:10px 14px!important;clip-path:none!important;box-shadow:none!important;transform:none!important;background:#f8f5e9;color:#315b4f;cursor:pointer}
+body.question-led-journey .journey-explore-action:is([aria-pressed=true],[aria-current=step],[aria-selected=true]){border:2px solid #315b4f!important;font-weight:700!important;box-shadow:inset 0 0 0 1px #315b4f!important}
+body.question-led-journey [data-connection="0"]{background:#e8dfa9!important;color:#263e32!important}
+body.question-led-journey [data-connection="1"]{background:#cbdfe6!important;color:#263e32!important}
+body.question-led-journey [data-connection="2"]{background:#bfd9cf!important;color:#263e32!important}
+body.question-led-journey [data-connection="3"]{background:#e3cadc!important;color:#263e32!important}
+body.question-led-journey .connection-buttons{gap:10px}
+/* El cuaderno conserva su mano y su rosa; el aula simulada mantiene su contraste. */
+body.question-led-journey :is(.notebook-entry,.notes-launcher,.notebook-cover-action){font-family:'Source Sans 3',Arial,sans-serif!important}
+body.question-led-journey #main #proposal-relation-title{font-size:clamp(1.9rem,3.6vw,2.9rem)!important}
+@media(max-width:800px){body.question-led-journey #main .design-question{font-size:clamp(1.7rem,6.8vw,2.3rem)!important;line-height:1.3!important}body.question-led-journey #main #crisalida .question-visual-layer.concept-reading-plate{padding:32px 24px!important;min-height:0;margin-bottom:65px!important}body.question-led-journey #main #crisalida .question-visual-layer .concept-layer-copy{width:100%}body.question-led-journey #main #crisalida .question-visual-layer .concept-layer-art{opacity:.65;width:100%;height:170px}body.question-led-journey #main #crisalida .question-visual-layer .concept-stack-body .design-question,body.question-led-journey #main #crisalida .naming-guiding-question{font-size:clamp(1.65rem,6vw,2rem)!important}body.question-led-journey #main .blackbox-node h4.design-question{font-size:1.4rem!important}body.question-led-journey #main .butterfly-guiding-question.design-question{font-size:1.4rem!important}body.question-led-journey #main .case-scenario-preview.journey-primary-action{padding:18px!important}body.question-led-journey #main .river-stop-question{font-size:1.7rem!important}}
+@media(max-width:800px){body.question-led-journey .concept-progress-nav{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px!important;padding:7px!important}body.question-led-journey .concept-progress-nav .journey-explore-action{min-width:0;width:100%;justify-content:center;white-space:normal;font-size:.85rem!important;padding:8px 5px!important;gap:5px}body.question-led-journey .concept-progress-nav .activity-interaction-icon{width:17px;height:17px;flex:0 0 17px}body.question-led-journey .journey-explore-action{max-width:100%;white-space:normal}body.question-led-journey .river-carousel-controls{flex-wrap:wrap;gap:8px}body.question-led-journey #main{overflow-x:clip}}
