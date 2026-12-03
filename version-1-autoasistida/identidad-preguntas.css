@@ -118,3 +118,9 @@ body.question-led-journey #main #proposal-relation-title{font-size:clamp(1.9rem,
 body.question-led-journey #main #crisalida [data-meta-step="0"]{--journey-fill:#e9dfe7;background:#e9dfe7!important}
 body.question-led-journey #main #crisalida [data-meta-step="1"]{--journey-fill:#dce7e4;background:#dce7e4!important}
 body.question-led-journey #main #crisalida [data-meta-step="2"]{--journey-fill:#eee7d0;background:#eee7d0!important}
+/* El papel visible es ::before; su variable anterior estaba fijada en línea. */
+body.question-led-journey #main #crisalida [data-meta-step="0"]{--journey-fill:#e9dfe7!important}
+body.question-led-journey #main #crisalida [data-meta-step="1"]{--journey-fill:#dce7e4!important}
+body.question-led-journey #main #crisalida [data-meta-step="2"]{--journey-fill:#eee7d0!important}
+body.question-led-journey #main #crisalida [data-meta-step]{background:transparent!important}
+body.question-led-journey #main #crisalida [data-meta-step]::before{background:var(--journey-fill)!important}
