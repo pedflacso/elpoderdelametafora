@@ -3,6 +3,29 @@
  'use strict';
  document.body.classList.add('question-led-journey');
  function mount(){
+ // Entrada a la expedición: un título, una indicación y el mapa antes del desglose.
+ const expedition=document.querySelector('.expedition-example');
+ const journey=expedition?.querySelector('.river-scroll-journey'),sourceMap=journey?.querySelector('.audiovisual-river-map');
+ if(sourceMap&&!expedition.dataset.mapFirst){
+  expedition.dataset.mapFirst='true';expedition.classList.add('expedition-map-first');
+  const header=journey.querySelector(':scope>header'),title=expedition.querySelector(':scope>h4');
+  const cue=header.querySelector('.activity-interaction-cue')||document.createElement('p');
+  cue.className='activity-interaction-cue expedition-scroll-instruction';
+  const icon=cue.querySelector('.activity-interaction-icon');
+  cue.replaceChildren();if(icon)cue.append(icon);
+  cue.append(document.createTextNode('Avanzá con el scroll: el mapa acompaña las cuatro paradas y sus conexiones.'));
+  header.replaceChildren(title,cue);journey.setAttribute('aria-labelledby',title.id);
+  expedition.querySelectorAll(':scope>p').forEach(p=>p.remove());
+  const overview=document.createElement('div');overview.className='expedition-opening-map';
+  overview.setAttribute('aria-label','Vista completa del recorrido');
+  const map=sourceMap.cloneNode(true);map.removeAttribute('data-current-stop');
+  map.querySelectorAll('[id]').forEach(e=>e.removeAttribute('id'));
+  map.querySelectorAll('[data-river-stop]').forEach(link=>{link.removeAttribute('data-river-stop');link.removeAttribute('aria-current');});
+  map.querySelector('img').loading='eager';overview.append(map);
+  const context=document.createElement('p');context.className='expedition-brief-context';
+  context.textContent='En este ejemplo ficticio, una profesora de Geografía propone una expedición para relacionar el relieve y los aportes de agua con los cambios del río. El mapa conecta los lugares; las paradas invitan a observar, comparar y revisar una explicación.';
+  header.after(overview,context);
+ }
  const marks=[
   ['.larva-connection-question','funcionen juntas'],
   ['.larva-metaphor-bridge','conectarlas'],
