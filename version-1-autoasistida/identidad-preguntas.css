@@ -124,3 +124,7 @@ body.question-led-journey #main #crisalida [data-meta-step="1"]{--journey-fill:#
 body.question-led-journey #main #crisalida [data-meta-step="2"]{--journey-fill:#eee7d0!important}
 body.question-led-journey #main #crisalida [data-meta-step]{background:transparent!important}
 body.question-led-journey #main #crisalida [data-meta-step]::before{background:var(--journey-fill)!important}
+/* Un único tono por etapa, también en los tarjetones que no contienen preguntas. */
+body.question-led-journey #main #crisalida #traslado .concept-stack-card.concept-reading-plate{background:#e9dfe7!important}
+body.question-led-journey #main #crisalida #organizar .concept-stack-card.concept-reading-plate{background:#dce7e4!important}
+body.question-led-journey #main #crisalida #dar-forma .concept-stack-card.concept-reading-plate{background:#eee7d0!important}
