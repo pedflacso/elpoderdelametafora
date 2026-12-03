@@ -1,0 +1,35 @@
+/* La lupa se integra al problema, sin una lámina independiente de revisión. */
+body #main #elegir.investigation-integrated-entry{padding-top:40px;padding-bottom:20px;margin-bottom:0;background:transparent;isolation:isolate}
+body #main #elegir.investigation-integrated-entry #choose-title{max-width:900px;margin:0 0 35px;font-size:clamp(2rem,4vw,3rem);line-height:1.25}
+body #main #elegir.investigation-integrated-entry #investigar{padding:0;background:transparent;border:0;box-shadow:none;max-width:none}
+.investigation-lens-opening{position:relative;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:30px;align-items:center;padding:25px 0 35px}
+.investigation-lens-narrative{position:relative;z-index:2}
+body #main #elegir .investigation-lens-narrative>p{font-size:1.12rem;line-height:1.9;margin:0 0 25px;color:#263c30;background:transparent}
+body #main #elegir .investigation-lens-narrative>p.lead{font-size:1.2rem;font-weight:400}
+.investigation-lens-art{position:relative;min-width:0;aspect-ratio:1;margin:0;isolation:isolate}
+.investigation-lens-table,.investigation-lens-portrait,.investigation-lens-glass{display:block;position:absolute;inset:0;background-image:url('imagenes/scrap/piezas-papel.png');background-repeat:no-repeat;background-size:300% 300%;pointer-events:none}
+.investigation-lens-table{background-position:0 50%;opacity:.8;transform:rotate(-8deg)}
+.investigation-lens-portrait{background-position:100% 0;inset:10% 3% 0 9%;transform:translateX(var(--paper-spread,0px)) rotate(5deg)}
+.investigation-lens-glass{background-position:50% 50%;inset:7% -3% -4% 4%;transform:translate(var(--lens-shift-x,0px),var(--lens-shift-y,0px)) rotate(var(--lens-turn,0deg))}
+.investigation-paper-scrap{position:absolute;background:#e7d9e3;width:44%;height:34%;left:12%;top:19%;transform:rotate(-13deg);z-index:-1;clip-path:polygon(2% 4%,97% 0,100% 94%,1% 100%)}
+.investigation-paper-scrap.scrap-b{background:#d4e2e3;left:auto;right:6%;top:42%;transform:rotate(12deg)}
+.investigation-evidence-label{position:absolute;right:6%;bottom:4%;padding:8px 20px;background:#eee7cb;color:#315b4f;font-size:1rem;font-weight:600;transform:rotate(-3deg);clip-path:polygon(2% 3%,98% 0,100% 95%,0 100%)}
+body #main #elegir .investigation-three-moments{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;padding:0;list-style:none;counter-reset:research-moment;max-width:none;margin:24px 0 35px}
+body #main #elegir .investigation-three-moments>li{position:relative;counter-increment:research-moment;padding:22px 20px 22px 53px;background:#eee1e8;color:#315b4f;border-left:2px solid #9b7d91;line-height:1.55;font-size:1rem;margin:0;min-width:0}
+body #main #elegir .investigation-three-moments>li:before{content:counter(research-moment);position:absolute;top:21px;left:19px;font-weight:700;font-size:1.2rem;color:#76506d}
+body #main #elegir .investigation-three-moments>li:nth-child(2){background:#dce8e3;border-color:#8ca89c}
+body #main #elegir .investigation-three-moments>li:nth-child(3){background:#eee6ce;border-color:#b9a96e}
+body #main #elegir .investigation-first-hypothesis{position:relative;margin:30px 0 40px;padding:30px 38px;background:#fffdf6;border:1px solid #c6afbf;border-left:7px solid #b891aa;border-radius:4px 20px 9px 12px;box-shadow:4px 5px 0 #dacbd5;translate:none!important;transform:none!important}
+body #main #elegir .investigation-first-hypothesis>h3{font-size:1.65rem;line-height:1.4;margin:0 0 20px;color:#263c30}
+body #main #elegir .investigation-first-hypothesis>p{font-size:1.05rem;line-height:1.8;margin:0 0 22px}
+body #main #elegir .investigation-first-hypothesis .workspace,body #main #elegir .investigation-first-hypothesis .notebook-prompt-sheet{background:transparent;border:0;box-shadow:none;padding:0!important;margin:0!important}
+body #main #elegir .investigation-first-hypothesis .notebook-prompt-sheet:before{display:none!important}
+body #main #elegir .investigation-first-hypothesis .note-linked-actions{margin:0}
+.investigation-case-next{padding:24px 0 10px;max-width:950px}
+.investigation-case-next h3{font-size:1.65rem;line-height:1.4;color:#315b4f;margin:0 0 18px}
+.investigation-case-next p{font-size:1.05rem;line-height:1.85;margin:0}
+body #main .research-review-disclosure[hidden]{display:none!important}
+body #main #path-workspace{padding-top:20px}
+@media(max-width:800px){.investigation-lens-opening{grid-template-columns:minmax(0,1fr);gap:0;padding:5px 0 15px}.investigation-lens-art{width:min(100%,350px);margin:0 auto;order:-1}.investigation-lens-narrative{margin-top:5px}body #main #elegir .investigation-lens-narrative>p,body #main #elegir .investigation-lens-narrative>p.lead{font-size:1.05rem;line-height:1.8}body #main #elegir .investigation-three-moments{grid-template-columns:minmax(0,1fr);gap:12px;margin-bottom:28px}body #main #elegir .investigation-three-moments>li{padding:17px 20px 17px 52px}body #main #elegir .investigation-three-moments>li:before{top:15px}body #main #elegir .investigation-first-hypothesis{padding:26px 23px}body #main #elegir .investigation-first-hypothesis>h3,.investigation-case-next h3{font-size:1.4rem}body #main #elegir.investigation-integrated-entry #choose-title{margin-bottom:20px}.investigation-evidence-label{font-size:.9rem}}
+@media(prefers-reduced-motion:reduce){.investigation-lens-glass,.investigation-lens-portrait{transform:none!important}}
+.investigation-lens-art{overflow:clip}
