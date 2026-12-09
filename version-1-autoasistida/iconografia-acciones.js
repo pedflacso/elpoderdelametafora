@@ -19,7 +19,7 @@
   });
   document.querySelectorAll('.case-scenario-preview').forEach(button=>{
    if(button.querySelector('.editorial-icon-door'))return;
-button.querySelector('.case-preview-art')?.remove();button.prepend(icon('door'));button.classList.add('editorial-scenario-action');
+button.prepend(icon('door'));button.classList.add('editorial-scenario-action');
   });
   document.querySelectorAll('.proposal-pdf-download a[href$=".pdf"]').forEach(link=>{
    if(link.querySelector('.editorial-icon-download'))return;link.prepend(icon('download'));link.classList.add('editorial-download-action');
