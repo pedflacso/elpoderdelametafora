@@ -4003,7 +4003,7 @@ function downloadNotes(){
  status.textContent='La descarga de tus notas está preparada. Guardá el archivo para conservar tu copia.';
 }
 document.getElementById('download-notes').onclick=downloadNotes;
-if('IntersectionObserver' in window){const concepts=new IntersectionObserver(entries=>{const visible=entries.filter(e=>e.isIntersecting);if(!visible.length)return;const i=Number(visible[visible.length-1].target.dataset.concept);document.querySelector('#concept-visual').dataset.concept=String(i);if(!document.getElementById('crisalida').classList.contains('continuous-reading'))document.getElementById('concept-caption').textContent='Crisálida · '+C.concepts[i].title;},{rootMargin:'-15% 0px -40% 0px'});document.querySelectorAll('.concept-step').forEach(e=>concepts.observe(e));const phases=new IntersectionObserver(entries=>{for(const entry of entries)if(entry.isIntersecting){let phase=entry.target.id;if(phase==='tu-objeto'||phase==='cierre')phase='mariposa';if(phase==='reencuentro'||phase==='elegir'||phase==='investigar')phase='caso';document.querySelectorAll('.phase a').forEach(a=>{if(a.getAttribute('href')==='#'+phase)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});}},{rootMargin:'-10% 0px -65% 0px'});document.querySelectorAll('#larva,#crisalida,#caso,#elegir,#investigar,#reencuentro,#mariposa,#tu-objeto,#cierre').forEach(e=>phases.observe(e));}
+if('IntersectionObserver' in window){const concepts=new IntersectionObserver(entries=>{const visible=entries.filter(e=>e.isIntersecting);if(!visible.length)return;const i=Number(visible[visible.length-1].target.dataset.concept);document.querySelector('#concept-visual').dataset.concept=String(i);if(!document.getElementById('crisalida').classList.contains('continuous-reading'))document.getElementById('concept-caption').textContent='Crisálida · '+C.concepts[i].title;},{rootMargin:'-15% 0px -40% 0px'});document.querySelectorAll('.concept-step').forEach(e=>concepts.observe(e));/* La navegación de etapas se sincroniza por posición en ajustes-9-diciembre.js. */}
 
 
 /* Guardado local con recuperación, degradación y borrado explícito. */
@@ -5224,7 +5224,7 @@ body.case-lab-open{overflow:hidden}
 <script src="caso-podcast.js?v=investigacion-lupa-1"></script>
 
 <link rel="stylesheet" href="reunion-noviembre.css?v=investigacion-lupa-1">
-<script src="reunion-noviembre.js?v=investigacion-lupa-1"></script>
+<script src="reunion-noviembre.js?v=ajustes-9-diciembre-1"></script>
 <link rel="stylesheet" href="mejoras-diciembre.css?v=investigacion-lupa-1">
 <script src="mejoras-diciembre.js?v=laminas-crisalida-1"></script>
 
@@ -5238,4 +5238,7 @@ body.case-lab-open{overflow:hidden}
 <script src="crisalida-laminas.js?v=laminas-crisalida-1"></script>
 
 <link rel="stylesheet" href="iconografia-acciones.css?v=iconografia-unificada-1">
-<script src="iconografia-acciones.js?v=iconografia-unificada-1"></script>
+<script src="iconografia-acciones.js?v=ajustes-9-diciembre-1"></script>
+
+<link rel="stylesheet" href="ajustes-9-diciembre.css?v=ajustes-9-diciembre-1">
+<script src="ajustes-9-diciembre.js?v=ajustes-9-diciembre-1"></script>
