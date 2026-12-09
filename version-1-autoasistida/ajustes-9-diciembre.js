@@ -4,6 +4,12 @@
  const reduced=()=>matchMedia('(prefers-reduced-motion:reduce)').matches||document.body.classList.contains('no-motion');
  const phases=[['larva','larva'],['crisalida','crisalida'],['elegir','caso'],['mariposa','mariposa']];
  function cue(){const span=document.createElement('span');span.className='journey-instruction-icon';span.setAttribute('aria-hidden','true');return span;}
+ function researchMark(){
+  const source=document.querySelector('.investigation-lens-art');if(!source)return null;
+  const mark=document.createElement('span');mark.className='investigation-mark';mark.setAttribute('aria-hidden','true');
+  [...source.children].filter(el=>!el.classList.contains('investigation-evidence-label')).forEach(el=>mark.append(el.cloneNode(true)));
+  return mark;
+ }
  function mount(){
   document.body.classList.add('editorial-december');
   // Las etapas se anuncian en la navegación y en las láminas, sin un tercer encabezado.
@@ -37,6 +43,8 @@
     if(i===2)icon.textContent='↶';li.prepend(icon);
    });
   }
+  const researchStep=document.querySelector('.investigation-moment-1');
+  if(researchStep&&!researchStep.querySelector('.investigation-mark')){const mark=researchMark();if(mark)researchStep.append(mark);}
  }
  let queued=false;
  function update(){
@@ -45,6 +53,8 @@
   let active='larva';const cut=Math.min(innerHeight*.32,250);
   phases.forEach(([id,phase])=>{const node=document.getElementById(id);if(node&&node.getBoundingClientRect().top<=cut)active=phase;});
   document.querySelectorAll('.phase a').forEach(link=>{if(link.getAttribute('href')==='#'+active)link.setAttribute('aria-current','location');else link.removeAttribute('aria-current');});
+  const rail=document.querySelector('.reading-map-art'),current=document.querySelector('.reading-map [data-map-target][aria-current="location"]');
+  if(rail){if(!rail.querySelector('.investigation-mark')){const mark=researchMark();if(mark)rail.append(mark);}rail.classList.toggle('research-composite',['elegir','caso','path-workspace'].includes(current?.dataset.mapTarget));}
   const tour=document.querySelector('.investigation-scroll-tour');if(!tour)return;
   const art=tour.querySelector('.investigation-lens-art'),beats=[...tour.querySelectorAll('.investigation-lens-narrative>p,.investigation-three-moments>li')];
   let step=0;beats.forEach((node,i)=>{if(node.getBoundingClientRect().top<innerHeight*.52)step=i;});
