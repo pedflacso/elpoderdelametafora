@@ -56,7 +56,7 @@
  function update(){queued=false;const middle=Math.min(innerHeight*.48,450),candidates=allCards.filter(c=>{const r=c.getBoundingClientRect();return r.bottom>155&&r.top<innerHeight*.8});const active=[...candidates].reverse().find(c=>c.getBoundingClientRect().top<=middle)||candidates[0];if(!active)return;const phase=Number(active.dataset.stackPhase);if(active!==current){current=active;allCards.forEach(c=>c.classList.toggle('stack-active',c===active));root.dataset.stackPhase=String(phase);text.textContent=active.dataset.drawingMeaning;planner.style.backgroundPosition=[0,50,100][phase]+'% 0';companion.dataset.phase=phase;}
   const r=active.getBoundingClientRect(),amount=Math.max(-1,Math.min(1,(middle-r.top)/Math.max(1,r.height)));visual.style.setProperty('--stack-drift',(amount*7).toFixed(2)+'px');}
  function schedule(){if(!queued){queued=true;requestAnimationFrame(update);}}
- function resize(){allCards.forEach((c,i)=>{c.style.setProperty('--stack-order',String(i));c.classList.toggle('stack-card-tall',c.scrollHeight>innerHeight-235);});schedule();}
+ function resize(){allCards.forEach((c,i)=>{c.style.setProperty('--stack-order',String(i));if(!root.classList.contains('laminas-crisalida'))c.classList.toggle('stack-card-tall',c.scrollHeight>innerHeight-235);});schedule();}
  addEventListener('scroll',schedule,{passive:true});addEventListener('resize',resize);new ResizeObserver(resize).observe(root);resize();
 })();
 
