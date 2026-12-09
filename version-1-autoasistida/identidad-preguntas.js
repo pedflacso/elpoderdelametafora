@@ -42,7 +42,7 @@
  marks.forEach(([selector,phrase])=>document.querySelectorAll(selector).forEach(el=>{if(el.textContent.includes('¿'))highlight(el,phrase);}));
  // La pregunta de Nombrar ocupa su propia capa; la consigna completa permanece en el cuaderno.
  const first=document.querySelector('#traslado .concept-stack-card');
- if(first&&!first.querySelector('.naming-guiding-question')){const p=document.createElement('p');p.className='naming-guiding-question';p.textContent='Pensá en una metáfora que conozcas. ¿Qué pone en relación? ¿Qué te ayuda a ver?';highlight(p,'¿Qué te ayuda a ver?');first.querySelector('.concept-layer-copy').append(p);}
+ if(first&&!document.querySelector('#traslado .naming-guiding-question')){const p=document.createElement('p');p.className='naming-guiding-question';p.textContent='Pensá en una metáfora que conozcas. ¿Qué pone en relación? ¿Qué te ayuda a ver?';highlight(p,'¿Qué te ayuda a ver?');first.querySelector('.concept-layer-copy').append(p);}
  document.querySelectorAll('#crisalida .design-question').forEach(q=>q.closest('.concept-stack-card')?.classList.add('question-visual-layer'));
  const hypothesis=document.querySelector('.investigation-first-hypothesis');
  if(hypothesis&&!hypothesis.querySelector('.question-moment-label')){const title=hypothesis.querySelector(':scope>h3');const label=document.createElement('p');label.className='question-moment-label';label.textContent=title.textContent;title.before(label);title.textContent='Antes de investigar, ¿qué te parece que podría estar pasando?';highlight(title,'¿qué te parece que podría estar pasando?');}
