@@ -1,0 +1,2 @@
+/* Las conexiones conservan su animación; solo medimos el espacio de la escena. */
+(()=>{const journey=document.querySelector('.butterfly-flap-journey'),scene=journey?.querySelector('.butterfly-layer-scene');if(!scene)return;let pending=false;function measure(){pending=false;journey.style.setProperty('--butterfly-scene-height',Math.ceil(scene.getBoundingClientRect().height)+'px');}const observer=new ResizeObserver(()=>{if(!pending){pending=true;requestAnimationFrame(measure);}});observer.observe(scene);document.fonts?.ready.then(measure);measure();})();

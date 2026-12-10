@@ -1,0 +1,6 @@
+/* La escena reserva su altura real, incluso con una explicación abierta. */
+body #main #mariposa .butterfly-flap-journey{height:calc(var(--butterfly-scene-height,100svh) + 160svh);min-height:260svh;isolation:isolate}
+body #main #mariposa .butterfly-flap-journey .butterfly-layer-scene{height:auto;min-height:calc(100svh - var(--reading-header-height,90px) - 24px);top:calc(var(--reading-header-height,90px) + 12px);padding-bottom:28px;box-sizing:border-box}
+body #main #mariposa .butterfly-layer-scene .story-grid{flex-shrink:0}
+body #main #mariposa .butterfly-contributions{position:relative;clear:both}
+@media(prefers-reduced-motion:reduce),(max-height:650px){body #main #mariposa .butterfly-flap-journey{height:auto;min-height:0}body #main #mariposa .butterfly-flap-journey .butterfly-layer-scene{position:relative;top:auto;min-height:0}}
