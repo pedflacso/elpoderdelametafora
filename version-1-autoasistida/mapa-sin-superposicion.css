@@ -1,0 +1,36 @@
+/* Columna real para el mapa: el ancho se descuenta también de las escenas amplias. */
+.reading-layout{display:grid;grid-template-columns:minmax(0,1fr);align-items:start;width:100%;min-width:0}
+.reading-layout>#main{grid-column:1;grid-row:1;min-width:0}
+body.reading-map-aside-open .reading-layout{grid-template-columns:minmax(0,1fr) 244px}
+body .reading-map[data-map-layout="sidebar"]{grid-column:2;grid-row:1;position:sticky!important;top:calc(var(--reading-header-height,80px) + 12px)!important;bottom:auto!important;left:auto!important;right:auto!important;align-self:start;width:220px!important;margin:12px!important;padding:15px!important;max-height:calc(100svh - var(--reading-header-height,80px) - 100px)!important;overflow:auto;font-size:.95rem;line-height:1.5;box-sizing:border-box}
+body .reading-map[data-map-layout="sidebar"] summary{display:flex!important;flex-direction:column;align-items:center;gap:10px;text-align:center;background:#fbfaf3}
+body .reading-map[data-map-layout="sidebar"] .reading-map-art{width:70px!important;height:70px!important;flex:none}
+body .reading-map[data-map-layout="sidebar"] .reading-map-heading{display:block!important;font-size:1rem;line-height:1.4}
+body .reading-map[data-map-layout="sidebar"] .reading-map-current{display:block!important;font-size:1.1rem;line-height:1.4;min-height:0;white-space:normal!important;text-overflow:clip;overflow:visible}
+body .reading-map[data-map-layout="sidebar"] .reading-map-disclosure{font-size:.95rem;line-height:1.4}
+body .reading-map[data-map-layout="sidebar"] ol{display:grid;grid-template-columns:1fr!important;gap:4px;max-height:none;overflow:visible;padding:0;margin-top:16px}
+body .reading-map[data-map-layout="sidebar"] a{display:block;font-size:.95rem;line-height:1.45;min-height:44px;padding:10px 7px 10px 13px}
+/* En pantallas estrechas, abrir el mapa lleva a una vista dentro del flujo, sobre el contenido. */
+body.reading-map-inline-open .reading-layout>#main{grid-row:2}
+body .reading-map[data-map-layout="inline"]{position:relative!important;inset:auto!important;grid-column:1;grid-row:1;width:calc(100% - 40px)!important;max-width:900px!important;max-height:none!important;margin:20px auto!important;padding:24px!important;overflow:visible;scroll-margin-top:calc(var(--reading-header-height,80px) + 16px);background:#fbfaf3;box-sizing:border-box}
+body .reading-map[data-map-layout="inline"] summary{display:grid!important;grid-template-columns:70px minmax(0,1fr) auto!important;grid-template-rows:auto auto!important;gap:6px 16px;align-items:center;text-align:left}
+body .reading-map[data-map-layout="inline"] .reading-map-art{grid-column:1;grid-row:1/3;width:70px!important;height:70px!important}
+body .reading-map[data-map-layout="inline"] .reading-map-heading{display:block!important;grid-column:2;grid-row:1;font-size:1rem}
+body .reading-map[data-map-layout="inline"] .reading-map-current{grid-column:2;grid-row:2;display:block;font-size:1.1rem;line-height:1.4;white-space:normal!important;overflow:visible;min-height:0}
+body .reading-map[data-map-layout="inline"] .reading-map-disclosure{grid-column:3;grid-row:1/3;font-size:.95rem}
+body .reading-map[data-map-layout="inline"] ol{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px 20px;max-height:none!important;overflow:visible;margin-top:20px}
+body .reading-map[data-map-layout="inline"] a{display:block;font-size:1rem;line-height:1.5;padding:10px 12px;min-height:44px}
+/* El mapa cerrado vuelve a un control compacto; no queda un panel vacío al costado. */
+body .reading-map[data-map-layout="compact"]{position:fixed!important;top:auto!important;left:auto!important;right:12px!important;bottom:82px!important;width:min(370px,calc(100vw - 24px))!important;max-height:none!important;margin:0!important;padding:12px!important;box-sizing:border-box}
+body .reading-map[data-map-layout="compact"] summary{display:grid!important;grid-template-columns:50px minmax(0,1fr) auto!important;grid-template-rows:auto!important;align-items:center;gap:10px;text-align:left;min-height:42px}
+body .reading-map[data-map-layout="compact"] .reading-map-art{grid-column:1;grid-row:1;width:48px!important;height:48px!important}
+body .reading-map[data-map-layout="compact"] .reading-map-heading{display:none!important}
+body .reading-map[data-map-layout="compact"] .reading-map-current{grid-column:2;grid-row:1;display:block;min-height:0;font-size:.9rem;line-height:1.4;white-space:normal;overflow:visible}
+body .reading-map[data-map-layout="compact"] .reading-map-disclosure{grid-column:3;grid-row:1;font-size:.85rem;line-height:1.4}
+body .reading-map[data-map-layout="compact"] progress{margin-top:8px;height:3px}
+/* Las escenas usan el ancho de lectura disponible, no el ancho que ocupa el mapa. */
+body.editorial-december .reading-layout #main #crisalida #dar-forma .expedition-example{width:min(1500px,calc(var(--reading-content-width,100vw) - 64px))!important;max-width:none!important;margin-left:calc((100% - min(1500px,calc(var(--reading-content-width,100vw) - 64px)))/2)!important}
+.reading-layout .stage-band::before,.reading-layout .stage-band::after,.reading-layout :is(.stage-sketches,.sketch-field,.box-ambient){left:calc((100% - var(--reading-content-width,100vw))/2)!important;width:var(--reading-content-width,100vw)!important}
+body .reading-layout #main #entrada-hilos figure{width:var(--reading-content-width,100vw)!important}
+@media(max-width:800px){body.editorial-december .reading-layout #main #crisalida #dar-forma .expedition-example{width:100%!important;margin-left:0!important}}
+@media(max-width:600px){body .reading-map[data-map-layout="inline"]{padding:20px!important;width:calc(100% - 30px)!important}body .reading-map[data-map-layout="inline"] summary{grid-template-columns:55px minmax(0,1fr)!important;gap:8px 12px}body .reading-map[data-map-layout="inline"] .reading-map-art{width:55px!important;height:55px!important}body .reading-map[data-map-layout="inline"] .reading-map-disclosure{grid-column:1/-1;grid-row:3;justify-self:end}body .reading-map[data-map-layout="inline"] ol{grid-template-columns:1fr!important;gap:4px}body .reading-map[data-map-layout="inline"] .reading-map-current{font-size:1rem}}
