@@ -68,3 +68,26 @@ body.trial-design-system .wave-player .wave-volume{display:flex;flex-wrap:wrap;g
 body.trial-design-system .wave-player .wave-volume input{inline-size:min(100%,14rem);max-inline-size:100%;min-inline-size:0}
 @media(max-width:47.99rem){body.trial-design-system #case-lab-dialog.case-scroll-dialog[open]{overflow-y:auto!important;grid-template-rows:auto minmax(min(40svh,15rem),1fr) auto!important}body.trial-design-system #case-lab-dialog .case-lab-header{position:relative!important}}
 body.trial-design-system #main #mariposa .connection-buttons button[aria-pressed=true]{outline:.12rem solid #76506d!important;outline-offset:.12rem}
+
+/* Composición editorial: preguntas centradas y cajas acordes al contenido. */
+body.trial-design-system #main :is(.trial-question-paper,.trial-question-source){margin-inline:auto!important;text-align:center!important;inline-size:fit-content!important;max-inline-size:min(100%,68ch)!important;box-sizing:border-box;background:linear-gradient(#e9e0e999,#e9e0e999),url('diseno-prueba/papel-preguntas.webp') center/cover!important;clip-path:polygon(0 1%,18% 0,37% 1%,61% 0,83% 1%,100% 0,100% 96%,86% 98%,72% 96%,56% 100%,39% 97%,22% 99%,8% 96%,0 98%)!important}
+body.trial-design-system #main :is(.crisalida-notebook,.investigation-first-hypothesis,.investigation-case-next){inline-size:min(100%,76ch)!important;max-inline-size:76ch!important;min-block-size:0!important;height:auto!important;margin-inline:auto!important;padding:clamp(1rem,3vw,2rem)!important;box-sizing:border-box}
+body.trial-design-system #main :is(.crisalida-notebook,.investigation-first-hypothesis,.investigation-case-next)>:is(p,h3){margin-inline:auto!important}
+body.trial-design-system #main :is(.crisalida-notebook,.investigation-first-hypothesis)>h3{text-align:center}
+body.trial-design-system #main :is(.investigation-first-hypothesis,.crisalida-notebook) .note-linked-actions{justify-content:center!important}
+body.trial-design-system #main .investigation-first-hypothesis :is(.notebook-entry,.note-linked-action){max-inline-size:100%;white-space:normal;inline-size:fit-content}
+body.trial-design-system #main .lamina-question{min-block-size:0!important;height:auto!important;padding-block:clamp(1rem,3vw,2rem)!important}
+body.trial-design-system #main #tu-objeto .proposal-download{max-inline-size:76ch!important;inline-size:100%;margin:clamp(1.5rem,4vw,3rem) auto!important;padding:0!important;background:transparent!important;min-height:0!important}
+body.trial-design-system #main .proposal-download :is(.metaphor-scheme-brand,.metaphor-scheme-start,.metaphor-scheme-grid,figcaption){display:none!important}
+body.trial-design-system #main #tu-objeto .proposal-download>h3,body.trial-design-system #main #tu-objeto .proposal-download header h3{font-size:calc(var(--product-body) + .125rem)!important;line-height:1.5!important;padding:1.25rem 1.5rem 1.75rem!important;margin:0 auto 1.5rem!important;text-align:center!important}
+body.trial-design-system #main .proposal-download-content{padding:clamp(1rem,3vw,2rem);background:#fbfaf3;border-block-start:.2rem solid #b891aa;text-align:center}
+body.trial-design-system #main .proposal-download-content>p{margin-inline:auto!important;text-align:center}
+body.trial-design-system #main a.product-pdf-button{display:flex;justify-content:center;gap:.65rem;flex-wrap:wrap;inline-size:fit-content;max-inline-size:100%;margin:1rem auto;padding:.9rem 1.25rem;border-radius:.6rem;background:#315b50;color:#fff;text-decoration:none;font-weight:650;line-height:1.5;min-height:2.75rem}
+body.trial-design-system #main a.product-pdf-button span{font-size:1.5rem;line-height:1}
+body.trial-design-system #main a.product-pdf-button small{font-size:.9rem;font-weight:400}
+body.trial-design-system #main a.product-pdf-secondary{background:#eadae4;color:#50364a;border:1px solid #b891aa}
+body.trial-design-system #main .product-kit-intro{margin-block-start:1.75rem}
+body.trial-design-system #main .product-download-help{font-size:.9rem!important;margin-block-end:0}
+body.trial-design-system #main a.product-pdf-button{color:#ffffff!important}
+body.trial-design-system #main a.product-pdf-secondary{color:#50364a!important}
+body.trial-design-system #main a.product-pdf-button :is(span,small){color:inherit!important}

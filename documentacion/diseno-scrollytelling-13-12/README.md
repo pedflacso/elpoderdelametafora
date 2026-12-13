@@ -57,3 +57,7 @@ Se integra la versión ajustada en `index.html`; `prueba-diseno.html` conserva e
 Verificación en Chromium: 360, 390, 768, 1024, 1440 y 1920 px, once momentos del recorrido por ancho. Sin desbordes horizontales ni errores JavaScript registrados; controles visibles de al menos 44 px. Cuerpo de 18 a 19,8 px; preguntas aproximadamente 2 px mayores, con énfasis por color. Ampliación del texto al 200 % sin desborde horizontal. Animaciones detenidas con Reducir movimiento. Cuaderno y escenario comprobados en 360, 768 y 1440 px, sin modificar notas guardadas.
 
 Optimización: HTML de unos 15 MB a 736 KB; 27 recursos de imagen de 40,2 MB a 8,25 MB, conservando originales; fuentes WOFF y carga diferida de animaciones. Simulación local de 4G: primera pintura con contenido de 1,5 s, pero elemento principal de 6,9 s y preparación completa de 16,4 s; rendimiento todavía mejorable. No equivale a una medición de dispositivos reales ni certificación completa WCAG. Safari real pendiente.
+
+## Composición compacta y descargables
+
+Preguntas centradas sobre papel rasgado, bloques de hipótesis y pausa ajustados a la medida de lectura y sin altura mínima innecesaria. El cuadro final se convierte en un cierre breve con dos descargas: guía propia de dos páginas (cuatro ejes y espacio para responder) y kit original aportado, conservado sin cambios (tres páginas, doce campos rellenables). Los PDF no dependen de la función de imprimir del navegador. Se verificaron descargas reales y composición en los seis anchos establecidos.
