@@ -26,3 +26,11 @@ Prueba con Chromium/Playwright: 1440, 1024 y 390 px de ancho, altura 1000 px. Ca
 2. Revisar descripción de Recursos en el original de Larva (repite Contenidos); no se retocó el archivo recibido.
 3. Revisar con el equipo si se mantiene la mano del cuaderno.
 4. Validar en Safari real: no disponible en el entorno. Se entregan posters transparentes como fallback.
+
+## Correcciones de la revisión
+
+- La placa de Diseñar se limita a su pregunta correspondiente. Se excluyen explícitamente la expedición y las preguntas del río; su contenido se conserva sin sustituciones.
+- Metamorfosis e indicador de scroll se reproducen con fotogramas RGBA originales en un canvas transparente. Se elimina la dependencia de la reproducción WebM con alfa, que en ciertos navegadores producía un rectángulo negro. La transformación dura cuatro segundos al entrar en vista y se puede volver a ver al salir y regresar. Con reducción de movimiento se muestra un fotograma estático.
+- «De los materiales a un recorrido» recupera el título, propósito y tres decisiones en HTML original. Una consigna visible explica cómo recorrerlo con el scroll. Del diseño recibido se usa la ilustración recortada; las etiquetas de la imagen dejan de aparentar controles.
+
+Verificación de estas correcciones: se comprueba el canal alfa del canvas (esquina con alfa 0), avance efectivo de fotogramas al entrar en vista, cuatro preguntas distintas del río sin clases de sustitución, una sola placa de Diseñar, tres pasos originales de curaduría y detención de fotogramas al activar reducción de movimiento. Prueba a 1440 y 390 px.
