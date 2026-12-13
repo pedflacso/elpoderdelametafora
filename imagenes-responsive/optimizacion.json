@@ -1,0 +1,164 @@
+[
+  {
+    "src": "imagenes/iconografia/etapas-propuesta.png",
+    "dest": "imagenes-responsive/iconografia/etapas-propuesta.webp",
+    "before": 2357272,
+    "after": 514342
+  },
+  {
+    "src": "imagenes/iconografia/crisalida-simbolos.png",
+    "dest": "imagenes-responsive/iconografia/crisalida-simbolos.webp",
+    "before": 201893,
+    "after": 82116
+  },
+  {
+    "src": "imagenes/iconografia/acciones-transparentes.png",
+    "dest": "imagenes-responsive/iconografia/acciones-transparentes.webp",
+    "before": 859864,
+    "after": 156654
+  },
+  {
+    "src": "imagenes/scrap/odetti-curaduria-2026-9d81b352.png",
+    "dest": "imagenes-responsive/scrap/odetti-curaduria-2026-9d81b352.webp",
+    "before": 3001140,
+    "after": 536352
+  },
+  {
+    "src": "imagenes/scrap/caja-archivo-alternativa.png",
+    "dest": "imagenes-responsive/scrap/caja-archivo-alternativa.webp",
+    "before": 2421768,
+    "after": 321420
+  },
+  {
+    "src": "imagenes/scrap/mano-escritura.png",
+    "dest": "imagenes-responsive/scrap/mano-escritura.webp",
+    "before": 2001848,
+    "after": 211530
+  },
+  {
+    "src": "imagenes/scrap/caminos-sketchbook.png",
+    "dest": "imagenes-responsive/scrap/caminos-sketchbook.webp",
+    "before": 3086077,
+    "after": 620844
+  },
+  {
+    "src": "imagenes/scrap/escenas-educativas.png",
+    "dest": "imagenes-responsive/scrap/escenas-educativas.webp",
+    "before": 2667425,
+    "after": 419588
+  },
+  {
+    "src": "imagenes/scrap/retratos-testimonios.png",
+    "dest": "imagenes-responsive/scrap/retratos-testimonios.webp",
+    "before": 3312382,
+    "after": 670596
+  },
+  {
+    "src": "imagenes/scrap/piezas-papel.png",
+    "dest": "imagenes-responsive/scrap/piezas-papel.webp",
+    "before": 1746315,
+    "after": 402584
+  },
+  {
+    "src": "imagenes/scrap/iconos-grafito.png",
+    "dest": "imagenes-responsive/scrap/iconos-grafito.webp",
+    "before": 1156353,
+    "after": 463220
+  },
+  {
+    "src": "imagenes/voces/laura-martinez-marcos.jpg",
+    "dest": "imagenes-responsive/voces/laura-martinez-marcos.webp",
+    "before": 139468,
+    "after": 176456
+  },
+  {
+    "src": "imagenes/texturas-propuestas/veladuras.jpg",
+    "dest": "imagenes-responsive/texturas-propuestas/veladuras.webp",
+    "before": 60012,
+    "after": 61082
+  },
+  {
+    "src": "imagenes/texturas-propuestas/trama.jpg",
+    "dest": "imagenes-responsive/texturas-propuestas/trama.webp",
+    "before": 86194,
+    "after": 94914
+  },
+  {
+    "src": "imagenes/texturas-propuestas/hilos.jpg",
+    "dest": "imagenes-responsive/texturas-propuestas/hilos.webp",
+    "before": 71320,
+    "after": 70376
+  },
+  {
+    "src": "imagenes/grafismos/mariposa-montaje-8ab1940a.png",
+    "dest": "imagenes-responsive/grafismos/mariposa-montaje-8ab1940a.webp",
+    "before": 1689179,
+    "after": 276638
+  },
+  {
+    "src": "imagenes/grafismos/crisalida-80c32686.png",
+    "dest": "imagenes-responsive/grafismos/crisalida-80c32686.webp",
+    "before": 1076422,
+    "after": 399114
+  },
+  {
+    "src": "imagenes/grafismos/lamina-grafismos-suaves.png",
+    "dest": "imagenes-responsive/grafismos/lamina-grafismos-suaves.webp",
+    "before": 2246883,
+    "after": 271926
+  },
+  {
+    "src": "imagenes/grafismos/larva-menos-erguida-56f800b2.png",
+    "dest": "imagenes-responsive/grafismos/larva-menos-erguida-56f800b2.webp",
+    "before": 1347698,
+    "after": 88588
+  },
+  {
+    "src": "imagenes/grafismos/alita-eclosion-ba8e89d9.png",
+    "dest": "imagenes-responsive/grafismos/alita-eclosion-ba8e89d9.webp",
+    "before": 1086643,
+    "after": 87826
+  },
+  {
+    "src": "imagenes/grafismos/larva-4cc05216.png",
+    "dest": "imagenes-responsive/grafismos/larva-4cc05216.webp",
+    "before": 1553647,
+    "after": 602242
+  },
+  {
+    "src": "imagenes/grafismos/crisalida-montaje-e37f4378.png",
+    "dest": "imagenes-responsive/grafismos/crisalida-montaje-e37f4378.webp",
+    "before": 1485225,
+    "after": 139546
+  },
+  {
+    "src": "imagenes/grafismos/mariposa-86a20bed.png",
+    "dest": "imagenes-responsive/grafismos/mariposa-86a20bed.webp",
+    "before": 1738239,
+    "after": 620298
+  },
+  {
+    "src": "imagenes/grafismos/eclosion-f2c91b6f.png",
+    "dest": "imagenes-responsive/grafismos/eclosion-f2c91b6f.webp",
+    "before": 1101055,
+    "after": 427674
+  },
+  {
+    "src": "imagenes/grafismos/eclosion-montaje-8e96361f.png",
+    "dest": "imagenes-responsive/grafismos/eclosion-montaje-8e96361f.webp",
+    "before": 1757227,
+    "after": 187640
+  },
+  {
+    "src": "imagenes/grafismos/larva-montaje-60442372.png",
+    "dest": "imagenes-responsive/grafismos/larva-montaje-60442372.webp",
+    "before": 1015604,
+    "after": 189322
+  },
+  {
+    "src": "imagenes/grafismos/larva-montaje-6dd7bb93.png",
+    "dest": "imagenes-responsive/grafismos/larva-montaje-6dd7bb93.webp",
+    "before": 928970,
+    "after": 158160
+  }
+]
