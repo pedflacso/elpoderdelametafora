@@ -1,0 +1,41 @@
+body.trial-design-system{color-scheme:light;--trial-plum:#6e4665}
+body.trial-design-system .trial-icon{background:var(--trial-icon) center/contain no-repeat!important;position:relative}
+body.trial-design-system .trial-icon>*{visibility:hidden!important}
+body.trial-design-system .trial-icon::before,body.trial-design-system .trial-icon::after{display:none!important}
+body.trial-design-system .concept-progress-nav [data-meta-step]{background:#e9dce5!important;border-radius:3px 14px 2px 9px!important;padding:16px 24px!important;display:inline-flex;align-items:center;gap:12px;min-height:100px}
+body.trial-design-system .concept-progress-nav [data-meta-step="1"]{background:#d8e5e4!important}body.trial-design-system .concept-progress-nav [data-meta-step="2"]{background:#ece7d4!important}
+body.trial-design-system .crisalida-phase-icon{width:76px!important;height:76px!important;flex:0 0 76px!important}
+body.trial-design-system .concept-progress-nav .crisalida-phase-icon{width:90px!important;height:90px!important;flex-basis:90px!important}
+body.trial-design-system .trial-design-plate{display:block;margin:36px auto!important;max-width:1100px;width:100%;padding:0;background:none;box-sizing:border-box;position:relative}
+body.trial-design-system #main .trial-design{display:block;width:100%;height:auto;max-height:none!important;object-fit:contain;transform:none;opacity:1;position:relative;inset:auto;margin:0}
+body.trial-design-system #main .trial-question-plate{max-width:900px;margin:30px auto!important;min-height:0}
+body.trial-design-system #main .trial-question-source,body.trial-design-system .trial-original-art{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:normal!important;min-height:0!important;border:0!important}
+body.trial-design-system #main .trial-larva-closing>.larva-connection-question,body.trial-design-system #main .trial-larva-closing>.larva-metaphor-bridge{display:none!important}
+body.trial-design-system #main .trial-larva-closing>.component-relation-map{display:none!important}
+body.trial-design-system #main .butterfly-contributions{min-height:0;margin-top:80px;padding:0;max-width:1100px}
+body.trial-design-system #main .trial-route-art> :not(.trial-design){display:none!important}
+body.trial-design-system #main .trial-route-art{background:none!important;min-height:0;height:auto!important;aspect-ratio:auto!important;padding:0;overflow:visible}
+body.trial-design-system #main .trial-route-art::before,body.trial-design-system #main .trial-route-art::after{display:none!important}
+body.trial-design-system .trial-eclosion-closing{max-width:1000px}
+.trial-metamorphosis{height:75svh;min-height:400px;display:flex;align-items:center;justify-content:center;background:#dce5c8;position:relative;margin:60px 0;isolation:isolate;overflow:hidden}
+.trial-metamorphosis video{display:block;height:100%;width:100%;object-fit:contain;max-width:1100px}
+.trial-scroll-cue{display:inline-block;position:relative;width:70px;height:100px;flex:0 0 70px;transition:opacity .35s;overflow:hidden;vertical-align:middle;pointer-events:none}
+.trial-scroll-cue video{position:absolute;max-width:none!important;width:240px;height:135px;left:-85px;top:-17px;object-fit:contain}
+.trial-scroll-cue.is-used{opacity:.12}
+body.trial-design-system .crisalida-layer-instruction{display:flex!important;align-items:center;justify-content:center;gap:12px}
+body.trial-design-system .crisalida-layer-instruction>.journey-instruction-icon{display:none}
+.trial-version-badge{position:fixed;left:12px;bottom:12px;background:#fbfaf3;color:#6e4665;z-index:40;font:600 13px 'Source Sans 3',sans-serif;padding:10px 14px;border:1px solid #ab91a3;border-radius:20px;text-decoration:none;box-shadow:0 3px 12px #263c3014}
+@media(max-width:800px){body.trial-design-system .concept-progress-nav [data-meta-step]{min-height:84px;padding:10px!important;gap:6px;flex-direction:column;font-size:1rem!important}body.trial-design-system .concept-progress-nav .crisalida-phase-icon{width:60px!important;height:60px!important;flex-basis:60px!important}body.trial-design-system #main .trial-question-source{position:relative!important;width:auto!important;height:auto!important;padding:20px!important;margin:20px 0!important;overflow:visible!important;clip-path:none!important;font-size:1.5rem!important;line-height:1.45!important;background:#ede6ec;white-space:normal!important}body.trial-design-system #main .trial-question-source+.trial-question-plate{display:none!important}.trial-metamorphosis{height:55svh;min-height:300px}.trial-version-badge{font-size:11px;max-width:135px;bottom:8px;left:8px}.trial-scroll-cue{width:50px;height:74px;flex-basis:50px}.trial-scroll-cue video{width:190px;height:107px;left:-70px;top:-16px}}
+@media(prefers-reduced-motion:reduce){.trial-scroll-cue{transition:none}.trial-metamorphosis{height:50svh;min-height:300px}}
+body.trial-design-system #main .trial-larva-closing>.relation-complete{display:none!important}
+body.trial-design-system #main .trial-design-plate{scroll-margin-top:110px}
+body.trial-design-system #main .trial-route-art .trial-design{position:relative!important;inset:auto!important;width:100%!important;height:auto!important;max-width:100%!important;display:block!important;opacity:1!important;background:none!important}
+body.trial-design-system #main .trial-design-plate figcaption{font-size:1.1rem;line-height:1.7;padding:20px 16px;background:#fbfaf3;border-left:3px solid #ab91a3;display:none}
+@media(max-width:800px){body.trial-design-system #main .trial-design-plate figcaption{display:block}body.trial-design-system #main .trial-question-plate figcaption{display:none}}
+.trial-help-icon{display:inline-block;width:64px;height:64px;vertical-align:middle;margin-right:12px}
+body.trial-design-system #main .trial-curation-scheme>:is(h4,.curation-purpose,.curation-materials,.layer-curation-visual){display:none!important}
+body.trial-design-system #main .trial-curation-scheme .curation-diagram{display:block!important}
+body.trial-design-system #main .trial-curation-scheme .curation-diagram>li{position:relative!important;inset:auto!important;margin:28px 0!important;max-width:900px;width:100%;box-sizing:border-box}
+body.trial-design-system #main .trial-curation-scheme .curation-diagram{padding-left:0!important}
+body.trial-design-system #main .trial-curation-scheme>.trial-design-plate{z-index:3;opacity:1!important;visibility:visible!important;transform:none!important}
+body.trial-design-system #main .trial-curation-scheme>.trial-design-plate>.trial-design{opacity:1!important;visibility:visible!important;filter:none!important}
