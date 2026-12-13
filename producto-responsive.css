@@ -1,0 +1,70 @@
+/* Escala mobile-first de producto. Solo se carga en la versión de prueba. */
+body.trial-design-system{--space-1:.25rem;--space-2:.5rem;--space-3:1rem;--space-4:1.5rem;--space-5:2rem;--space-6:3rem;--space-7:4rem;--product-body:clamp(1rem,.25vw + .95rem,1.1rem);--product-leading:1.55;--product-measure:68ch;--product-touch:2.75rem;--product-gutter:clamp(1rem,2.5vw,2rem);--reading-rail-width:clamp(13rem,17vw,15rem);--reading-size:var(--product-body)!important;--entry-size:var(--product-body)!important}
+body.trial-design-system #main{min-inline-size:0;font-size:var(--product-body);line-height:var(--product-leading);overflow-wrap:break-word}
+body.trial-design-system #main p:not(.trial-question-paper):not(.trial-question-source){font-size:var(--product-body)!important;line-height:var(--product-leading)!important;max-inline-size:var(--product-measure)}
+body.trial-design-system :is(button,summary,input:not([type=hidden]),select){min-block-size:var(--product-touch)!important;min-inline-size:var(--product-touch);box-sizing:border-box}
+body.trial-design-system :is(button,summary){touch-action:manipulation}
+body.trial-design-system :is(a,button,summary,input,select,textarea):focus-visible{outline:.18rem solid #76506d!important;outline-offset:.18rem!important}
+body.trial-design-system #main a,body.trial-design-system .phase a,body.trial-design-system .reading-map a,body.trial-design-system .trial-version-badge{min-block-size:var(--product-touch)!important;min-inline-size:var(--product-touch);display:inline-flex;align-items:center;box-sizing:border-box;padding-block:var(--space-1)}
+body.trial-design-system .reading-map a{display:flex!important}
+body.trial-design-system summary{padding-block:var(--space-2)!important}
+body.trial-design-system .header-inner{flex-wrap:wrap;gap:var(--space-2)}
+body.trial-design-system .phase{gap:var(--space-2);flex-wrap:wrap}
+body.trial-design-system .phase a{font-size:clamp(1rem,1.3vw,1.2rem);line-height:1.4;padding-inline:var(--space-2)}
+body.trial-design-system .trial-version-badge{max-inline-size:min(13rem,38vw);font-size:.75rem;line-height:1.35;padding:var(--space-2) var(--space-3)}
+body.trial-design-system #main :is(article,section,figure,.story-grid,.metaphor-scheme-card,.concept-layer-copy){min-inline-size:0;box-sizing:border-box}
+body.trial-design-system #main .trial-design{max-inline-size:100%;block-size:auto;object-fit:contain;aspect-ratio:attr(width number)/attr(height number)}
+body.trial-design-system #main :is(.trial-design-plate,.proposal-metaphor-graphic){margin-block:var(--space-5)!important}
+body.trial-design-system #main :is(.trial-question-paper,.trial-question-source){max-inline-size:min(100%,var(--product-measure));overflow-wrap:break-word}
+body.trial-design-system #main [id]{scroll-margin-block-start:calc(var(--reading-header-height,5rem) + var(--space-3))}
+body.trial-design-system .wave-player-main{flex-wrap:wrap;gap:var(--space-2)}
+body.trial-design-system .wave-player :is(.wave-seek,.wave-position){min-inline-size:0;max-inline-size:100%}
+body.trial-design-system :is(dialog,.notes-dialog,.case-lab-dialog){max-inline-size:calc(100vw - 2 * var(--space-3));max-block-size:calc(100svh - 2 * var(--space-3));box-sizing:border-box}
+body.trial-design-system :is(.notes-dialog,.case-lab-dialog) p{font-size:var(--product-body)!important;line-height:var(--product-leading)!important}
+body.trial-design-system .notes-dialog textarea{font-size:1rem;max-inline-size:100%;box-sizing:border-box}
+body.trial-design-system #main #mariposa .ink-node dt{font-size:.9rem!important;line-height:1.4!important;white-space:normal!important;max-inline-size:100%}
+body.trial-design-system #main #mariposa .connection-buttons button{font-size:.95rem!important;min-block-size:var(--product-touch)!important;white-space:normal;overflow-wrap:break-word}
+body.trial-design-system #main .metaphor-scheme-grid{gap:var(--space-4)}
+body.trial-design-system #main #tu-objeto .trial-paper-proposal .metaphor-scheme-card{padding:var(--space-4) var(--space-4) var(--space-5);min-block-size:0}
+body.trial-design-system .trial-metamorphosis{min-block-size:18rem;block-size:clamp(18rem,60svh,42rem);margin-block:var(--space-6)}
+body.trial-design-system .trial-metamorphosis canvas{inline-size:100%;block-size:100%;object-fit:contain;aspect-ratio:16/9}
+body.trial-design-system .trial-scroll-cue{inline-size:3.5rem;block-size:5rem;flex-basis:3.5rem}
+body.trial-design-system .trial-scroll-cue canvas{inline-size:13rem;block-size:7.3125rem;inset-inline-start:-4.75rem;inset-block-start:-.9rem}
+@media(min-width:48rem){body.trial-design-system .trial-metamorphosis{block-size:clamp(24rem,70svh,45rem)}body.trial-design-system #main .metaphor-scheme-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:80rem){body.trial-design-system.reading-map-aside-open .reading-layout{grid-template-columns:minmax(0,1fr) var(--reading-rail-width)}body.trial-design-system .reading-map[data-map-layout=sidebar]{inline-size:calc(var(--reading-rail-width) - 1.5rem)!important;width:calc(var(--reading-rail-width) - 1.5rem)!important;margin:.75rem!important;padding:.85rem!important;font-size:.9rem}body.trial-design-system .reading-map[data-map-layout=sidebar] a{font-size:.9rem}}
+@media(max-width:47.99rem){body.trial-design-system .trial-version-badge{inline-size:36vw;max-inline-size:10rem;font-size:.65rem;padding:var(--space-2);inset-inline-start:var(--space-2);inset-block-end:var(--space-2)}body.trial-design-system #main .metaphor-scheme-grid{grid-template-columns:minmax(0,1fr)}body.trial-design-system #main .trial-question-paper{padding-inline:var(--space-3)!important}body.trial-design-system .reading-map[data-map-layout=compact]{inset-inline-end:var(--space-2)!important;inline-size:calc(100vw - 2 * var(--space-2))!important;max-inline-size:23rem}body.trial-design-system #main #mariposa .ink-node{max-inline-size:45%!important}body.trial-design-system #main #mariposa .ink-node dt{font-size:.9rem!important}body.trial-design-system #main #mariposa .ink-node:last-child dt{font-size:.86rem!important}}
+@media(prefers-reduced-motion:reduce){body.trial-design-system{scroll-behavior:auto!important}body.trial-design-system *{scroll-behavior:auto!important;animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}}
+body.trial-design-system #main .trial-design-plate figcaption{font-size:var(--product-body)!important;line-height:var(--product-leading)!important;max-inline-size:var(--product-measure)}
+body.trial-design-system .concept-progress-nav{display:flex!important;flex-wrap:wrap;gap:var(--space-2)}
+body.trial-design-system .concept-progress-nav [data-meta-step]{flex:1 1 12rem;min-inline-size:0!important;max-inline-size:100%;white-space:normal;box-sizing:border-box}
+body.trial-design-system .concept-progress-nav .crisalida-phase-icon{inline-size:clamp(2.75rem,5vw,4rem)!important;block-size:clamp(2.75rem,5vw,4rem)!important;width:clamp(2.75rem,5vw,4rem)!important;height:clamp(2.75rem,5vw,4rem)!important;flex-basis:clamp(2.75rem,5vw,4rem)!important}
+@media(max-width:47.99rem){body.trial-design-system .concept-progress-nav [data-meta-step]{flex-basis:28%;padding:var(--space-2)!important;gap:var(--space-1)}body.trial-design-system .concept-progress-nav [data-meta-step] span:not(.crisalida-phase-icon){overflow-wrap:break-word}}
+/* Dos familias y funciones claras; el aula simulada conserva su lenguaje propio. */
+body.trial-design-system,body.trial-design-system :is(button,input,textarea,select,summary){font-family:'Source Sans 3',Arial,sans-serif!important}
+body.trial-design-system #main p:not(.trial-question-paper):not(.trial-question-source){font-family:'Source Sans 3',Arial,sans-serif!important}
+body.trial-design-system #main :is(h2,h3,h4,h5):not(.trial-question-paper):not(.trial-question-source):not(.design-question):not(.journey-question){font-family:'Source Sans 3',Arial,sans-serif!important;font-weight:650}
+body.trial-design-system #main :is(.trial-question-paper,.trial-question-source){font-family:'Lora',Georgia,serif!important}
+body.trial-design-system #case-lab-dialog .case-moodle :is(button,input,textarea,select,summary){font-family:Arial,sans-serif!important}
+body.trial-design-system #main svg text{font-family:'Source Sans 3',Arial,sans-serif!important}
+/* Reservar espacio para la deriva de la lupa y el contorno completo del indicador. */
+body.trial-design-system #main #elegir .investigation-lens-art{max-inline-size:calc(100% - 2 * var(--space-3));margin-inline:auto}
+body.trial-design-system .trial-scroll-cue{block-size:6rem;height:6rem}
+body.trial-design-system #case-lab-dialog.case-scroll-dialog[open]{inline-size:min(80rem,calc(100vw - 2 * var(--space-2)))!important;max-inline-size:calc(100vw - 2 * var(--space-2))!important;width:min(80rem,calc(100vw - 2 * var(--space-2)))!important;max-width:calc(100vw - 2 * var(--space-2))!important}
+body.trial-design-system #case-lab-dialog .case-lab-footer>*{min-inline-size:0}
+body.trial-design-system #case-lab-dialog .case-scroll-rail a{min-inline-size:var(--product-touch)!important;min-block-size:var(--product-touch)!important;box-sizing:border-box}
+body.trial-design-system .notes-dialog .notebook-tabs{display:flex;flex-wrap:wrap;gap:var(--space-2);overflow:visible}
+body.trial-design-system .notes-dialog .notebook-tabs button{flex:1 1 7rem;min-inline-size:0;white-space:normal;padding:var(--space-2) var(--space-3)}
+body.trial-design-system .notes-dialog header button{width:auto!important;inline-size:auto!important;min-inline-size:var(--product-touch)!important;padding:var(--space-2) var(--space-3)!important;white-space:normal!important}
+body.trial-design-system .reading-map[data-map-layout=compact]{bottom:calc(var(--product-notes-height,3rem) + var(--space-3))!important}
+@media(max-width:47.99rem){body.trial-design-system #case-lab-dialog.case-scroll-dialog[open]{grid-template-columns:3.5rem minmax(0,1fr)!important}body.trial-design-system #case-lab-dialog.case-scroll-dialog .case-scroll-rail{padding:var(--space-2) var(--space-1)}body.trial-design-system #case-lab-dialog .case-scroll-rail ol{padding:0;border:0}body.trial-design-system #case-lab-dialog .case-scroll-rail a{inline-size:100%;margin:0;padding:0;justify-content:center}body.trial-design-system #case-lab-dialog .case-lab-footer{display:flex;flex-wrap:wrap;gap:var(--space-2);padding:var(--space-2)}body.trial-design-system #case-lab-dialog .case-lab-footer>p{flex:1 1 100%;font-size:.9rem!important;line-height:1.45!important;margin:0}body.trial-design-system #case-lab-dialog .case-lab-footer .notebook-entry{flex:1 1 100%;max-width:100%!important;width:100%;margin:0;justify-content:center}body.trial-design-system .notes-dialog{width:calc(100vw - 2 * var(--space-2))!important;max-width:calc(100vw - 2 * var(--space-2))!important;inline-size:calc(100vw - 2 * var(--space-2))!important;max-inline-size:calc(100vw - 2 * var(--space-2))!important;margin-inline:var(--space-2)!important;inset-inline-end:0!important}}
+/* La pregunta se distingue por familia y tinta, apenas dos puntos sobre la lectura. */
+body.trial-design-system #main .trial-question-plate{display:none!important}
+body.trial-design-system #main .design-overview-question h4,body.trial-design-system #main #caso .design-question-card h4{font-family:'Lora',Georgia,serif!important;font-size:calc(var(--product-body) + .125rem)!important;font-weight:400!important;line-height:1.5!important;color:#6e4665!important}
+body.trial-design-system #case-lab-dialog .case-lab-header :focus-visible{outline-color:#fff2bb!important}
+body.trial-design-system #case-lab-dialog .case-scroll-rail a>span:first-child{font-size:.9rem!important}
+body.trial-design-system #main #mariposa :is(.connection-buttons button,.ink-node dt,#connection-description,#connection-description h3,#connection-description p){min-inline-size:0;overflow-wrap:anywhere!important;white-space:normal!important}
+body.trial-design-system #main #mariposa .story-grid>*{min-inline-size:0}
+body.trial-design-system .wave-player .wave-volume{display:flex;flex-wrap:wrap;gap:var(--space-2);max-inline-size:100%}
+body.trial-design-system .wave-player .wave-volume input{inline-size:min(100%,14rem);max-inline-size:100%;min-inline-size:0}
+@media(max-width:47.99rem){body.trial-design-system #case-lab-dialog.case-scroll-dialog[open]{overflow-y:auto!important;grid-template-rows:auto minmax(min(40svh,15rem),1fr) auto!important}body.trial-design-system #case-lab-dialog .case-lab-header{position:relative!important}}
+body.trial-design-system #main #mariposa .connection-buttons button[aria-pressed=true]{outline:.12rem solid #76506d!important;outline-offset:.12rem}

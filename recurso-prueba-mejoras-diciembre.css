@@ -1,0 +1,136 @@
+/* Eclosión se nombra y la introducción se desprende del ala. */
+body #main #caso>.eclosion-phase-label{display:block;margin:0 0 18px;color:#62415a;font-weight:700;font-size:1rem;letter-spacing:.13em}
+body #main #caso .layer-case-scene{display:block;position:relative;padding:0;margin:0;min-height:0}
+.case-thread-opening{position:relative;display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:40px;align-items:center;margin:32px 0 60px;isolation:isolate}
+body #main #caso .case-thread-opening .layer-case-visual{display:block!important;position:relative!important;top:auto!important;width:100%!important;height:auto!important;margin:0!important;padding:0;pointer-events:none;z-index:1}
+body #main #caso .case-thread-opening #case-visual{position:relative!important;top:auto!important;margin:0;padding:0;background:transparent!important;border:0;box-shadow:none;max-width:100%}
+body #main #caso .case-thread-opening .eclosion-reveal{height:auto;margin:0;padding:0;background:transparent!important;border:0;box-shadow:none}
+body #main #caso .case-thread-opening .eclosion-opening{position:relative!important;height:450px!important;min-height:0;transform:none!important;margin:0;background:transparent}
+body #main #caso .case-thread-opening .eclosion-art{opacity:1!important;transform:none!important;position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+body #main #caso .case-thread-opening .ink-previous,body #main #caso .case-thread-opening .eclosion-wing-color{display:none!important}
+body #main #caso .case-thread-opening .eclosion-reveal figcaption{display:none}
+.case-opening-thread{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;overflow:visible}
+.case-opening-thread path{fill:none;stroke:#76506d;stroke-width:1.6;stroke-linecap:round;stroke-dasharray:1}
+.case-thread-paper{position:relative;z-index:1;background:#eee6cd;padding:28px;border-radius:5px 20px 9px 16px;box-shadow:4px 5px 0 #b5c3a9;opacity:var(--case-intro-reveal,1);min-width:0}
+body #main #caso .case-thread-paper>.step{padding:0!important;margin:0!important;min-height:0!important;height:auto!important;background:transparent!important;border:0!important;box-shadow:none!important;transform:none!important}
+body #main #caso .case-thread-paper .case-opening-box{padding:0;margin:0 0 25px;background:transparent;border:0;box-shadow:none;font-size:1.05rem;line-height:1.8}
+body #main #caso .case-thread-paper .audio-slot{padding:0;background:transparent;border:0;box-shadow:none}
+body #main #caso .case-thread-paper .audio-slot>h3{font-size:1.5rem;color:#62415a;margin:0 0 18px}
+body #main #caso .case-thread-paper details{background:#fbfaf3;border:1px solid #a7b499;border-radius:8px;padding:16px;margin-top:22px}
+body #main #caso .case-introduction{display:block!important;width:100%!important;max-width:950px!important;padding:0!important;margin:0 auto!important}
+body #main #caso .case-introduction>.step[data-stage="signals"]{min-height:0!important;padding:35px!important;margin:0!important}
+/* El acceso recupera la ilustración aun cuando tiene un ícono de actividad delante. */
+body #main .case-scenario-preview{flex-wrap:wrap;align-items:center}
+body #main .case-scenario-preview>.case-preview-art{display:block!important;width:155px!important;flex:0 0 155px!important;aspect-ratio:1;background:url('imagenes-responsive/scrap/escenas-educativas.webp') 50% 0/300% 200% no-repeat!important;min-height:155px}
+body #main .case-scenario-preview>.case-preview-copy{display:flex;flex-direction:column;gap:8px;flex:1 1 220px!important;min-width:0}
+body #main .case-scenario-preview>.activity-interaction-icon{flex:0 0 28px}
+/* Podcast: jerarquizar el principio que explica el uso de otros lenguajes. */
+body #main #reencuentro>.translation-key-idea{font-family:Georgia,'Times New Roman',serif;font-size:clamp(1.25rem,2.3vw,1.7rem);line-height:1.7;font-weight:500;color:#4c3444;background:#eee1e8;border-left:5px solid #76506d;padding:30px 34px;margin:45px 0;border-radius:3px 18px 10px 3px}
+/* El esquema se integra al fondo del módulo como tres papeles legibles. */
+body #main #mariposa .metaphor-contributions-scheme{background:transparent!important;border:0!important;box-shadow:none!important;padding:35px 0!important;margin:35px 0 65px}
+body #main #mariposa .metaphor-contributions-scheme>h3{text-align:center;font-family:Georgia,'Times New Roman',serif;font-size:clamp(1.8rem,3.2vw,2.7rem);line-height:1.3;color:#263c30;margin:0 auto 35px;max-width:800px}
+.metaphor-contribution-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.metaphor-contribution-cards article{background:#f3ecdc url('imagenes-responsive/scrap/piezas-papel.webp') 0 0/700% 700%;background-blend-mode:soft-light;padding:30px 26px;border-radius:3px 10px 4px 8px;box-shadow:3px 5px 0 #82977a35;border:1px solid #d5d0b8;transform:rotate(-.5deg)}
+.metaphor-contribution-cards article:nth-child(2){background-color:#d8e8ed;transform:rotate(.4deg)}
+.metaphor-contribution-cards article:nth-child(3){transform:rotate(-.3deg)}
+body #main .metaphor-contribution-cards h4{font-family:Georgia,'Times New Roman',serif;font-size:1.7rem;line-height:1.25;color:#263c30;margin:0 0 26px}
+.metaphor-contribution-cards p{font-family:Georgia,'Times New Roman',serif;font-size:1.15rem;line-height:1.65;margin:18px 0;color:#263c30}
+body #main .metaphor-contribution-caution{font-family:Georgia,'Times New Roman',serif;text-align:center;font-weight:600;font-size:clamp(1.15rem,2vw,1.6rem);line-height:1.6;background:#f3ecdc;border:1px solid #d5d0b8;border-radius:4px 16px 7px 10px;padding:28px 34px;margin:34px 0 0;box-shadow:3px 5px 0 #82977a35}
+@media(max-width:800px){.concept-carousel-scene{top:110px;height:calc(100svh - 130px);padding:10px 0}.concept-carousel-layout{grid-template-columns:minmax(0,1fr);gap:14px}.concept-planning-art{height:25svh;min-height:160px}.concept-carousel-copy{padding:20px}.concept-carousel-scene>.eyebrow{font-size:.75rem;margin-bottom:10px}body #main .concept-carousel-slide h3{font-size:2rem;margin-bottom:10px}body #main .concept-carousel-slide h4{font-size:1.1rem;margin-bottom:10px}.concept-carousel-slide>p:not(.concept-slide-count){font-size:.95rem;line-height:1.6}.concept-slide-question{padding-top:12px}.concept-carousel-controls{gap:6px;margin:16px 0 6px}.concept-carousel-controls button{padding:9px 10px;font-size:.85rem}.concept-carousel-hint{font-size:.75rem}.case-thread-opening{grid-template-columns:minmax(0,1fr);gap:20px}.case-thread-paper{padding:24px 20px}body #main #caso .case-thread-opening .eclosion-opening{height:290px!important}body #main #caso .case-introduction>.step[data-stage="signals"]{padding:25px 20px!important}.metaphor-contribution-cards{grid-template-columns:minmax(0,1fr);gap:22px}.metaphor-contribution-cards article{padding:26px}body #main .metaphor-contribution-cards h4{font-size:1.6rem;margin-bottom:20px}.metaphor-contribution-cards p{font-size:1.1rem}body #main #reencuentro>.translation-key-idea{padding:24px 22px}body #main .metaphor-contribution-caution{padding:24px 22px}body #main .case-scenario-preview>.case-preview-art{width:125px!important;flex-basis:125px!important;min-height:125px}body #main .case-scenario-preview>.case-preview-copy{flex-basis:170px!important}}
+@media(prefers-reduced-motion:reduce),(max-height:650px){.concept-scroll-carousel{height:auto}.concept-carousel-scene{position:relative;top:auto;height:auto}.concept-planner,.concept-metamorphosis img{transition:none}}
+body #main .case-scenario-preview .case-preview-copy>span{color:#3f594b!important}
+body #main .case-scenario-preview>.activity-interaction-icon{color:#315b4f!important}
+.metaphor-contribution-cards article{background-image:repeating-linear-gradient(7deg,#ffffff18 0 1px,transparent 1px 4px);background-size:auto;background-blend-mode:normal}
+@media(max-width:800px){.concept-planning-art{height:20svh;min-height:130px}.concept-carousel-slide>p:not(.concept-slide-count){font-size:.92rem;line-height:1.55}.concept-carousel-copy{padding:18px}.concept-carousel-controls button{padding:8px;font-size:.8rem}.concept-carousel-controls .activity-interaction-icon{width:1em;height:1em;margin-right:3px}}
+/* Crisálida recupera su ilustración y su flujo original, con todas las lecturas a la vista. */
+body #main #crisalida .concept-sequence-heading{position:relative;min-height:150px;margin:28px 0 32px;padding:24px 135px 24px 24px;background:#eee1e8;border-left:3px solid #76506d;box-shadow:3px 4px 0 #a6b49730;box-sizing:border-box;isolation:isolate}
+body #main #crisalida #organizar .concept-sequence-heading{background:#dbe6e5;border-color:#456d67}
+body #main #crisalida #dar-forma .concept-sequence-heading{background:#ece5cf;border-color:#a08b57}
+body #main #crisalida .concept-sequence-heading>.eyebrow{font-size:.75rem;line-height:1.5;letter-spacing:.07em;margin:0 0 12px}
+body #main #crisalida .concept-sequence-heading>h3{font:600 clamp(1.8rem,3vw,2.8rem)/1.2 Roboto,Arial,sans-serif;color:#315b4f;margin:0}
+.concept-sequence-planner{position:absolute;right:8px;top:12px;width:125px;height:125px;background:url('imagenes-responsive/scrap/escenas-educativas.webp') 0 0/300% 200% no-repeat}
+body #main #crisalida .concept-reading-plate{display:block!important;position:relative!important;translate:none!important;transform:none!important;background:#f4efe2;color:#263c30;border:0;border-left:2px solid #b3a58a;padding:25px 26px;margin:30px 0!important;box-shadow:3px 4px 0 #8a9b7a22;isolation:isolate;border-radius:2px 10px 4px 8px}
+body #main #crisalida .concept-reading-plate:before{display:none!important}
+body #main #crisalida .concept-reading-plate.drawer-2{background:#e3ece9;border-color:#83a29c}
+body #main #crisalida .concept-reading-plate.drawer-3{background:#eee1e8;border-color:#ae8ba4}
+body #main #crisalida .concept-plate-title{font-size:1.25rem;line-height:1.4;color:#603f56;margin:0 0 20px}
+body #main #crisalida .concept-reading-plate .drawer-content,body #main #crisalida .concept-reading-plate .thinker-reading-body{display:block;padding:0;background:transparent;border:0}
+body #main #crisalida .concept-text-plate{display:block!important;font-size:1.05rem!important;line-height:1.85!important;margin:22px 0!important;padding:15px 0;opacity:1!important;visibility:visible!important;max-height:none!important;translate:none!important;transform:none!important;color:#263c30}
+body #main #crisalida .concept-visible-sequence>p.concept-text-plate{background:#f4efe2;padding:24px 26px;border-left:2px solid #b3a58a;box-shadow:3px 4px 0 #8a9b7a22}
+body #main #crisalida .concept-visible-sequence>.layer-art{display:none!important}
+/* Recuperar el aire de recortes del módulo para el gráfico de tres aportes. */
+body #main #mariposa .metaphor-contributions-scheme>h3{font-family:Roboto,Arial,sans-serif;font-size:clamp(1.6rem,3vw,2.3rem);font-weight:500;color:#263c30}
+.metaphor-contribution-cards{gap:28px}
+.metaphor-contribution-cards article{position:relative;background:#f2ecd9;border:0;border-radius:0;box-shadow:none;filter:drop-shadow(2px 4px 2px #61745430);padding:34px 28px;clip-path:polygon(1% 3%,8% 1%,18% 2%,29% 0,41% 2%,53% 1%,65% 3%,78% 1%,90% 2%,98% 0,99% 13%,97% 26%,100% 39%,98% 52%,100% 67%,98% 81%,99% 98%,88% 97%,76% 100%,64% 98%,52% 100%,39% 97%,27% 99%,15% 97%,2% 100%,3% 84%,0 69%,2% 56%,0 42%,2% 29%,0 15%);transform:rotate(-1deg)}
+.metaphor-contribution-cards article:nth-child(2){background:#dce8e7;transform:rotate(.8deg)}
+.metaphor-contribution-cards article:nth-child(3){background:#e9dce5;transform:rotate(-.5deg)}
+body #main .metaphor-contribution-cards h4{font-family:Roboto,Arial,sans-serif;font-size:1.45rem;font-weight:600;line-height:1.35;color:#315b4f;margin-bottom:25px}
+body #main .metaphor-contribution-cards p{font-family:Roboto,Arial,sans-serif;font-size:1.05rem;line-height:1.8;color:#263c30}
+body #main .metaphor-contribution-caution{font-family:Roboto,Arial,sans-serif;font-size:1.2rem;line-height:1.8;font-weight:500;background:#f2ecd9;border:0;border-radius:0;box-shadow:none;padding:30px 35px;clip-path:polygon(1% 4%,17% 1%,32% 3%,48% 0,65% 3%,81% 1%,99% 4%,98% 38%,100% 65%,98% 97%,82% 99%,65% 97%,48% 100%,31% 97%,16% 99%,1% 96%,2% 65%,0 35%)}
+@media(max-width:800px){body #main #crisalida .concept-sequence-heading{padding:22px 120px 22px 18px;min-height:135px}.concept-sequence-planner{width:110px;height:110px;top:12px;right:4px}body #main #crisalida .concept-sequence-heading>h3{font-size:1.85rem}body #main #crisalida .concept-reading-plate{padding:22px 20px}body #main #crisalida .concept-visible-sequence>p.concept-text-plate{padding:22px 20px}.metaphor-contribution-cards{gap:22px}.metaphor-contribution-cards article{padding:30px 26px}body #main .metaphor-contribution-cards h4{font-size:1.4rem}body #main .metaphor-contribution-caution{padding:26px;font-size:1.08rem}}
+body #main #crisalida .thinker-reading.concept-reading-plate{background:transparent;border:0;box-shadow:none;padding:0;margin-bottom:35px!important}
+body #main #crisalida .thinker-reading .concept-text-plate{background:#f3eddf;padding:24px 26px;margin:24px 0!important;border-left:2px solid #baa98a;box-shadow:3px 4px 0 #8a9b7a22}
+body #main #crisalida .thinker-reading .aristotle-example{padding:24px 26px;background:#e3ece6;border:0;box-shadow:3px 4px 0 #8a9b7a22;margin:28px 0}
+@media(max-width:800px){body #main #crisalida .thinker-reading .concept-text-plate,body #main #crisalida .thinker-reading .aristotle-example{padding:22px 20px}}
+@media(max-width:800px){.metaphor-contribution-cards article:nth-child(n){transform:none}}
+/* Tarjetones por etapa: cada uno cubre al anterior dentro de su propio tramo. */
+body #main #crisalida .concept-stack-source{display:none!important}
+.concept-card-stack{position:relative;padding:0 0 8svh;isolation:isolate}
+body #main #crisalida .concept-stack-card.concept-reading-plate{position:sticky!important;top:180px;z-index:calc(2 + var(--stack-order,0));box-sizing:border-box;min-height:44svh;margin:0 0 28svh!important;padding:30px 28px 24px;background:#ebdfe9!important;border:1px solid #ae96a7;border-left:4px solid #89647d;border-radius:5px 20px 7px 14px;box-shadow:4px 6px 0 #60745225;translate:none!important;transform:rotate(-.35deg)!important;transition:box-shadow .25s}
+body #main #crisalida #organizar .concept-stack-card.concept-reading-plate{background:#dae8e5!important;border-color:#93aba5;border-left-color:#577f75;transform:rotate(.3deg)!important}
+body #main #crisalida #dar-forma .concept-stack-card.concept-reading-plate{background:#eee5cd!important;border-color:#baad86;border-left-color:#a08b57}
+body #main #crisalida .concept-stack-card.stack-active{box-shadow:5px 8px 0 #60745235}
+body #main #crisalida .concept-stack-card.stack-card-tall{position:relative!important;top:auto}
+.concept-stack-label{font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:#6b4761;margin:0 0 16px}
+body #main #crisalida .concept-stack-title{font-size:1.5rem;line-height:1.35;color:#315b4f;margin:0 0 22px}
+body #main #crisalida .concept-stack-body p,body #main #crisalida .concept-stack-body .concept-text-plate,body #main #crisalida .concept-stack-body .layer-card{display:block!important;font-size:1.02rem!important;line-height:1.8!important;padding:0!important;margin:16px 0!important;min-height:0!important;background:transparent!important;border:0!important;box-shadow:none!important;translate:none!important;transform:none!important;position:relative!important;top:auto!important}
+body #main #crisalida .concept-stack-body .drawer-examples>div{background:#ffffff50;border:0;margin:16px 0;padding:18px;border-radius:6px}
+body #main #crisalida .concept-stack-drawing-reading{font-size:.85rem;line-height:1.7;margin:24px 0 0;padding-top:16px;border-top:1px solid #7d8d7640;color:#49614d}
+body #main #concept-visual .meta-panel,body #main #concept-visual .meta-scene{height:min(53svh,500px)!important}
+body #main #concept-visual{height:auto!important;max-height:none;translate:0 var(--stack-drift,0px)!important}
+body #main #concept-visual .meta-art{max-height:100%}
+body #main #concept-visual>.meta-phase{display:none}
+.concept-stack-meaning{display:flex;gap:16px;align-items:center;padding:18px 20px;margin:10px 0 0;background:#f3ecdf;border-left:3px solid #a3ad8f;border-radius:3px 16px 7px 10px;box-shadow:3px 4px 0 #8a9b7a25}
+.concept-stack-planner{width:105px;height:105px;flex:0 0 105px;background:url('imagenes-responsive/scrap/escenas-educativas.webp') 0 0/300% 200% no-repeat}
+.concept-stack-meaning strong{font-size:.9rem;color:#603f56}
+.concept-stack-meaning p{font-size:.88rem;line-height:1.7;margin:8px 0 0}
+body #main #crisalida[data-stack-phase="0"] .meta-larva{opacity:1!important;transform:translateY(var(--stack-drift,0px))!important}
+body #main #crisalida[data-stack-phase="0"] .meta-chrysalis{opacity:.08!important}
+body #main #crisalida[data-stack-phase="1"] .meta-larva{opacity:.15!important}
+body #main #crisalida[data-stack-phase="1"] .meta-chrysalis,body #main #crisalida[data-stack-phase="2"] .meta-chrysalis{opacity:1!important}
+body #main #crisalida[data-stack-phase="2"] .meta-larva{opacity:0!important}
+@media(max-width:800px){body #main #crisalida .concept-stack-card.concept-reading-plate{top:170px;min-height:0;padding:25px 22px 22px;margin-bottom:22svh!important;transform:none!important}body #main #crisalida #organizar .concept-stack-card.concept-reading-plate{transform:none!important}body #main #crisalida .concept-stack-title{font-size:1.35rem}body #main #crisalida .concept-stack-body p,body #main #crisalida .concept-stack-body .concept-text-plate,body #main #crisalida .concept-stack-body .layer-card{font-size:1rem!important;line-height:1.75!important}.concept-card-stack{padding-bottom:2svh}body #main #concept-visual{translate:none!important}body #main #concept-visual .meta-panel,body #main #concept-visual .meta-scene{height:auto!important}.concept-stack-meaning{display:none}}
+@media(prefers-reduced-motion:reduce),(max-height:650px){body #main #crisalida .concept-stack-card.concept-reading-plate{position:relative!important;top:auto;margin-bottom:30px!important;transform:none!important;transition:none}body #main #concept-visual{translate:none!important}}
+body #main #crisalida .concept-stack-card.concept-reading-plate{top:calc(180px + var(--phase-card-index,0)*3px)}
+body #main #crisalida .concept-stack-body p.small{font-size:.88rem!important;line-height:1.75!important}
+@media(min-width:801px){body #main #crisalida .concept-stack-drawing-reading{display:none}}
+@media(max-width:800px){body #main #crisalida .concept-stack-card.concept-reading-plate{top:calc(170px + var(--phase-card-index,0)*2px)}}
+body #main #crisalida .concept-stack-card.stack-card-tall{top:auto}
+@media(prefers-reduced-motion:reduce),(max-height:650px){body #main #crisalida .concept-stack-card.concept-reading-plate{top:auto}}
+/* Se elimina la columna fija: cada tarjetón es una capa de todo el ancho. */
+body #main #crisalida.concept-full-width-layers>.story-grid{display:block!important;width:100%;max-width:none;grid-template-columns:none!important}
+body #main #crisalida.concept-full-width-layers #concept-visual{display:none!important}
+body #main #crisalida.concept-full-width-layers>.story-grid>div{width:100%;max-width:none;min-width:0}
+body #main #crisalida.concept-full-width-layers .concept-visible-sequence{width:100%;max-width:none;min-width:0}
+body #main #crisalida.concept-full-width-layers .concept-sequence-heading{max-width:none;width:100%;min-height:145px;padding-left:35px}
+body #main #crisalida.concept-full-width-layers .concept-stack-card.concept-reading-plate{width:100%;max-width:none;min-height:60svh;padding:38px 40px 30px;transform:none!important;margin-bottom:30svh!important;overflow:clip;border-radius:5px 26px 8px 20px}
+.concept-layer-copy{position:relative;z-index:2;width:57%;min-width:0;transform:translateX(var(--copy-shift,0px))}
+.concept-full-layer[data-layer-side="left"] .concept-layer-copy{margin-right:auto}
+.concept-full-layer[data-layer-side="right"] .concept-layer-copy{margin-left:auto}
+.concept-layer-art{position:absolute;z-index:1;top:4%;bottom:17%;width:47%;margin:0;transform:translateX(var(--layer-shift,0px));pointer-events:none}
+.concept-full-layer[data-layer-side="left"] .concept-layer-art{right:1%}
+.concept-full-layer[data-layer-side="right"] .concept-layer-art{left:1%}
+.concept-layer-organism{position:absolute;left:19%;top:13%;width:62%;height:72%;object-fit:contain;opacity:.78}
+.concept-full-layer[data-stack-phase="0"] .concept-layer-organism{left:12%;width:76%;top:22%;height:52%}
+.concept-layer-threads{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:#657d64;stroke-width:1.2;opacity:.65}
+.concept-layer-part{position:absolute;z-index:1;display:block;padding:5px 8px;background:#faf7edc9;color:#315b4f;font-size:.72rem;line-height:1.4;max-width:140px;border-radius:1px 7px 2px 5px}
+.concept-layer-part:nth-of-type(odd){left:0}.concept-layer-part:nth-of-type(even){right:0}
+.concept-layer-part.part-0,.concept-layer-part.part-1{top:13%}.concept-layer-part.part-2,.concept-layer-part.part-3{top:46%}.concept-layer-part.part-4,.concept-layer-part.part-5{top:79%}
+body #main #crisalida.concept-full-width-layers .concept-layer-caption{display:block;position:relative;z-index:2;max-width:100%;margin:28px 0 0;padding:18px 0 0;border-top:1px solid #617b5b40;font-size:.9rem;line-height:1.7;color:#3e5949;clear:both}
+body #main #crisalida.concept-full-width-layers .concept-stack-body p,body #main #crisalida.concept-full-width-layers .concept-stack-body .concept-text-plate{font-size:1.05rem!important;line-height:1.85!important}
+body #main #crisalida.concept-full-width-layers .concept-stack-title{font-size:clamp(1.5rem,2.4vw,2rem);line-height:1.35;max-width:640px}
+body #main #crisalida.concept-full-width-layers .optional-borges-reference{max-width:100%}
+@media(max-width:800px){body #main #crisalida.concept-full-width-layers .concept-stack-card.concept-reading-plate{min-height:0;padding:25px 23px 22px;margin-bottom:23svh!important}.concept-layer-art{position:relative;inset:auto!important;width:100%;height:150px;margin:0 0 18px;transform:none}.concept-layer-copy{width:100%;transform:none}.concept-layer-part{font-size:.6rem;padding:3px 5px;max-width:110px}.concept-layer-organism{top:2%;height:94%;width:40%;left:30%}.concept-full-layer[data-stack-phase="0"] .concept-layer-organism{top:14%;height:70%;width:68%;left:16%}body #main #crisalida.concept-full-width-layers .concept-stack-title{font-size:1.4rem}body #main #crisalida.concept-full-width-layers .concept-stack-body p,body #main #crisalida.concept-full-width-layers .concept-stack-body .concept-text-plate{font-size:1rem!important;line-height:1.75!important}.concept-full-layer[data-layer-side="right"] .concept-layer-art{transform:translateX(3px)}body #main #crisalida.concept-full-width-layers .concept-layer-caption{font-size:.83rem;line-height:1.65;margin-top:22px;padding-top:16px}}
+@media(prefers-reduced-motion:reduce),(max-height:650px){.concept-layer-copy,.concept-layer-art{transform:none!important}body #main #crisalida.concept-full-width-layers .concept-stack-card.concept-reading-plate{position:relative!important;top:auto;margin-bottom:30px!important}}
+@media(min-width:801px){.concept-layer-copy{width:52%}.concept-layer-art{width:42%;top:8%;bottom:23%}}
+@media(min-width:801px){.concept-full-layer[data-layer-side="left"] .concept-layer-art{right:3%}.concept-full-layer[data-layer-side="right"] .concept-layer-art{left:3%}}

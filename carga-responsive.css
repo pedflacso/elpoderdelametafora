@@ -1,0 +1,9 @@
+/* Fondos pesados fuera de vista: se habilitan antes de entrar en cada etapa. */
+@layer product-deferred {
+ html.product-performance #main>.chapter:not(#entrada-hilos):not(.product-near),
+ html.product-performance #main>.chapter:not(#entrada-hilos):not(.product-near) *,
+ html.product-performance #main>.chapter:not(#entrada-hilos):not(.product-near)::before,
+ html.product-performance #main>.chapter:not(#entrada-hilos):not(.product-near)::after,
+ html.product-performance #main>.chapter:not(#entrada-hilos):not(.product-near) *::before,
+ html.product-performance #main>.chapter:not(#entrada-hilos):not(.product-near) *::after { background-image:none!important; }
+}
