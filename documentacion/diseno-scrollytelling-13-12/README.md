@@ -40,3 +40,20 @@ Verificación de estas correcciones: se comprueba el canal alfa del canvas (esqu
 Se cambia el título a «De los materiales a un recorrido posible» y el párrafo del propósito por la redacción exacta indicada por la usuaria. Se elimina «Una experiencia con pistas y relaciones por construir» tanto del resultado anterior como de la placa de cierre; el resto del cierre se conserva como texto, sin reiterarlo. La pregunta de investigación mantiene el texto indicado y enfatiza «construir una explicación» en verde y cursiva.
 
 Las preguntas de texto del recorrido usan papel texturado del diseño recibido, Lora ciruela y tamaños según contexto (tarjetas, río o cierre). Su contenido no se sustituye por preguntas de otras etapas. La textura se recorta del sector vacío del papel original de Eclosión. Los controles de actividad y el aula simulada conservan su identidad funcional.
+
+## Mariposa y escala editorial
+
+- Consigna: «Cada aleteo suma una palabra y el hilo da cuenta de un vínculo posible. Podés hacer clic en cada dupla de palabras para explorar su explicación».
+- Se retira el mensaje «Las seis partes, en relación» del cierre del indicador, sin modificar la revelación de las seis palabras y los hilos ni el video original.
+- Recuadros y duplas en tonos progresivos de malva a salvia, con selección por borde además del color.
+- Se reduce la escala del texto de lectura y de títulos que sobresalían respecto de la referencia recibida. Se conserva el tamaño de controles y el texto ampliable.
+- El esquema de la propuesta usa cuatro notas de papel, encabezado serif ciruela con énfasis verde y cuerpo sans verde, conservando su información. Se excluye del tratamiento general de preguntas para evitar carteles dentro de las tarjetas.
+- A pedido de la usuaria, las preguntas de la caja recuperan su presentación anterior sin papeles interiores; se conservan la caja abierta, las cuatro preguntas y los hilos de conexión.
+
+## Consolidación responsive y publicación principal
+
+Se integra la versión ajustada en `index.html`; `prueba-diseno.html` conserva el indicador de prueba. Respaldo previo: etiqueta Git `respaldo-antes-responsive-13-12`.
+
+Verificación en Chromium: 360, 390, 768, 1024, 1440 y 1920 px, once momentos del recorrido por ancho. Sin desbordes horizontales ni errores JavaScript registrados; controles visibles de al menos 44 px. Cuerpo de 18 a 19,8 px; preguntas aproximadamente 2 px mayores, con énfasis por color. Ampliación del texto al 200 % sin desborde horizontal. Animaciones detenidas con Reducir movimiento. Cuaderno y escenario comprobados en 360, 768 y 1440 px, sin modificar notas guardadas.
+
+Optimización: HTML de unos 15 MB a 736 KB; 27 recursos de imagen de 40,2 MB a 8,25 MB, conservando originales; fuentes WOFF y carga diferida de animaciones. Simulación local de 4G: primera pintura con contenido de 1,5 s, pero elemento principal de 6,9 s y preparación completa de 16,4 s; rendimiento todavía mejorable. No equivale a una medición de dispositivos reales ni certificación completa WCAG. Safari real pendiente.
