@@ -34,3 +34,9 @@ Prueba con Chromium/Playwright: 1440, 1024 y 390 px de ancho, altura 1000 px. Ca
 - «De los materiales a un recorrido» recupera el título, propósito y tres decisiones en HTML original. Una consigna visible explica cómo recorrerlo con el scroll. Del diseño recibido se usa la ilustración recortada; las etiquetas de la imagen dejan de aparentar controles.
 
 Verificación de estas correcciones: se comprueba el canal alfa del canvas (esquina con alfa 0), avance efectivo de fotogramas al entrar en vista, cuatro preguntas distintas del río sin clases de sustitución, una sola placa de Diseñar, tres pasos originales de curaduría y detención de fotogramas al activar reducción de movimiento. Prueba a 1440 y 390 px.
+
+## Ajustes editoriales y preguntas
+
+Se cambia el título a «De los materiales a un recorrido posible» y el párrafo del propósito por la redacción exacta indicada por la usuaria. Se elimina «Una experiencia con pistas y relaciones por construir» tanto del resultado anterior como de la placa de cierre; el resto del cierre se conserva como texto, sin reiterarlo. La pregunta de investigación mantiene el texto indicado y enfatiza «construir una explicación» en verde y cursiva.
+
+Las preguntas de texto del recorrido usan papel texturado del diseño recibido, Lora ciruela y tamaños según contexto (tarjetas, río o cierre). Su contenido no se sustituye por preguntas de otras etapas. La textura se recorta del sector vacío del papel original de Eclosión. Los controles de actividad y el aula simulada conservan su identidad funcional.
