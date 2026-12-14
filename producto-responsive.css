@@ -148,3 +148,11 @@ body.trial-design-system #main .relation-diagram-actions li{background:#fbfaf3c9
 body.trial-design-system #main #crisalida .has-learning-diagram>.concept-layer-art{opacity:.12!important}
 @media(max-width:30rem){body.trial-design-system #main .relation-learning-diagram{gap:.75rem;padding:.5rem;grid-template-columns:5rem minmax(0,1fr)}body.trial-design-system #main .relation-diagram-actions li{padding:.5rem}}
 body.trial-design-system #main #crisalida .has-learning-diagram>.concept-layer-art{display:none!important}
+
+/* Ilustraciones de grafito sobre papel: misma familia visual que la lupa. */
+body.trial-design-system #main .analogy-pencil .analogy-vignette{background:transparent!important;clip-path:none!important;padding:0!important}
+body.trial-design-system #main .analogy-pencil-art{display:block;inline-size:100%;aspect-ratio:1;background-image:url('ilustraciones/analogia-grafito.webp');background-repeat:no-repeat;background-size:200% 200%;mix-blend-mode:multiply}
+body.trial-design-system #main .analogy-pencil-0{background-position:0 0}
+body.trial-design-system #main .analogy-pencil-1{background-position:100% 0}
+body.trial-design-system #main .analogy-pencil-2{background-position:0 100%}
+body.trial-design-system #main .analogy-pencil-3{background-position:100% 100%}
