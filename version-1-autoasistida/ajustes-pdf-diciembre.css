@@ -250,3 +250,15 @@ body.trial-design-system #main .oruga-branch-art.oruga-branch-lower{width:75%!im
 /* Ecosistema unido: ramitas entrecruzadas y follaje a lápiz. */
 body.trial-design-system #main .oruga-ecosystem>.oruga-branch-art{width:88%!important;left:6%!important;top:12%!important;height:88%!important;object-fit:contain!important;opacity:.85!important;filter:grayscale(1)!important}
 body.trial-design-system #main .oruga-ecosystem>.oruga-moving-art{top:22%}
+
+/* Escena inmersiva: follaje desbordado y oruga más pequeña en primer plano. */
+body.trial-design-system #main #entrada-hilos{overflow:clip!important;isolation:isolate}
+body.trial-design-system #main #entrada-hilos>.stage-sketches,body.trial-design-system #main #entrada-hilos>.sketch-field{display:none!important}
+body.trial-design-system #main #entrada-hilos:before,body.trial-design-system #main #entrada-hilos:after{background-image:none!important}
+body.trial-design-system #main #entrada-hilos figure.oruga-branch-entrance{width:min(100%,76rem)!important}
+body.trial-design-system #main .oruga-ecosystem{overflow:visible!important}
+body.trial-design-system #main .oruga-ecosystem>.oruga-branch-art{width:140%!important;height:140%!important;left:-20%!important;top:-10%!important}
+body.trial-design-system #main .oruga-ecosystem>.oruga-ecosystem-backdrop{width:160%!important;height:160%!important;left:-30%!important;top:-40%!important;opacity:.18!important;transform:scaleX(-1)!important;z-index:-1}
+body.trial-design-system #main .oruga-ecosystem>.oruga-moving-art{width:38%;height:38%;top:43%;transform:translateX(100%)}
+@keyframes oruga-advance{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+@media(prefers-reduced-motion:reduce){body.trial-design-system #main .oruga-ecosystem>.oruga-moving-art{transform:translateX(100%)!important}}
