@@ -39,23 +39,11 @@
   if(theatre){const illustration=document.createElement('div');illustration.className='box-theatre design-question-illustration';illustration.setAttribute('aria-hidden','true');const art=theatre.querySelector('.scrap-box-stage');if(art)illustration.append(art);theatre.replaceWith(illustration);}
   const artwork=box.querySelector('.box-file-art');
   if(artwork){artwork.classList.add('design-box-body');const lid=artwork.cloneNode(false);lid.className='design-box-lid';lid.alt='';lid.setAttribute('aria-hidden','true');artwork.parentElement.append(lid);}
-  map.classList.add('design-questions-map','design-question-flight');
+  map.classList.add('design-questions-map','design-question-flight','design-question-unified');
   const stack=document.createElement('div');stack.className='design-question-stack';box.append(stack);
   const cards=[...map.querySelectorAll('.blackbox-node')];
   cards.forEach((card,i)=>{card.classList.add('design-question-card');card.dataset.designQuestion=String(i);card.open=true;card.inert=true;card.setAttribute('aria-hidden','true');card.querySelector(':scope>summary>p')?.remove();card.querySelector('.case-question-toggle')?.remove();card.querySelectorAll('.notebook-entry').forEach(button=>button.remove());stack.append(card);});
   map.querySelector('figcaption')?.remove();map.removeAttribute('aria-describedby');document.querySelector('.blackbox-reading')?.remove();
-  // Cierre por scroll: volver a ver las cuatro preguntas junto a la caja abierta.
-  const overview=document.createElement('section');overview.className='design-questions-overview';overview.setAttribute('aria-labelledby','design-overview-title');
-  const overviewTitle=document.createElement('h3');overviewTitle.id='design-overview-title';overviewTitle.textContent='Las cuatro preguntas, en relación';
-  const overviewScene=document.createElement('div');overviewScene.className='design-overview-scene';
-  const overviewThreads=document.createElementNS('http://www.w3.org/2000/svg','svg');overviewThreads.classList.add('design-overview-threads');overviewThreads.setAttribute('aria-hidden','true');overviewThreads.setAttribute('preserveAspectRatio','none');
-  const overviewPaths=cards.map(()=>{const p=document.createElementNS(overviewThreads.namespaceURI,'path');overviewThreads.append(p);return p;});overviewScene.append(overviewThreads);
-  const overviewCards=cards.map((card,i)=>{const item=document.createElement('article');item.className='design-overview-question overview-question-'+i;const number=document.createElement('span');number.className='design-overview-number';number.textContent=String(i+1);number.setAttribute('aria-hidden','true');const heading=document.createElement('h4');heading.textContent=card.querySelector('h4').textContent;item.append(number,heading);overviewScene.append(item);return item;});
-  const overviewBox=document.createElement('figure');overviewBox.className='design-overview-box';
-  if(artwork){const image=document.createElement('img');image.src=artwork.src;image.alt='Caja abierta, conectada con las cuatro preguntas de diseño.';image.loading='lazy';overviewBox.append(image);}
-  overviewScene.append(overviewBox);overview.append(overviewTitle,overviewScene);map.after(overview);
-  function drawOverview(){const bounds=overviewScene.getBoundingClientRect(),image=overviewBox.getBoundingClientRect();if(!bounds.width||!image.width)return;overviewThreads.setAttribute('viewBox','0 0 '+bounds.width+' '+bounds.height);overviewCards.forEach((card,i)=>{const r=card.getBoundingClientRect(),upper=i<2,ox=image.left-bounds.left+image.width*(i%2?.68:.32),oy=image.top-bounds.top+image.height*.6,ex=r.left-bounds.left+r.width*.5,ey=upper?r.bottom-bounds.top:r.top-bounds.top;overviewPaths[i].setAttribute('d',`M${ox} ${oy} C${ox} ${oy+(upper?-60:60)} ${ex} ${ey+(upper?35:-35)} ${ex} ${ey}`);});}
-  new ResizeObserver(drawOverview).observe(overviewScene);overviewBox.querySelector('img')?.addEventListener('load',drawOverview);addEventListener('resize',drawOverview);
   const controls=document.createElement('nav');controls.className='design-question-controls';controls.setAttribute('aria-label','Preguntas que salen de la caja');
   cards.forEach((card,i)=>{const button=document.createElement('button');button.type='button';button.textContent=String(i+1);button.setAttribute('aria-label','Ver pregunta '+(i+1)+': '+card.querySelector('h4').textContent);button.onclick=()=>go(i);controls.append(button);});
   const status=document.createElement('span');status.className='design-question-status';status.setAttribute('role','status');status.setAttribute('aria-live','polite');controls.append(status);box.append(controls);
@@ -66,25 +54,25 @@
    svg.setAttribute('viewBox','0 0 '+rect.width+' '+rect.height);
    const origins=[[.45,.62],[.51,.6],[.48,.65],[.56,.63]],mobile=innerWidth<=800;
    cards.forEach((card,i)=>{const [x,y]=origins[i],ox=image.left-rect.left+image.width*x,oy=image.top-rect.top+image.height*y;
-    const ex=mobile?card.offsetLeft+card.offsetWidth*.5:card.offsetLeft+(i%2?8:card.offsetWidth-8),ey=mobile?card.offsetTop+card.offsetHeight-4:card.offsetTop+card.offsetHeight*.55;
+    const cr=card.getBoundingClientRect(),ex=cr.left-rect.left+cr.width*.5,ey=i<2?cr.bottom-rect.top:cr.top-rect.top;
     const bend=mobile?30:(i%2?65:-65);threads[i].setAttribute('d',`M${ox} ${oy} C${ox+bend} ${oy-70} ${ex-bend} ${ey+(mobile?55:0)} ${ex} ${ey}`);
    });
   }
   let queued=false,last=-2;
   const stickyTop=()=>parseFloat(getComputedStyle(box).top)||110;
   function show(index,opening=1){
-   const mobile=innerWidth<=800,short=innerHeight<650||(mobile&&innerHeight<850),reduced=matchMedia('(prefers-reduced-motion:reduce)').matches||document.body.classList.contains('no-motion');
-   const lidProgress=short?1:reduced?(opening>=.99?1:0):opening;
+   const mobile=innerWidth<=800,short=innerHeight<800||mobile,reduced=matchMedia('(prefers-reduced-motion:reduce)').matches||document.body.classList.contains('no-motion');
+   const lidProgress=short||reduced?1:opening;
    box.style.setProperty('--box-opening',String(lidProgress));box.dataset.boxOpening=opening.toFixed(3);
-   cards.forEach((card,i)=>{const revealed=short||i<=index,visible=short||i===index;card.classList.toggle('is-revealed',revealed);card.classList.toggle('is-current',i===index);card.classList.toggle('is-visible',visible);card.inert=!visible;card.setAttribute('aria-hidden',String(!visible));threads[i].classList.toggle('is-visible',visible);});
+   cards.forEach((card,i)=>{const revealed=short||reduced||i<=index,visible=short||reduced||i<=index;card.classList.toggle('is-revealed',revealed);card.classList.toggle('is-current',i===index);card.classList.toggle('is-visible',visible);card.inert=!visible;card.setAttribute('aria-hidden',String(!visible));threads[i].classList.toggle('is-visible',visible);});
    controls.querySelectorAll('button').forEach((button,i)=>button.setAttribute('aria-current',i===index?'step':'false'));
-   box.classList.toggle('box-open',opening>=.99||short);box.dataset.currentQuestion=String(index+1);
-   if(last!==index){status.textContent=index<0?'Primero, abrí la caja con el scroll':(index+1)+' de '+cards.length;last=index;}
+   box.classList.toggle('box-open',opening>=.99||short||reduced);box.dataset.currentQuestion=String(index+1);
+   if(last!==index){status.textContent=index<0?'Abrí la caja con el scroll':index===cards.length-1?'Las cuatro preguntas, en relación':(index+1)+' de '+cards.length;last=index;}
   }
-  function update(){queued=false;if(!map.getClientRects().length)return;if(innerHeight<650||(innerWidth<=800&&innerHeight<850)){let active=0;cards.forEach((card,i)=>{if(card.getBoundingClientRect().top<=innerHeight*.45)active=i;});show(active,1);return;}const rect=map.getBoundingClientRect();const distance=Math.max(1,map.offsetHeight-box.offsetHeight);const ratio=Math.max(0,Math.min(1,(stickyTop()-rect.top)/distance));show(Math.min(cards.length-1,Math.floor(ratio*(cards.length+1))-1),Math.min(1,ratio*(cards.length+1)));}
+  function update(){queued=false;if(!map.getClientRects().length)return;if(innerHeight<800||innerWidth<=800){let active=0;cards.forEach((card,i)=>{if(card.getBoundingClientRect().top<=innerHeight*.45)active=i;});show(active,1);return;}const rect=map.getBoundingClientRect();const distance=Math.max(1,map.offsetHeight-box.offsetHeight);const ratio=Math.max(0,Math.min(1,(stickyTop()-rect.top)/distance));show(Math.min(cards.length-1,Math.floor(ratio*(cards.length+1))-1),Math.min(1,ratio*(cards.length+1)));}
   function schedule(){if(!queued){queued=true;requestAnimationFrame(update);}}
   function resize(){map.style.setProperty('--question-flight-distance',Math.round(innerHeight*1.8)+'px');map.style.setProperty('--question-scene-height',box.offsetHeight+'px');drawThreads();schedule();}
-  function go(index){if(innerHeight<650||(innerWidth<=800&&innerHeight<850)){window.scrollTo({top:scrollY+cards[index].getBoundingClientRect().top-110,behavior:'instant'});show(index,1);return;}const distance=Math.max(1,map.offsetHeight-box.offsetHeight);const ratio=(index+1+.12)/(cards.length+1);window.scrollTo({top:scrollY+map.getBoundingClientRect().top-stickyTop()+ratio*distance,behavior:'instant'});show(index);}
+  function go(index){if(innerHeight<800||innerWidth<=800){window.scrollTo({top:scrollY+cards[index].getBoundingClientRect().top-110,behavior:'instant'});show(index,1);return;}const distance=Math.max(1,map.offsetHeight-box.offsetHeight);const ratio=(index+1+.12)/(cards.length+1);window.scrollTo({top:scrollY+map.getBoundingClientRect().top-stickyTop()+ratio*distance,behavior:'instant'});show(index);}
   const sizes=new ResizeObserver(drawThreads);cards.forEach(card=>sizes.observe(card));artwork?.addEventListener('load',drawThreads);
   addEventListener('scroll',schedule,{passive:true});addEventListener('resize',resize);map.closest('details')?.addEventListener('toggle',()=>{resize();schedule();});new ResizeObserver(resize).observe(box);resize();
  }
