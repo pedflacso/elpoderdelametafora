@@ -1,0 +1,268 @@
+[
+  {
+    "width": 360,
+    "height": 844,
+    "sequence": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      2,
+      3,
+      3,
+      4,
+      4,
+      4
+    ],
+    "questions": [
+      {
+        "text": "¿Qué cambia cuando las partes se relacionan de otra manera?",
+        "em": "se relacionan de otra manera"
+      },
+      {
+        "text": "Pensá en una metáfora que conozcas. ¿Qué pone en relación? ¿Qué te ayuda a ver?",
+        "em": "¿Qué pone en relación? ¿Qué te ayuda a ver?"
+      },
+      {
+        "text": "Además de una imagen o un nombre, ¿qué podría ayudarnos a organizar?",
+        "em": "organizar"
+      },
+      {
+        "text": "¿Cómo podría esta metáfora ayudarnos a organizar el contenido y orientar lo que hace quien aprende?",
+        "em": "organizar el contenido"
+      }
+    ],
+    "hints": 12,
+    "overlap": false,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "height": 960,
+    "sequence": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2,
+      3,
+      3,
+      4,
+      4,
+      4
+    ],
+    "questions": [
+      {
+        "text": "¿Qué cambia cuando las partes se relacionan de otra manera?",
+        "em": "se relacionan de otra manera"
+      },
+      {
+        "text": "Pensá en una metáfora que conozcas. ¿Qué pone en relación? ¿Qué te ayuda a ver?",
+        "em": "¿Qué pone en relación? ¿Qué te ayuda a ver?"
+      },
+      {
+        "text": "Además de una imagen o un nombre, ¿qué podría ayudarnos a organizar?",
+        "em": "organizar"
+      },
+      {
+        "text": "¿Cómo podría esta metáfora ayudarnos a organizar el contenido y orientar lo que hace quien aprende?",
+        "em": "organizar el contenido"
+      }
+    ],
+    "hints": 12,
+    "overlap": false,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "height": 960,
+    "sequence": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      2,
+      2,
+      3,
+      3,
+      4,
+      4
+    ],
+    "questions": [
+      {
+        "text": "¿Qué cambia cuando las partes se relacionan de otra manera?",
+        "em": "se relacionan de otra manera"
+      },
+      {
+        "text": "Pensá en una metáfora que conozcas. ¿Qué pone en relación? ¿Qué te ayuda a ver?",
+        "em": "¿Qué pone en relación? ¿Qué te ayuda a ver?"
+      },
+      {
+        "text": "Además de una imagen o un nombre, ¿qué podría ayudarnos a organizar?",
+        "em": "organizar"
+      },
+      {
+        "text": "¿Cómo podría esta metáfora ayudarnos a organizar el contenido y orientar lo que hace quien aprende?",
+        "em": "organizar el contenido"
+      }
+    ],
+    "hints": 12,
+    "overlap": false,
+    "errors": []
+  },
+  {
+    "width": 1024,
+    "height": 960,
+    "sequence": [
+      0,
+      0,
+      0,
+      1,
+      2,
+      2,
+      2,
+      3,
+      4,
+      4,
+      4
+    ],
+    "questions": [
+      {
+        "text": "¿Qué cambia cuando las partes se relacionan de otra manera?",
+        "em": "se relacionan de otra manera"
+      },
+      {
+        "text": "Pensá en una metáfora que conozcas. ¿Qué pone en relación? ¿Qué te ayuda a ver?",
+        "em": "¿Qué pone en relación? ¿Qué te ayuda a ver?"
+      },
+      {
+        "text": "Además de una imagen o un nombre, ¿qué podría ayudarnos a organizar?",
+        "em": "organizar"
+      },
+      {
+        "text": "¿Cómo podría esta metáfora ayudarnos a organizar el contenido y orientar lo que hace quien aprende?",
+        "em": "organizar el contenido"
+      }
+    ],
+    "hints": 12,
+    "overlap": false,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "height": 700,
+    "sequence": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      2,
+      2,
+      3,
+      3,
+      4,
+      4
+    ],
+    "questions": [
+      {
+        "text": "¿Qué cambia cuando las partes se relacionan de otra manera?",
+        "em": "se relacionan de otra manera"
+      },
+      {
+        "text": "Pensá en una metáfora que conozcas. ¿Qué pone en relación? ¿Qué te ayuda a ver?",
+        "em": "¿Qué pone en relación? ¿Qué te ayuda a ver?"
+      },
+      {
+        "text": "Además de una imagen o un nombre, ¿qué podría ayudarnos a organizar?",
+        "em": "organizar"
+      },
+      {
+        "text": "¿Cómo podría esta metáfora ayudarnos a organizar el contenido y orientar lo que hace quien aprende?",
+        "em": "organizar el contenido"
+      }
+    ],
+    "hints": 12,
+    "overlap": false,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "height": 960,
+    "sequence": [
+      0,
+      0,
+      0,
+      1,
+      2,
+      2,
+      2,
+      3,
+      3,
+      4,
+      4
+    ],
+    "questions": [
+      {
+        "text": "¿Qué cambia cuando las partes se relacionan de otra manera?",
+        "em": "se relacionan de otra manera"
+      },
+      {
+        "text": "Pensá en una metáfora que conozcas. ¿Qué pone en relación? ¿Qué te ayuda a ver?",
+        "em": "¿Qué pone en relación? ¿Qué te ayuda a ver?"
+      },
+      {
+        "text": "Además de una imagen o un nombre, ¿qué podría ayudarnos a organizar?",
+        "em": "organizar"
+      },
+      {
+        "text": "¿Cómo podría esta metáfora ayudarnos a organizar el contenido y orientar lo que hace quien aprende?",
+        "em": "organizar el contenido"
+      }
+    ],
+    "hints": 12,
+    "overlap": false,
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "sequence": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      2,
+      2,
+      3,
+      4,
+      4,
+      4
+    ],
+    "questions": [
+      {
+        "text": "¿Qué cambia cuando las partes se relacionan de otra manera?",
+        "em": "se relacionan de otra manera"
+      },
+      {
+        "text": "Pensá en una metáfora que conozcas. ¿Qué pone en relación? ¿Qué te ayuda a ver?",
+        "em": "¿Qué pone en relación? ¿Qué te ayuda a ver?"
+      },
+      {
+        "text": "Además de una imagen o un nombre, ¿qué podría ayudarnos a organizar?",
+        "em": "organizar"
+      },
+      {
+        "text": "¿Cómo podría esta metáfora ayudarnos a organizar el contenido y orientar lo que hace quien aprende?",
+        "em": "organizar el contenido"
+      }
+    ],
+    "hints": 12,
+    "overlap": false,
+    "errors": []
+  }
+]

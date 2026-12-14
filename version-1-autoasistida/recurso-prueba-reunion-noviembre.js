@@ -62,11 +62,11 @@
   const stickyTop=()=>parseFloat(getComputedStyle(box).top)||110;
   function show(index,opening=1){
    const mobile=innerWidth<=800,short=innerHeight<800||mobile,reduced=matchMedia('(prefers-reduced-motion:reduce)').matches||document.body.classList.contains('no-motion');
-   const lidProgress=reduced?1:opening;
+   const lidProgress=reduced?(opening>=.99?1:0):opening;
    box.style.setProperty('--box-opening',String(lidProgress));box.dataset.boxOpening=opening.toFixed(3);
-   cards.forEach((card,i)=>{const revealed=reduced||i<=index,visible=reduced||i<=index;card.classList.toggle('is-revealed',revealed);card.classList.toggle('is-current',i===index);card.classList.toggle('is-visible',visible);card.inert=!visible;card.setAttribute('aria-hidden',String(!visible));threads[i].classList.toggle('is-visible',visible);});
+   cards.forEach((card,i)=>{const revealed=i<=index,visible=i<=index;card.classList.toggle('is-revealed',revealed);card.classList.toggle('is-current',i===index);card.classList.toggle('is-visible',visible);card.inert=!visible;card.setAttribute('aria-hidden',String(!visible));card.style.setProperty('opacity',visible?'1':'0','important');card.style.setProperty('visibility',visible?'visible':'hidden','important');card.style.setProperty('pointer-events',visible?'auto':'none','important');threads[i].classList.toggle('is-visible',visible);});
    controls.querySelectorAll('button').forEach((button,i)=>button.setAttribute('aria-current',i===index?'step':'false'));
-   box.classList.toggle('box-open',opening>=.99||reduced);box.dataset.currentQuestion=String(index+1);
+   box.classList.toggle('box-open',opening>=.99);box.dataset.currentQuestion=String(index+1);
    if(last!==index){status.textContent=index<0?'Abrí la caja con el scroll':index===cards.length-1?'Las cuatro preguntas, en relación':(index+1)+' de '+cards.length;last=index;}
   }
   function update(){queued=false;if(!map.getClientRects().length)return;if(innerHeight<800||innerWidth<=800||map.classList.contains('pdf-box-flow')){const progress=Math.max(0,Math.min(1,(innerHeight*.85-map.getBoundingClientRect().top)/Math.max(1,map.offsetHeight)));const opening=Math.min(1,progress*5);show(Math.min(cards.length-1,Math.floor(progress*5)-1),opening);return;}const rect=map.getBoundingClientRect();const distance=Math.max(1,map.offsetHeight-box.offsetHeight);const ratio=Math.max(0,Math.min(1,(stickyTop()-rect.top)/distance));show(Math.min(cards.length-1,Math.floor(ratio*(cards.length+1))-1),Math.min(1,ratio*(cards.length+1)));}

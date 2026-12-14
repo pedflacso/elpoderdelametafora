@@ -15,7 +15,7 @@ Se conserva la animación del MOV como 110 fotogramas RGBA a 12 fps en un atlas 
 
 - Indicadores abajo a la izquierda, en espacios de transición. La apertura espera al final de la composición inicial; Mariposa espera las seis palabras. Se atenúan al avanzar, permiten continuar al pulsarlos y quedan estáticos con Reducir movimiento.
 - Mapa compacto con una sola línea de ubicación y menor altura; mapa desplegado acotado y desplazable. Se conserva el tamaño táctil del control.
-- Nombrar/Relacionar/Diseñar pasan a ser indicadores de progreso, sin saltos por pulsación. Se conserva su iconografía y color. Se agregan controles explícitos Anterior/Siguiente entre ideas.
+- Nombrar/Relacionar/Diseñar pasan a ser indicadores de progreso, sin saltos por pulsación. Se conserva su iconografía y color. Los controles Anterior/Siguiente se muestran únicamente en el carrusel de seis componentes de la expedición, con contraste permanente y extremos deshabilitados legibles.
 - Se retiran las ilustraciones de larva/crisálida repetidas detrás de las capas y los bordes decorativos. La pregunta de cierre de Nombrar se une al último contenido: cinco momentos en lugar de seis.
 - Diseñar conserva sus dos contenidos, con lectura en flujo y espacio para los controles. El esquema educativo de Relacionar permanece.
 - El acceso a la hipótesis conserva solo el botón de cuaderno, sin el segundo marco que lo envolvía. Las claves de almacenamiento de notas no cambian. La página del cuaderno llama a la primera nota «Mi primera hipótesis del caso».
@@ -34,4 +34,16 @@ Chromium, 360, 390, 768, 1024, 1440 y 1920 px: sin desbordes horizontales ni err
 
 ## Pendiente
 
-La indicación «readaptar imagen en función de lo que modifique Luqui» requiere esa nueva imagen o sus cambios concretos. Se conserva el gráfico actual de aportes de la metáfora hasta recibirla; no se inventa una sustitución.
+En los mensajes posteriores se aportó la referencia de Larva y se pidió unificar la tipografía del gráfico final y quitar los pinches. Se monta esa composición con texto nativo (Source Sans 3 para contenidos y Lora para preguntas), preservando los textos y el esquema, para que escale y se pueda ampliar sin rasterizar las letras.
+
+## Correcciones posteriores
+
+El indicador de scroll se centra en el espacio de transición por indicación posterior. Se quitan las preguntas sueltas del cierre de Larva que repetían las ya incluidas en el gráfico; la leyenda textual alternativa no vuelve a mostrarlas en celular. Los tres ejes se mantienen visibles: se retiran las clases de botón y sus pseudoelementos, que tapaban los primeros dos rótulos. No hay controles Anterior/Siguiente entre las capas de Crisálida.
+
+## Verificación de las correcciones posteriores
+
+Se comprobó la **visibilidad calculada** de las tarjetas de la caja, además de las clases del DOM: la cantidad visible coincide con el contador y recorre 0, 1, 2, 3 y 4. Se probó específicamente 1440 × 700, donde una antigua regla de pantallas cortas mostraba todas. Se eliminó esa excepción y la visibilidad se controla en el mismo cambio de estado, también con movimiento reducido (sin transiciones).
+
+Las cuatro preguntas de Crisálida mantienen texto nativo sobre la silueta alfa del papel aportado; se aplican los mismos énfasis de las cuatro referencias. La instrucción de avance incluye el MOV adjunto con movimiento de la bolita; no se sustituye por una flecha. El último MOV vuelve a coincidir en SHA256 con el anterior. Los iconos siguen animados mientras están visibles y solo quedan estáticos con Reducir movimiento.
+
+Curaduría separa encabezado y piezas de las columnas de ilustración y explicación. La frase «La curaduría se reconoce…» está dentro del mismo papel de la pregunta. Los gráficos de Larva y de aportes finales usan texto nativo y no llevan pinches. Se adjunta el resultado de siete combinaciones de tamaño, incluidos los seis anchos y una pantalla baja.
