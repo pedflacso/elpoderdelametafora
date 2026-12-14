@@ -122,3 +122,14 @@ body.trial-design-system #main #caso .design-question-unified .design-question-c
 body.trial-design-system #main #caso .design-question-unified .design-question-card h4.stage-question-paper{padding:1rem!important;margin-block:.5rem!important}
 body.trial-design-system #main .stage-question-paper:before,body.trial-design-system #main .stage-question-paper:after{display:none!important;content:none!important}
 @media(max-width:30rem){body.trial-design-system #main .stage-question-paper{grid-template-columns:2.75rem minmax(0,1fr)!important;gap:.65rem!important;padding:1rem .75rem 1.4rem!important}body.trial-design-system #main #caso .design-question-card h4.stage-question-paper{grid-template-columns:minmax(0,1fr)!important}body.trial-design-system #main #caso .design-question-card h4.stage-question-paper .stage-question-art{inline-size:2.75rem!important;block-size:3rem!important;margin-inline:auto!important}}
+
+/* Analogía como dos secuencias ilustradas, con posiciones correspondientes. */
+body.trial-design-system #main .analogy-illustrated{list-style:none;padding:0!important;margin:1.5rem auto!important;max-inline-size:42rem;display:grid;gap:1.25rem}
+body.trial-design-system #main .analogy-illustrated>li{display:grid!important;grid-template-columns:minmax(0,1fr) 2rem minmax(0,1fr)!important;align-items:center;gap:.75rem;background:transparent!important;border-radius:0!important;padding:0!important}
+body.trial-design-system #main .analogy-vignette{margin:0!important;padding:.5rem!important;min-inline-size:0;background:linear-gradient(#fbfaf3dd,#fbfaf3dd),url('diseno-prueba/papel-preguntas.webp') center/cover;clip-path:polygon(0 2%,99% 0,100% 95%,81% 98%,60% 96%,37% 100%,15% 97%,0 99%)}
+body.trial-design-system #main .analogy-vignette svg{display:block;width:100%;height:auto;aspect-ratio:8/5;max-height:10rem;overflow:visible}
+body.trial-design-system #main .analogy-vignette figcaption{text-align:center!important;font-family:'Source Sans 3',Arial,sans-serif;font-size:var(--product-body)!important;line-height:1.4;color:#315b50!important;font-weight:650;margin:.25rem 0 .75rem!important}
+body.trial-design-system #main .analogy-sequence-arrow{font-size:1.5rem!important;color:#6e4665!important;text-align:center}
+@media(max-width:30rem){body.trial-design-system #main .analogy-illustrated>li{grid-template-columns:minmax(0,1fr) 1.25rem minmax(0,1fr)!important;gap:.25rem}body.trial-design-system #main .analogy-vignette{padding:.25rem!important}}
+
+body.trial-design-system #main .concept-stack-drawing-reading:empty{display:none!important}
