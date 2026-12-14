@@ -91,3 +91,7 @@ body.trial-design-system #main .product-download-help{font-size:.9rem!important;
 body.trial-design-system #main a.product-pdf-button{color:#ffffff!important}
 body.trial-design-system #main a.product-pdf-secondary{color:#50364a!important}
 body.trial-design-system #main a.product-pdf-button :is(span,small){color:inherit!important}
+/* La síntesis conserva caja e hilos y usa el mismo papel que las preguntas del recorrido. */
+body.trial-design-system #main #caso .design-overview-question{background:linear-gradient(#e9e0e999,#e9e0e999),url('diseno-prueba/papel-preguntas.webp') center/cover!important;clip-path:polygon(0 1%,18% 0,37% 1%,61% 0,83% 1%,100% 0,100% 96%,86% 98%,72% 96%,56% 100%,39% 97%,22% 99%,8% 96%,0 98%);padding:clamp(1rem,2vw,1.5rem)!important;align-items:center!important;min-block-size:0!important;gap:.75rem!important}
+body.trial-design-system #main #caso .design-overview-question>h4{font-family:'Lora',Georgia,serif!important;font-size:calc(var(--product-body) + .125rem)!important;line-height:1.5!important;font-weight:400!important;letter-spacing:normal!important;color:#6e4665!important;text-align:center!important;margin:0!important;flex:1;min-inline-size:0}
+body.trial-design-system #main #caso .design-overview-number{color:#315b50!important;font-family:'Source Sans 3',Arial,sans-serif!important;font-size:var(--product-body)!important;align-self:flex-start}
