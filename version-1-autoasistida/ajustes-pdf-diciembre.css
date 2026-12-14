@@ -204,3 +204,9 @@ body.trial-design-system #main #crisalida :is(#organizar,#dar-forma) .crisalida-
 body.trial-design-system #main #crisalida :is(#organizar,#dar-forma) .crisalida-lamina:first-child>.concept-layer-copy{order:1}
 body.trial-design-system #main #crisalida :is(#organizar,#dar-forma) .crisalida-lamina:first-child>.concept-layer-caption{order:3}
 body.trial-design-system #main #crisalida :is(#organizar,#dar-forma) .crisalida-lamina:first-child .concept-layer-part{font-size:clamp(.78rem,1vw,.95rem)!important;max-width:42%;padding:.3rem .45rem}
+
+/* Indicación de Larva: texto seguido del ratón animado a la derecha. */
+body.trial-design-system #main .six-scroll-hint.pdf-scroll-instruction{width:100%!important;max-width:none!important;margin-inline:auto!important;padding-inline:clamp(.75rem,2vw,2rem)!important;font-size:clamp(1rem,1.45vw,1.25rem)!important;gap:.65rem!important;text-align:center!important}
+body.trial-design-system #main .six-scroll-hint .six-scroll-copy{min-width:0;flex:0 1 auto}
+body.trial-design-system #main .six-scroll-hint>.trial-scroll-cue{order:2;flex-shrink:0!important}
+@media(min-width:64rem){body.trial-design-system #main .six-scroll-hint .six-scroll-copy{white-space:nowrap}}
