@@ -62,17 +62,17 @@
   const stickyTop=()=>parseFloat(getComputedStyle(box).top)||110;
   function show(index,opening=1){
    const mobile=innerWidth<=800,short=innerHeight<800||mobile,reduced=matchMedia('(prefers-reduced-motion:reduce)').matches||document.body.classList.contains('no-motion');
-   const lidProgress=short||reduced?1:opening;
+   const lidProgress=reduced?1:opening;
    box.style.setProperty('--box-opening',String(lidProgress));box.dataset.boxOpening=opening.toFixed(3);
-   cards.forEach((card,i)=>{const revealed=short||reduced||i<=index,visible=short||reduced||i<=index;card.classList.toggle('is-revealed',revealed);card.classList.toggle('is-current',i===index);card.classList.toggle('is-visible',visible);card.inert=!visible;card.setAttribute('aria-hidden',String(!visible));threads[i].classList.toggle('is-visible',visible);});
+   cards.forEach((card,i)=>{const revealed=reduced||i<=index,visible=reduced||i<=index;card.classList.toggle('is-revealed',revealed);card.classList.toggle('is-current',i===index);card.classList.toggle('is-visible',visible);card.inert=!visible;card.setAttribute('aria-hidden',String(!visible));threads[i].classList.toggle('is-visible',visible);});
    controls.querySelectorAll('button').forEach((button,i)=>button.setAttribute('aria-current',i===index?'step':'false'));
-   box.classList.toggle('box-open',opening>=.99||short||reduced);box.dataset.currentQuestion=String(index+1);
+   box.classList.toggle('box-open',opening>=.99||reduced);box.dataset.currentQuestion=String(index+1);
    if(last!==index){status.textContent=index<0?'Abrí la caja con el scroll':index===cards.length-1?'Las cuatro preguntas, en relación':(index+1)+' de '+cards.length;last=index;}
   }
-  function update(){queued=false;if(!map.getClientRects().length)return;if(innerHeight<800||innerWidth<=800){let active=0;cards.forEach((card,i)=>{if(card.getBoundingClientRect().top<=innerHeight*.45)active=i;});show(active,1);return;}const rect=map.getBoundingClientRect();const distance=Math.max(1,map.offsetHeight-box.offsetHeight);const ratio=Math.max(0,Math.min(1,(stickyTop()-rect.top)/distance));show(Math.min(cards.length-1,Math.floor(ratio*(cards.length+1))-1),Math.min(1,ratio*(cards.length+1)));}
+  function update(){queued=false;if(!map.getClientRects().length)return;if(innerHeight<800||innerWidth<=800||map.classList.contains('pdf-box-flow')){const progress=Math.max(0,Math.min(1,(innerHeight*.85-map.getBoundingClientRect().top)/Math.max(1,map.offsetHeight)));const opening=Math.min(1,progress*5);show(Math.min(cards.length-1,Math.floor(progress*5)-1),opening);return;}const rect=map.getBoundingClientRect();const distance=Math.max(1,map.offsetHeight-box.offsetHeight);const ratio=Math.max(0,Math.min(1,(stickyTop()-rect.top)/distance));show(Math.min(cards.length-1,Math.floor(ratio*(cards.length+1))-1),Math.min(1,ratio*(cards.length+1)));}
   function schedule(){if(!queued){queued=true;requestAnimationFrame(update);}}
   function resize(){map.style.setProperty('--question-flight-distance',Math.round(innerHeight*1.8)+'px');map.style.setProperty('--question-scene-height',box.offsetHeight+'px');drawThreads();schedule();}
-  function go(index){if(innerHeight<800||innerWidth<=800){window.scrollTo({top:scrollY+cards[index].getBoundingClientRect().top-110,behavior:'instant'});show(index,1);return;}const distance=Math.max(1,map.offsetHeight-box.offsetHeight);const ratio=(index+1+.12)/(cards.length+1);window.scrollTo({top:scrollY+map.getBoundingClientRect().top-stickyTop()+ratio*distance,behavior:'instant'});show(index);}
+  function go(index){if(innerHeight<800||innerWidth<=800||map.classList.contains('pdf-box-flow')){window.scrollTo({top:scrollY+cards[index].getBoundingClientRect().top-110,behavior:'instant'});show(index,1);return;}const distance=Math.max(1,map.offsetHeight-box.offsetHeight);const ratio=(index+1+.12)/(cards.length+1);window.scrollTo({top:scrollY+map.getBoundingClientRect().top-stickyTop()+ratio*distance,behavior:'instant'});show(index);}
   const sizes=new ResizeObserver(drawThreads);cards.forEach(card=>sizes.observe(card));artwork?.addEventListener('load',drawThreads);
   addEventListener('scroll',schedule,{passive:true});addEventListener('resize',resize);map.closest('details')?.addEventListener('toggle',()=>{resize();schedule();});new ResizeObserver(resize).observe(box);resize();
  }

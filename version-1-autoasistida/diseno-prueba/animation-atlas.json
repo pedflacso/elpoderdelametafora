@@ -1,1 +1,1 @@
-{"metamorfosis": {"width": 640, "height": 360, "columns": 6, "frames": 60, "fps": 24, "src": "metamorfosis-atlas.webp"}, "scroll": {"width": 640, "height": 360, "columns": 6, "frames": 110, "fps": 12, "src": "scroll-atlas.webp"}}
+{"metamorfosis": {"width": 640, "height": 360, "columns": 6, "frames": 60, "fps": 24, "src": "metamorfosis-atlas.webp"}, "scroll": {"width": 104, "height": 170, "columns": 10, "frames": 110, "fps": 12, "src": "scroll-compacto-atlas.webp"}}
