@@ -216,3 +216,7 @@ body.trial-design-system #main #organizar .pdf-compact-question-film{min-height:
 body.trial-design-system #main #organizar .pdf-compact-question-film .concept-stack-label{margin-block-end:1rem!important}
 body.trial-design-system #main #organizar .pdf-compact-question-film .pdf-scroll-space{justify-content:center!important;min-height:4rem;margin-block:1rem 0;padding:0}
 body.trial-design-system #main #organizar .pdf-compact-question-film .pdf-scroll-space .trial-scroll-cue{inline-size:2.5rem!important;block-size:4rem!important;min-block-size:4rem!important;min-inline-size:2.5rem!important;flex-basis:2.5rem!important}
+
+/* La invitación a investigar lleva el scroll al extremo derecho. */
+body.trial-design-system #main .case-scenario-gateway>p.pdf-scenario-scroll-right{display:flex!important;align-items:center!important;gap:1rem!important;text-align:left!important;max-inline-size:75ch!important;margin-inline:auto!important}
+body.trial-design-system #main .case-scenario-gateway>p.pdf-scenario-scroll-right>.trial-scroll-cue{order:2;flex-shrink:0!important;inline-size:2.75rem!important;block-size:4.5rem!important;min-block-size:4.5rem!important}
