@@ -235,7 +235,7 @@ body.trial-design-system #main .pdf-contributions-transcript>summary{min-height:
 body.trial-design-system #main #entrada-hilos figure.oruga-branch-entrance{width:min(100%,64rem)!important;max-width:100%!important;height:auto!important;aspect-ratio:16/9;flex:none!important;min-height:0!important;overflow:visible!important}
 body.trial-design-system #main #entrada-hilos figure.oruga-branch-entrance>*:not(.oruga-branch-stage){display:none!important}
 body.trial-design-system #main .oruga-branch-stage{position:absolute;inset:0;isolation:isolate;overflow:hidden}
-body.trial-design-system #main .oruga-branch-art{position:absolute!important;left:0!important;top:36%!important;width:100%!important;height:auto!important;max-width:none!important;opacity:1!important;transform:none!important;z-index:0}
+body.trial-design-system #main .oruga-branch-art{filter:grayscale(1) contrast(1.12)!important;position:absolute!important;left:0!important;top:36%!important;width:100%!important;height:auto!important;max-width:none!important;opacity:1!important;transform:none!important;z-index:0}
 body.trial-design-system #main .oruga-moving-art{position:absolute;inset:0;z-index:1;transform:translateX(4%)}
 body.trial-design-system #main .oruga-moving-art canvas{display:block!important;width:100%!important;height:100%!important;object-fit:contain;position:static!important;background:transparent}
 body.trial-design-system #main .oruga-moving-art:has(canvas[data-playing=true]){animation:oruga-advance 3.067s linear both}
