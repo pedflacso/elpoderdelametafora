@@ -1,0 +1,86 @@
+/* Cambios del PDF del 14/12. La tipografía sigue la escala del módulo. */
+body.trial-design-system .reading-map[data-map-layout=compact]{max-inline-size:min(calc(100vw - 1rem),25rem)!important;inline-size:min(calc(100vw - 1rem),25rem)!important;padding:.6rem!important}
+body.trial-design-system .reading-map[data-map-layout=compact] :is(summary,.reading-map-current){font-size:.9rem!important;line-height:1.4!important}
+body.trial-design-system .reading-map[data-map-layout=compact] img{inline-size:2.5rem!important;block-size:2.5rem!important}
+body.trial-design-system .reading-map[data-map-layout=inline]{max-inline-size:min(100%,42rem)!important;margin-inline:auto!important;max-block-size:65svh;overflow:auto}
+body.trial-design-system #main .pdf-phase-progress{display:flex;align-items:center;justify-content:center;gap:.65rem;padding:.6rem .9rem;min-inline-size:0;color:#315b50;background:#eee7d0;font-family:'Source Sans 3',Arial,sans-serif;font-size:1rem;line-height:1.4}
+body.trial-design-system #main .pdf-phase-progress:nth-child(1){background:#e9dfe7}
+body.trial-design-system #main .pdf-phase-progress:nth-child(2){background:#dce7e4}
+body.trial-design-system #main .pdf-phase-progress[aria-current=step]{box-shadow:inset 0 -.18rem #76506d;font-weight:700}
+body.trial-design-system #main .pdf-phase-progress img{inline-size:2.75rem!important;block-size:2.75rem!important;object-fit:contain}
+body.trial-design-system #main #crisalida .concept-layer-art{display:none!important}
+body.trial-design-system #main #crisalida :is(.crisalida-lamina,.concept-layer-copy){border:0!important;box-shadow:none!important}
+body.trial-design-system #main #crisalida .concept-layer-copy{position:relative!important;inset:auto!important;inline-size:100%!important;max-inline-size:68ch!important;margin-inline:auto!important;transform:none!important}
+body.trial-design-system #main #crisalida .crisalida-lamina{height:auto!important;min-block-size:0!important;padding-block:clamp(1.5rem,4vw,3rem)!important;overflow:visible!important}
+body.trial-design-system #main .pdf-layer-nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin:1.5rem auto 0;max-inline-size:68ch;position:relative;z-index:2}
+body.trial-design-system #main .pdf-layer-nav button{background:#fbfaf3;color:#315b50;border:1px solid #9ba88d;font:600 1rem/1.4 'Source Sans 3',Arial,sans-serif;padding:.65rem 1rem;min-height:2.75rem}
+body.trial-design-system #main .pdf-layer-nav button:last-child{margin-inline-start:auto}
+body.trial-design-system #main .pdf-notebook-button-only{border:0!important;background:transparent!important;box-shadow:none!important;outline:0!important;padding:0!important;margin:0!important}
+body.trial-design-system #main .pdf-notebook-button-only:before,body.trial-design-system #main .pdf-notebook-button-only:after{display:none!important}
+body.trial-design-system #main .case-thread-paper{max-inline-size:76ch;min-inline-size:0}
+body.trial-design-system #main #caso .case-thread-opening{grid-template-columns:minmax(0,.45fr) minmax(0,1.55fr)!important;gap:clamp(1rem,3vw,2rem)!important}
+body.trial-design-system #main .case-scenario-preview{display:grid!important;grid-template-columns:4.5rem minmax(0,1fr) 3.5rem!important;align-items:center;gap:1rem!important;padding:1.25rem!important;width:100%!important;max-width:100%!important}
+body.trial-design-system #main .case-scenario-preview .case-preview-copy{min-inline-size:0;line-height:1.5!important;display:block!important}
+body.trial-design-system #main .case-scenario-preview strong{font-size:clamp(1.15rem,1.5vw,1.4rem)!important;line-height:1.4!important;display:block;margin-block-end:.5rem}
+body.trial-design-system #main .case-scenario-preview .case-preview-art{inline-size:4.5rem!important;height:5rem!important}
+body.trial-design-system #main .case-scenario-preview .action-icon,body.trial-design-system #main .case-scenario-preview>img{inline-size:3.5rem!important;block-size:3.5rem!important;object-fit:contain}
+body.trial-design-system #main #reveal{color:white!important}
+body.trial-design-system #main #reveal :is(img,svg,.action-icon){filter:brightness(0) invert(1)!important;color:white!important}
+body.trial-design-system #main .pdf-download-notes{margin:1rem 0 1rem 1rem;background:#eadae4;color:#50364a;border:1px solid #b891aa;font:600 1rem/1.5 'Source Sans 3',Arial,sans-serif;padding:.75rem 1rem}
+body.trial-design-system #main :is(.curation-idea p,.trial-eclosion-closing p){line-height:1.55!important}
+body.trial-design-system #main .curation-scheme .material-tokens li{background:#e9dfe7!important;color:#315b50!important;border:0!important}
+body.trial-design-system #main .curation-scheme .material-tokens li:nth-child(2){background:#dce7e4!important}
+body.trial-design-system #main .curation-scheme .material-tokens li:nth-child(3){background:#eee7d0!important}
+body.trial-design-system #main .curation-scheme .material-tokens li:nth-child(4){background:#e7eadb!important}
+body.trial-design-system #main .trial-curation-art{background:transparent!important;min-height:0!important;height:auto!important}
+body.trial-design-system #main .trial-curation-art:before,body.trial-design-system #main .trial-curation-art:after{display:none!important}
+body.trial-design-system #main .trial-eclosion-closing{display:flex!important;flex-direction:column;gap:1rem;padding:1rem!important;overflow:visible!important;height:auto!important}
+body.trial-design-system #main .trial-eclosion-closing>p{position:relative!important;inset:auto!important;transform:none!important;margin:0 auto!important;max-width:68ch}
+body.trial-design-system #main #caso .design-question-unified .blackbox-core{grid-template-rows:auto auto auto minmax(6rem,1fr) auto!important}
+body.trial-design-system #main #caso .design-question-unified .design-question-controls{grid-area:1/1/2/3!important;flex-wrap:wrap;min-height:5rem}
+body.trial-design-system #main #caso .design-question-unified .blackbox-core>p.journey-instruction{grid-area:2/1/3/3!important}
+body.trial-design-system #main #caso .design-question-unified .design-question-card:nth-child(1){grid-area:3/1!important}
+body.trial-design-system #main #caso .design-question-unified .design-question-card:nth-child(2){grid-area:3/2!important}
+body.trial-design-system #main #caso .design-question-unified .design-question-illustration{grid-area:4/1/5/3!important}
+body.trial-design-system #main #caso .design-question-unified .design-question-card:nth-child(3){grid-area:5/1!important}
+body.trial-design-system #main #caso .design-question-unified .design-question-card:nth-child(4){grid-area:5/2!important}
+body.trial-design-system #main .pdf-box-progress-label{flex-basis:100%;text-align:center;font:600 .9rem/1.4 'Source Sans 3',Arial,sans-serif;color:#315b50}
+body.trial-design-system .pdf-scroll-space{position:relative;display:flex;align-items:center;justify-content:flex-start;gap:.75rem;min-height:6rem;padding:.75rem 0;margin:1rem 0 0;clear:both;visibility:hidden;pointer-events:none}
+body.trial-design-system .pdf-scroll-space.is-ready{visibility:visible;pointer-events:auto}
+body.trial-design-system .trial-scroll-cue{display:block!important;position:relative!important;inset:auto!important;inline-size:3rem!important;block-size:5rem!important;min-block-size:5rem!important;min-inline-size:3rem!important;flex:0 0 3rem!important;border:0!important;background:transparent!important;padding:0!important;margin:0!important;overflow:visible!important;pointer-events:auto!important;box-shadow:none!important}
+body.trial-design-system .trial-scroll-cue canvas{position:static!important;inline-size:100%!important;block-size:100%!important;width:100%!important;height:100%!important;inset:auto!important;object-fit:contain}
+body.trial-design-system .pdf-scroll-label{font:600 .9rem/1.4 'Source Sans 3',Arial,sans-serif;color:#315b50;max-width:28ch}
+body.trial-design-system #entrada-hilos .pdf-scroll-space{position:absolute;bottom:.5rem;left:1rem;z-index:5;margin:0}
+body.trial-design-system .butterfly-layer-scene>.pdf-scroll-space{grid-column:1/-1;z-index:3}
+body.trial-design-system #main .pdf-alpha-source{opacity:0!important}
+body.trial-design-system #main .pdf-butterfly-alpha{mask-image:none!important;background:transparent!important;object-fit:contain}
+@media(max-width:50rem){body.trial-design-system #main .pdf-phase-progress{flex-direction:column;gap:.25rem;padding:.5rem;flex:1;font-size:.9rem}body.trial-design-system #main #caso .case-thread-opening{grid-template-columns:minmax(0,1fr)!important}body.trial-design-system #main .case-scenario-preview{grid-template-columns:3rem minmax(0,1fr) 2.75rem!important;gap:.65rem!important;padding:.85rem!important}body.trial-design-system #main .case-scenario-preview .case-preview-art{inline-size:3rem!important}body.trial-design-system #main #caso .design-question-unified .design-question-card:not(.is-visible){opacity:0!important;visibility:hidden!important;pointer-events:none!important}body.trial-design-system #main #caso .design-question-unified .design-question-card.is-visible{opacity:1!important;visibility:visible!important}body.trial-design-system #main #caso .design-question-unified .blackbox-core{grid-template-rows:auto auto auto 7rem auto!important}body.trial-design-system #main .pdf-download-notes{margin-inline-start:0}}
+@media(prefers-reduced-motion:reduce){body.trial-design-system .trial-scroll-cue{transition:none!important}}
+body.trial-design-system .reading-map[data-map-layout=compact]{padding:.35rem .5rem!important}
+body.trial-design-system .reading-map[data-map-layout=compact] summary{padding:0!important;grid-template-columns:2rem minmax(0,1fr) auto!important;grid-template-rows:auto!important;gap:.5rem!important}
+body.trial-design-system .reading-map[data-map-layout=compact] .reading-map-heading{display:none!important}
+body.trial-design-system .reading-map[data-map-layout=compact] .reading-map-art{grid-column:1!important;grid-row:1!important;inline-size:2rem!important;block-size:2rem!important}
+body.trial-design-system .reading-map[data-map-layout=compact] .reading-map-current{grid-column:2!important;grid-row:1!important;min-block-size:0!important;min-inline-size:0;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+body.trial-design-system .reading-map[data-map-layout=compact] .reading-map-disclosure{grid-column:3!important;grid-row:1!important}
+body.trial-design-system .reading-map[data-map-layout=compact] progress{margin:.15rem 0 0!important;height:.15rem!important}
+body.trial-design-system #main .pdf-layer-nav button:before,body.trial-design-system #main #reveal:before{filter:brightness(0) invert(1)!important}
+body.trial-design-system #main #caso .design-question-unified .blackbox-core{gap:.75rem 1.5rem!important;grid-template-rows:auto auto auto minmax(4rem,1fr) auto!important}
+body.trial-design-system #main #caso .design-question-unified .design-question-controls{grid-area:2/1/3/3!important;min-height:4rem;padding-bottom:1.25rem!important}
+body.trial-design-system #main #caso .design-question-unified .blackbox-core>p.journey-instruction{grid-area:1/1/2/3!important}
+body.trial-design-system #main .pdf-box-progress-label{display:none!important}
+body.trial-design-system #main #caso .design-question-unified .design-question-card{padding:.75rem!important}
+body.trial-design-system #main #caso .design-question-unified .design-question-card .blackbox-node-heading{margin-bottom:.25rem!important;line-height:1.4!important}
+body.trial-design-system #main #caso .design-question-unified .design-question-card .blackbox-node-heading .blackbox-icon{display:none!important}
+body.trial-design-system #main #caso .design-question-unified .design-question-card .stage-question-art{block-size:3rem!important;inline-size:3rem!important}
+body.trial-design-system #main #caso .design-question-unified .design-question-card h4.stage-question-paper{grid-template-columns:3rem minmax(0,1fr)!important;gap:.5rem!important;padding:.75rem!important}
+body.trial-design-system #main #caso .design-question-unified .design-question-illustration{max-height:6rem!important;width:8rem!important}
+body.trial-design-system #main #caso .design-question-unified.pdf-box-flow{height:auto!important}
+body.trial-design-system #main #caso .design-question-unified.pdf-box-flow .blackbox-core{position:relative!important;top:auto!important;height:auto!important;grid-template-rows:auto auto auto 6rem auto!important}
+@media(max-width:30rem){body.trial-design-system #main #caso .design-question-unified .design-question-card h4.stage-question-paper{grid-template-columns:minmax(0,1fr)!important}}
+body.trial-design-system #main #caso .design-question-unified .blackbox-core{grid-template-rows:auto 4rem auto 5rem auto!important}
+body.trial-design-system #main #caso .design-question-unified .design-question-illustration{height:5rem!important;max-height:5rem!important;min-height:0!important;width:8rem!important}
+body.trial-design-system #main #caso .design-question-unified .design-question-illustration .scrap-box-stage{height:5rem!important;max-height:5rem!important;min-height:0!important}
+body.trial-design-system #main #caso .design-question-unified .design-question-controls{box-sizing:border-box!important;max-height:4rem}
+body.trial-design-system #main .pdf-phase-progress{overflow-wrap:anywhere}
+body.trial-design-system #main .pdf-phase-progress img{max-inline-size:100%!important}
+@media(max-width:28rem){body.trial-design-system #main .case-scenario-preview{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}body.trial-design-system #main .case-scenario-preview .case-preview-art{grid-column:1;grid-row:1}body.trial-design-system #main .case-scenario-preview .case-preview-copy{grid-column:1/-1;grid-row:2}body.trial-design-system #main .case-scenario-preview>img:last-child,body.trial-design-system #main .case-scenario-preview>.action-icon:last-child{grid-column:2;grid-row:1;justify-self:end}}

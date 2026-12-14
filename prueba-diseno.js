@@ -33,7 +33,7 @@
  const entrance=document.querySelector('#entrada-hilos figure');if(entrance){entrance.dataset.animationSlot='larva-inicio';entrance.classList.add('trial-larva-slot');}
  const transition=document.createElement('section');transition.className='trial-metamorphosis';transition.id='transicion-crisalida';transition.setAttribute('aria-label','De Larva a Crisálida: las partes empiezan a relacionarse');
  document.getElementById('crisalida')?.before(transition);
- const atlasInfo=await fetch(base+'animation-atlas.json').then(r=>r.json());
+ const atlasInfo=await fetch(base+'animation-atlas.json?v=pdf14').then(r=>r.json());
  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
  async function animation(name,host,loop=false){
   const info=atlasInfo[name],atlas=new Image();let loaded=false,loading=null;
@@ -46,11 +46,11 @@
   const preload=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){load();preload.unobserve(host);}}),{rootMargin:'100% 0%'});preload.observe(host);
   new IntersectionObserver(es=>es.forEach(e=>{const wasVisible=visible;visible=e.isIntersecting&&e.intersectionRatio>=(loop?.45:.55);if(visible&&!wasVisible){used=false;host.classList.remove('is-used');play();}else if(!visible)stop();}),{threshold:[0,.45,.55,.8]}).observe(host);
   reduced.addEventListener('change',()=>{stop();if(reduced.matches)draw(loop?0:info.frames-1);else play();});draw(reduced.matches&&!loop?info.frames-1:0);
-  return {canvas,stop,use(){used=true;host.classList.add('is-used');stop();}};
+  return {canvas,stop,resume(){used=false;host.classList.remove('is-used');play();},use(){used=true;host.classList.add('is-used');stop();}};
  }
  await animation('metamorfosis',transition);
- async function scrollCue(host){if(!host)return;const cue=document.createElement('span');cue.className='trial-scroll-cue';cue.setAttribute('aria-hidden','true');host.append(cue);const controller=await animation('scroll',cue,true);let initial=scrollY;new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)initial=scrollY;}),{threshold:.5}).observe(cue);addEventListener('scroll',()=>{if(Math.abs(scrollY-initial)>85)controller.use();},{passive:true});}
- await Promise.all([scrollCue(document.querySelector('#entrada-hilos .entrance-scene')),scrollCue(document.querySelector('.crisalida-layer-instruction'))]);
+ async function scrollCue(host,target){if(!host)return;const cue=document.createElement('button');cue.type='button';cue.className='trial-scroll-cue';cue.setAttribute('aria-label','Deslizá hacia abajo para descubrir. Continuar el recorrido');cue.title='Deslizá hacia abajo para descubrir';host.append(cue);const controller=await animation('scroll',cue,true);cue.resumeScrollAnimation=()=>controller.resume();let initial=scrollY;new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){initial=scrollY;controller.resume();}}),{threshold:.5}).observe(cue);addEventListener('scroll',()=>{if(Math.abs(scrollY-initial)>85)controller.use();},{passive:true});cue.addEventListener('click',()=>{const next=typeof target==='function'?target():typeof target==='string'?document.querySelector(target):target;next?.scrollIntoView({block:'start',behavior:reduced.matches?'instant':'smooth'});controller.use();});return cue;}
+ window.metaforaScrollCue=scrollCue;
  if(document.documentElement.dataset.preview==='true'){const badge=document.createElement('a');badge.className='trial-version-badge';badge.href='revision-diseno.html';badge.textContent='Versión de prueba · ver cambios';document.body.append(badge);}
  document.body.dataset.trialReady='true';dispatchEvent(new Event('resize'));
 })().catch(error=>{console.error('No se pudo montar la prueba de diseño',error);document.body.dataset.trialError=error.message;});
