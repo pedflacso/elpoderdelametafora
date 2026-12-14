@@ -246,3 +246,7 @@ body.trial-design-system #main .oruga-moving-art:has(canvas[data-playing=true]){
 body.trial-design-system #main .oruga-branch-art.oruga-branch-upper{width:80%!important;left:2%!important;top:-5%!important;opacity:.3!important;transform:rotate(-7deg)!important}
 body.trial-design-system #main .oruga-branch-art.oruga-branch-lower{width:75%!important;left:20%!important;top:54%!important;opacity:.25!important;transform:rotate(5deg) scaleX(-1)!important}
 @media(prefers-reduced-motion:reduce){body.trial-design-system #main .oruga-moving-art{transform:translateX(50%)!important}}
+
+/* Ecosistema unido: ramitas entrecruzadas y follaje a lápiz. */
+body.trial-design-system #main .oruga-ecosystem>.oruga-branch-art{width:88%!important;left:6%!important;top:12%!important;height:88%!important;object-fit:contain!important;opacity:.85!important;filter:grayscale(1)!important}
+body.trial-design-system #main .oruga-ecosystem>.oruga-moving-art{top:22%}
