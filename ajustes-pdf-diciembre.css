@@ -230,3 +230,14 @@ body.trial-design-system #main #mariposa .pdf-native-contributions{max-width:90r
 body.trial-design-system #main .pdf-mariposa-original{display:block!important;width:100%!important;max-width:100%!important;height:auto!important;object-fit:contain!important;background:transparent!important;border:0!important;box-shadow:none!important}
 body.trial-design-system #main .pdf-contributions-transcript{margin:1rem auto;max-width:68ch}
 body.trial-design-system #main .pdf-contributions-transcript>summary{min-height:2.75rem;cursor:pointer;color:#315b50}
+
+/* Entrada: ciclo original de oruga con canal alfa sobre rama a lápiz. */
+body.trial-design-system #main #entrada-hilos figure.oruga-branch-entrance{width:min(100%,64rem)!important;max-width:100%!important;height:auto!important;aspect-ratio:16/9;flex:none!important;min-height:0!important;overflow:visible!important}
+body.trial-design-system #main #entrada-hilos figure.oruga-branch-entrance>*:not(.oruga-branch-stage){display:none!important}
+body.trial-design-system #main .oruga-branch-stage{position:absolute;inset:0;isolation:isolate;overflow:hidden}
+body.trial-design-system #main .oruga-branch-art{position:absolute!important;left:0!important;top:36%!important;width:100%!important;height:auto!important;max-width:none!important;opacity:1!important;transform:none!important;z-index:0}
+body.trial-design-system #main .oruga-moving-art{position:absolute;inset:0;z-index:1;transform:translateX(4%)}
+body.trial-design-system #main .oruga-moving-art canvas{display:block!important;width:100%!important;height:100%!important;object-fit:contain;position:static!important;background:transparent}
+body.trial-design-system #main .oruga-moving-art:has(canvas[data-playing=true]){animation:oruga-advance 3.067s linear both}
+@keyframes oruga-advance{from{transform:translateX(-7%)}to{transform:translateX(4%)}}
+@media(prefers-reduced-motion:reduce){body.trial-design-system #main .oruga-moving-art{animation:none!important;transform:none!important}}
