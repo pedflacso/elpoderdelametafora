@@ -187,3 +187,20 @@ body.trial-design-system #main .pdf-larva-ending{padding-bottom:2.5rem!important
 body.trial-design-system #main .pdf-larva-prompt img{position:static!important;transform:none!important;display:block!important;margin:0!important;max-width:100%!important}
 body.trial-design-system #main .pdf-larva-main-question em,body.trial-design-system #main .pdf-larva-prompt em{text-decoration:underline;text-decoration-color:#403b3c;text-underline-offset:.18em;text-decoration-thickness:.06em}
 body.trial-design-system #main #mariposa .pdf-native-contributions>.metaphor-contribution-caution{max-width:68ch!important;width:100%;box-sizing:border-box;margin:1.5rem auto 0!important}
+
+/* Ejes e indicación comparten flujo: no pueden cruzarse al hacer scroll. */
+body.trial-design-system #main .concept-progress-nav{position:relative!important;inset:auto!important;margin-block-end:1rem!important;transform:none!important}
+body.trial-design-system #main .crisalida-layer-instruction{position:relative!important;inset:auto!important;transform:none!important;translate:none!important;margin:0 auto 1.5rem!important;clear:both}
+
+/* Filminas acumulativas: cada papel conserva su superficie y se suma al anterior. */
+body.trial-design-system #main #crisalida .concept-card-stack{isolation:isolate;overflow:visible!important}
+body.trial-design-system #main #crisalida .crisalida-lamina.product-film{position:sticky;box-sizing:border-box;overflow:visible!important;border-radius:0!important;transform:none!important;translate:none!important}
+body.trial-design-system #main #crisalida .crisalida-lamina.product-film+.product-film{border-top:1px solid #84957a45!important}
+@media(prefers-reduced-motion:reduce){body.trial-design-system #main #crisalida .product-film{position:relative!important;top:auto!important}}
+
+/* Recuperar los dibujos que dan sentido a estas dos filminas. */
+body.trial-design-system #main #crisalida :is(#organizar,#dar-forma) .crisalida-lamina:first-child>.concept-layer-art{display:block!important;position:relative!important;inset:auto!important;width:min(100%,34rem)!important;height:auto!important;aspect-ratio:4/3;margin:1.5rem auto!important;opacity:1!important;transform:none!important;order:2}
+body.trial-design-system #main #crisalida :is(#organizar,#dar-forma) .crisalida-lamina:first-child{display:flex!important;flex-direction:column}
+body.trial-design-system #main #crisalida :is(#organizar,#dar-forma) .crisalida-lamina:first-child>.concept-layer-copy{order:1}
+body.trial-design-system #main #crisalida :is(#organizar,#dar-forma) .crisalida-lamina:first-child>.concept-layer-caption{order:3}
+body.trial-design-system #main #crisalida :is(#organizar,#dar-forma) .crisalida-lamina:first-child .concept-layer-part{font-size:clamp(.78rem,1vw,.95rem)!important;max-width:42%;padding:.3rem .45rem}
