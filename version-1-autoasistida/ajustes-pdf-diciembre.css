@@ -236,8 +236,13 @@ body.trial-design-system #main #entrada-hilos figure.oruga-branch-entrance{width
 body.trial-design-system #main #entrada-hilos figure.oruga-branch-entrance>*:not(.oruga-branch-stage){display:none!important}
 body.trial-design-system #main .oruga-branch-stage{position:absolute;inset:0;isolation:isolate;overflow:hidden}
 body.trial-design-system #main .oruga-branch-art{filter:grayscale(1) contrast(1.12)!important;position:absolute!important;left:0!important;top:36%!important;width:100%!important;height:auto!important;max-width:none!important;opacity:1!important;transform:none!important;z-index:0}
-body.trial-design-system #main .oruga-moving-art{position:absolute;inset:0;z-index:1;transform:translateX(4%)}
+body.trial-design-system #main .oruga-moving-art{position:absolute;inset:26% auto auto 0;width:60%;height:60%;z-index:1;transform:translateX(50%)}
 body.trial-design-system #main .oruga-moving-art canvas{display:block!important;width:100%!important;height:100%!important;object-fit:contain;position:static!important;background:transparent}
 body.trial-design-system #main .oruga-moving-art:has(canvas[data-playing=true]){animation:oruga-advance 3.067s linear both}
-@keyframes oruga-advance{from{transform:translateX(-7%)}to{transform:translateX(4%)}}
+@keyframes oruga-advance{from{transform:translateX(-100%)}to{transform:translateX(50%)}}
 @media(prefers-reduced-motion:reduce){body.trial-design-system #main .oruga-moving-art{animation:none!important;transform:none!important}}
+
+/* Ramas secundarias: profundidad discreta, sin competir con la oruga. */
+body.trial-design-system #main .oruga-branch-art.oruga-branch-upper{width:80%!important;left:2%!important;top:-5%!important;opacity:.3!important;transform:rotate(-7deg)!important}
+body.trial-design-system #main .oruga-branch-art.oruga-branch-lower{width:75%!important;left:20%!important;top:54%!important;opacity:.25!important;transform:rotate(5deg) scaleX(-1)!important}
+@media(prefers-reduced-motion:reduce){body.trial-design-system #main .oruga-moving-art{transform:translateX(50%)!important}}
