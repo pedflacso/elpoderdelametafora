@@ -228,8 +228,6 @@ body.trial-design-system #main #reencuentro>.comparison-infographic{margin-block
 
 body.trial-design-system #main #mariposa .pdf-native-contributions{max-width:90rem!important;width:100%!important;background:transparent!important}
 body.trial-design-system #main .pdf-mariposa-original{display:block!important;width:100%!important;max-width:100%!important;height:auto!important;object-fit:contain!important;background:transparent!important;border:0!important;box-shadow:none!important}
-body.trial-design-system #main .pdf-contributions-transcript{margin:1rem auto;max-width:68ch}
-body.trial-design-system #main .pdf-contributions-transcript>summary{min-height:2.75rem;cursor:pointer;color:#315b50}
 
 /* Entrada: ciclo original de oruga con canal alfa sobre rama a lápiz. */
 body.trial-design-system #main #entrada-hilos figure.oruga-branch-entrance{width:min(100%,64rem)!important;max-width:100%!important;height:auto!important;aspect-ratio:16/9;flex:none!important;min-height:0!important;overflow:visible!important}
@@ -280,3 +278,5 @@ body.trial-design-system #main .oruga-ecosystem>.oruga-moving-art{transform:tran
 
 body.trial-design-system #main .oruga-ecosystem-field{top:var(--oruga-field-top,0);height:var(--oruga-field-height,100%);mask-image:linear-gradient(to bottom,transparent,#000 1.5rem,#000 calc(100% - 1.5rem),transparent)}
 body.trial-design-system #main .oruga-ecosystem>.oruga-moving-art{top:var(--oruga-perch-top,43%)}
+
+body.trial-design-system #main .pdf-contributions-accessible{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;clip-path:inset(50%)!important;white-space:nowrap!important;border:0!important}
