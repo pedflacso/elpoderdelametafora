@@ -84,3 +84,106 @@ body.trial-design-system #main #caso .design-question-unified .design-question-c
 body.trial-design-system #main .pdf-phase-progress{overflow-wrap:anywhere}
 body.trial-design-system #main .pdf-phase-progress img{max-inline-size:100%!important}
 @media(max-width:28rem){body.trial-design-system #main .case-scenario-preview{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}body.trial-design-system #main .case-scenario-preview .case-preview-art{grid-column:1;grid-row:1}body.trial-design-system #main .case-scenario-preview .case-preview-copy{grid-column:1/-1;grid-row:2}body.trial-design-system #main .case-scenario-preview>img:last-child,body.trial-design-system #main .case-scenario-preview>.action-icon:last-child{grid-column:2;grid-row:1;justify-self:end}}
+
+/* El indicador se centra en el espacio de transición, como una sola invitación. */
+body.trial-design-system .pdf-scroll-space{justify-content:center!important}
+body.trial-design-system #entrada-hilos .pdf-scroll-space{left:0!important;right:0!important;inline-size:100%;box-sizing:border-box;padding-inline:1rem}
+
+body.trial-design-system #main .concept-progress-nav{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:clamp(.4rem,1.5vw,1rem)!important}
+body.trial-design-system #main .pdf-phase-progress{position:relative!important;isolation:isolate;z-index:0;opacity:1!important;visibility:visible!important;transform:none!important;clip-path:none!important;box-sizing:border-box;border:0;background:#eee7d0!important}
+body.trial-design-system #main .pdf-phase-progress:nth-child(1){background:#e9dfe7!important}
+body.trial-design-system #main .pdf-phase-progress:nth-child(2){background:#dce7e4!important}
+body.trial-design-system #main .pdf-phase-progress:before,body.trial-design-system #main .pdf-phase-progress:after{content:none!important;display:none!important}
+body.trial-design-system #main .pdf-phase-progress .crisalida-phase-icon{display:block;inline-size:3rem!important;block-size:3rem!important;width:3rem!important;height:3rem!important;flex:0 0 3rem!important;max-inline-size:100%;}
+
+body.trial-design-system #main #trial-larva-connection>figcaption{display:none!important}
+body.trial-design-system #main .concept-progress-nav{background:#e4eaca!important;isolation:isolate;z-index:10!important;padding:.5rem!important}
+body.trial-design-system #main .river-carousel-controls{opacity:1!important;visibility:visible!important;transform:none!important}
+body.trial-design-system #main .river-carousel-controls>button{background:#315b50!important;color:#ffffff!important;border:1px solid #315b50!important;opacity:1!important;visibility:visible!important;min-height:2.75rem!important;font:600 1rem/1.4 'Source Sans 3',Arial,sans-serif!important}
+body.trial-design-system #main .river-carousel-controls>button .activity-interaction-icon{filter:brightness(0) invert(1)!important}
+body.trial-design-system #main .river-carousel-controls>button:disabled{background:#e7eadd!important;color:#315b50!important;border-color:#9ba88d!important;opacity:1!important}
+body.trial-design-system #main .river-carousel-controls>button:disabled .activity-interaction-icon{filter:none!important}
+
+body.trial-design-system #main #caso .design-question-unified .design-question-card:not(.is-visible){opacity:0!important;visibility:hidden!important;pointer-events:none!important}
+body.trial-design-system #main #caso .design-question-unified .design-question-card.is-visible{opacity:1!important;visibility:visible!important}
+body.trial-design-system .pdf-scroll-instruction{display:flex!important;align-items:center!important;justify-content:center!important;gap:.75rem!important;line-height:1.45!important}
+body.trial-design-system .pdf-scroll-instruction .trial-scroll-cue{flex:0 0 2.75rem!important;inline-size:2.75rem!important;block-size:2.75rem!important;min-block-size:2.75rem!important;min-inline-size:2.75rem!important;margin:0!important}
+body.trial-design-system .pdf-scroll-instruction:before{content:none!important;display:none!important}
+body.trial-design-system .trial-scroll-cue:before,body.trial-design-system .trial-scroll-cue:after{content:none!important;display:none!important}
+body.trial-design-system .trial-scroll-cue.is-used{opacity:.65}
+
+/* Curaduría: encabezado y piezas arriba; gráfico y explicaciones en columnas independientes. */
+body.trial-design-system #main .trial-curation-readable{display:grid!important;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)!important;gap:clamp(1rem,3vw,2rem)!important;align-items:start;overflow:visible!important}
+body.trial-design-system #main .trial-curation-readable>:is(h4,.trial-curation-instruction,.curation-purpose,.curation-materials,.trial-eclosion-closing){grid-column:1/-1;position:relative!important;inset:auto!important;margin:0!important;min-inline-size:0;transform:none!important}
+body.trial-design-system #main .trial-curation-readable>.layer-curation-visual{grid-column:1;grid-row:5;position:sticky!important;top:calc(var(--reading-header-height) + 1rem)!important;width:100%!important;height:auto!important;margin:0!important;min-height:0!important;align-self:start;transform:none!important}
+body.trial-design-system #main .trial-curation-readable>.curation-diagram{grid-column:2;grid-row:5;position:relative!important;inset:auto!important;display:grid!important;gap:1rem!important;width:100%!important;padding:0!important;margin:0!important;list-style:none}
+body.trial-design-system #main .trial-curation-readable>.curation-diagram>li{position:relative!important;inset:auto!important;width:100%!important;height:auto!important;min-height:0!important;margin:0!important;transform:none!important;padding:1.25rem!important;box-sizing:border-box}
+body.trial-design-system #main .trial-curation-readable>.curation-materials{grid-row:4;padding:0!important}
+body.trial-design-system #main .trial-curation-readable>.trial-eclosion-closing{grid-row:6}
+body.trial-design-system #main .trial-curation-readable .material-tokens{display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem}
+body.trial-design-system #main .trial-curation-readable .material-tokens li{background:#d9e3cf!important;position:relative;isolation:isolate;color:#315b50!important}
+body.trial-design-system #main .trial-curation-readable .material-tokens li:nth-child(2){background:#eee7d0!important}
+body.trial-design-system #main .trial-curation-readable .material-tokens li:nth-child(3){background:#dce7e4!important}
+body.trial-design-system #main .trial-curation-readable .material-tokens li:nth-child(4){background:#e8e8dc!important}
+body.trial-design-system #main .curation-closing-context{display:block;font-family:'Source Sans 3',Arial,sans-serif!important;font-size:var(--product-body)!important;color:#315b50!important;line-height:1.5!important;margin-bottom:1rem}
+@media(max-width:50rem){body.trial-design-system #main .trial-curation-readable{grid-template-columns:minmax(0,1fr)!important}body.trial-design-system #main .trial-curation-readable>.layer-curation-visual{grid-column:1;grid-row:5;position:relative!important;top:auto!important;max-inline-size:18rem;margin-inline:auto!important}body.trial-design-system #main .trial-curation-readable>.curation-diagram{grid-column:1;grid-row:6}body.trial-design-system #main .trial-curation-readable>.trial-eclosion-closing{grid-row:7}}
+
+/* Las cuatro preguntas de Crisálida siguen los papeles y énfasis aportados. */
+body.trial-design-system #main .pdf-crisalida-question{mask-image:url('diseno-prueba/crisalida-pregunta-relacionar-ademas-de-una-imagen-o-un-nombre.webp');mask-size:100% 268.657%;mask-position:50% 53.835%;mask-repeat:no-repeat;max-inline-size:min(100%,68ch)!important;line-height:1.5!important;padding:clamp(1.25rem,3vw,2rem) clamp(1rem,3vw,2rem) clamp(1.75rem,4vw,2.75rem)!important;text-align:center!important;font-family:'Lora',Georgia,serif!important;font-weight:400!important}
+body.trial-design-system #main .pdf-crisalida-question>.stage-question-art{display:none!important}
+body.trial-design-system #main .pdf-question-highlight{color:#315b50!important;font-style:italic;font-weight:400;text-decoration:none!important;position:relative;display:inline;background-image:linear-gradient(176deg,transparent 58%,#29292a 62%,#29292a 76%,transparent 83%);background-position:0 100%;background-size:100% .25em;background-repeat:no-repeat;padding-bottom:.12em}
+body.trial-design-system #main .pdf-phase-progress{flex-direction:column!important;gap:.45rem!important;clip-path:polygon(1% 3%,99% 0,100% 96%,81% 98%,62% 96%,39% 100%,18% 97%,0 99%)!important;background-image:linear-gradient(#eee7d0df,#eee7d0df),url('diseno-prueba/papel-preguntas.webp')!important}
+body.trial-design-system #main .pdf-phase-progress:nth-child(1){background-image:linear-gradient(#e9dfe7df,#e9dfe7df),url('diseno-prueba/papel-preguntas.webp')!important}
+body.trial-design-system #main .pdf-phase-progress:nth-child(2){background-image:linear-gradient(#dce7e4df,#dce7e4df),url('diseno-prueba/papel-preguntas.webp')!important}
+body.trial-design-system #main .pdf-phase-progress:nth-child(3){background:#f0f1f3 url('diseno-prueba/papel-preguntas.webp')!important}
+body.trial-design-system #main #dar-forma .crisalida-lamina{background-color:#f0f1f3!important}
+body.trial-design-system #main .crisalida-layer-instruction{color:#6e4665!important;font-weight:650!important;line-height:1.45!important;padding:1rem!important}
+body.trial-design-system #main .crisalida-layer-instruction .trial-scroll-cue{block-size:4.5rem!important;min-block-size:4.5rem!important;inline-size:2.75rem!important}
+
+/* Larva y aportes finales: texto nativo con las tipografías del módulo, sin pinches. */
+body.trial-design-system #main .pdf-larva-map{max-inline-size:68rem;margin:2rem auto}
+body.trial-design-system #main .pdf-larva-main-question{font:400 calc(var(--product-body) + .125rem)/1.5 'Lora',Georgia,serif!important;text-align:center;color:#6e4665;background:#e8ecdc;padding:1.5rem;margin:0 1.5rem!important}
+body.trial-design-system #main .pdf-larva-main-question em,body.trial-design-system #main .pdf-larva-prompt em{color:#315b50;font-style:italic}
+body.trial-design-system #main .pdf-larva-map-paper{padding:clamp(1rem,3vw,2rem);background:linear-gradient(#fbfaf3cb,#fbfaf3cb),url('diseno-prueba/papel-preguntas.webp') center/cover}
+body.trial-design-system #main .pdf-larva-map-paper>h4{font:600 1.2rem/1.4 'Source Sans 3',Arial,sans-serif!important;font-style:italic!important;color:#6e4665;margin:0 0 1rem}
+body.trial-design-system #main .pdf-larva-activity{display:flex;flex-direction:column;align-items:center;text-align:center;line-height:1.5;color:#315b50;margin:0 auto 1rem}
+body.trial-design-system #main .pdf-larva-activity strong{font-size:1.2rem}
+body.trial-design-system #main .pdf-larva-sequence{display:grid;grid-template-columns:minmax(0,1fr) .7fr minmax(0,1.15fr) .7fr minmax(0,1fr);gap:.65rem;align-items:center}
+body.trial-design-system #main .pdf-larva-sequence article{min-inline-size:0;padding:1rem;clip-path:polygon(0 2%,100% 0,99% 97%,72% 99%,38% 97%,0 100%)}
+body.trial-design-system #main .pdf-larva-sequence h5{font:700 1.1rem/1.4 'Source Sans 3',Arial,sans-serif!important;margin:0 0 .3rem;color:inherit}
+body.trial-design-system #main .pdf-larva-sequence p{font-family:'Source Sans 3',Arial,sans-serif!important;line-height:1.5!important;margin:0}
+body.trial-design-system #main .pdf-larva-purpose{background:#cfdda4;color:#315b50}
+body.trial-design-system #main .pdf-larva-content{background:#e7d9a8;color:#6e4665;text-align:center}
+body.trial-design-system #main .pdf-larva-content h5:not(:first-child){margin-top:.75rem}
+body.trial-design-system #main .pdf-larva-feedback{background:#e4d9e2;color:#315b50}
+body.trial-design-system #main .pdf-larva-link{font-size:.9rem!important;color:#315b50;text-align:center}
+body.trial-design-system #main .pdf-larva-link span{display:block;font-size:2rem;line-height:1.1}
+body.trial-design-system #main .pdf-larva-ending{background:linear-gradient(#eff0f5d9,#eff0f5d9),url('diseno-prueba/papel-preguntas.webp') center/cover;padding:1.5rem;margin:0 1rem;clip-path:polygon(0 2%,99% 0,100% 95%,79% 97%,58% 96%,38% 100%,18% 97%,0 98%)}
+body.trial-design-system #main .pdf-larva-statement{font-family:'Lora',Georgia,serif!important;font-weight:600;color:#6e4665;text-align:center;margin:0 auto 1rem!important}
+body.trial-design-system #main .pdf-larva-prompt{display:grid;grid-template-columns:5rem minmax(0,1fr);align-items:center;gap:1rem}
+body.trial-design-system #main .pdf-larva-prompt img{inline-size:5rem;block-size:3rem;object-fit:contain}
+body.trial-design-system #main .pdf-larva-prompt p{font:400 calc(var(--product-body) + .125rem)/1.5 'Lora',Georgia,serif!important;color:#6e4665;text-align:center}
+body.trial-design-system #main #mariposa .pdf-native-contributions{max-width:68rem!important;margin:2rem auto!important;padding:1rem 0!important}
+body.trial-design-system #main #mariposa .pdf-native-contributions>h3{font:400 calc(var(--product-body) + .125rem)/1.5 'Lora',Georgia,serif!important;color:#6e4665!important;max-inline-size:68ch;padding:1.5rem;background:#f1f2ebcc}
+body.trial-design-system #main .pdf-native-contributions .metaphor-contribution-cards{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+body.trial-design-system #main .pdf-native-contributions .metaphor-contribution-cards article{background:#eee7d0 url('diseno-prueba/papel-preguntas.webp') center/cover!important;background-blend-mode:multiply;transform:none!important;box-shadow:none!important;border:0!important;border-radius:0!important;padding:1.5rem!important;clip-path:polygon(0 1%,99% 0,100% 97%,71% 99%,42% 97%,18% 100%,0 98%)}
+body.trial-design-system #main .pdf-native-contributions .metaphor-contribution-cards article:nth-child(2){background-color:#dce9ed!important}
+body.trial-design-system #main .pdf-native-contributions .metaphor-contribution-cards article:nth-child(3){background-color:#e9d6e4!important}
+body.trial-design-system #main .pdf-native-contributions .metaphor-contribution-cards article:before,body.trial-design-system #main .pdf-native-contributions .metaphor-contribution-cards article:after{content:none!important;display:none!important}
+body.trial-design-system #main .pdf-native-contributions .metaphor-contribution-cards h4{font:700 1.15rem/1.4 'Source Sans 3',Arial,sans-serif!important;color:#315b50!important;margin-bottom:1rem}
+body.trial-design-system #main .pdf-native-contributions .metaphor-contribution-cards p{font-family:'Source Sans 3',Arial,sans-serif!important;line-height:1.5!important;color:#315b50!important}
+body.trial-design-system #main .pdf-native-contributions .metaphor-contribution-caution{font:400 var(--product-body)/1.5 'Source Sans 3',Arial,sans-serif!important;color:#6e4665!important;background:#eff0f4 url('diseno-prueba/papel-preguntas.webp') center/cover!important;border:0!important;box-shadow:none!important;border-radius:0!important}
+@media(max-width:50rem){body.trial-design-system #main .pdf-larva-sequence{grid-template-columns:minmax(0,1fr)}body.trial-design-system #main .pdf-larva-link span{transform:rotate(90deg);margin:.5rem auto}body.trial-design-system #main .pdf-larva-main-question{margin:0!important}body.trial-design-system #main .pdf-larva-ending{margin:0}body.trial-design-system #main .pdf-larva-prompt{grid-template-columns:3rem minmax(0,1fr);gap:.5rem}body.trial-design-system #main .pdf-larva-prompt img{inline-size:3rem}body.trial-design-system #main .pdf-native-contributions .metaphor-contribution-cards{grid-template-columns:minmax(0,1fr)}}
+
+body.trial-design-system #main .pdf-native-contributions>h3 em{color:#315b50!important;font-style:italic}
+body.trial-design-system #main .trial-curation-readable>.curation-diagram>li{opacity:1!important;visibility:visible!important}
+
+body.trial-design-system #main #crisalida .pdf-crisalida-question>.stage-question-art{display:none!important}
+body.trial-design-system #main .pdf-scroll-instruction>.journey-instruction-icon{display:none!important}
+body.trial-design-system #main #reencuentro .trial-curation-readable>.curation-purpose{width:min(100%,68ch)!important;max-width:68ch!important;margin-inline:auto!important}
+body.trial-design-system #main #reencuentro .trial-curation-readable>.curation-diagram{grid-template-columns:minmax(0,1fr)!important}
+body.trial-design-system #main #reencuentro .trial-curation-readable>.curation-diagram>li{grid-column:1!important;grid-row:auto!important}
+body.trial-design-system #main .pdf-larva-ending{padding-bottom:2.5rem!important}
+body.trial-design-system #main .pdf-larva-prompt img{position:static!important;transform:none!important;display:block!important;margin:0!important;max-width:100%!important}
+body.trial-design-system #main .pdf-larva-main-question em,body.trial-design-system #main .pdf-larva-prompt em{text-decoration:underline;text-decoration-color:#403b3c;text-underline-offset:.18em;text-decoration-thickness:.06em}
+body.trial-design-system #main #mariposa .pdf-native-contributions>.metaphor-contribution-caution{max-width:68ch!important;width:100%;box-sizing:border-box;margin:1.5rem auto 0!important}
