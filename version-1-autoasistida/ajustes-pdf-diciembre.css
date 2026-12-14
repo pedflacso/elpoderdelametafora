@@ -210,3 +210,9 @@ body.trial-design-system #main .six-scroll-hint.pdf-scroll-instruction{width:100
 body.trial-design-system #main .six-scroll-hint .six-scroll-copy{min-width:0;flex:0 1 auto}
 body.trial-design-system #main .six-scroll-hint>.trial-scroll-cue{order:2;flex-shrink:0!important}
 @media(min-width:64rem){body.trial-design-system #main .six-scroll-hint .six-scroll-copy{white-space:nowrap}}
+
+/* Cierre de Relacionar: sin altura vacía de pantalla completa. */
+body.trial-design-system #main #organizar .pdf-compact-question-film{min-height:0!important;min-block-size:0!important;margin-block-end:clamp(1rem,3vw,2rem)!important;padding-block:clamp(1.25rem,3vw,2rem)!important}
+body.trial-design-system #main #organizar .pdf-compact-question-film .concept-stack-label{margin-block-end:1rem!important}
+body.trial-design-system #main #organizar .pdf-compact-question-film .pdf-scroll-space{justify-content:center!important;min-height:4rem;margin-block:1rem 0;padding:0}
+body.trial-design-system #main #organizar .pdf-compact-question-film .pdf-scroll-space .trial-scroll-cue{inline-size:2.5rem!important;block-size:4rem!important;min-block-size:4rem!important;min-inline-size:2.5rem!important;flex-basis:2.5rem!important}
