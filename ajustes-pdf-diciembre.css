@@ -225,3 +225,8 @@ body.trial-design-system #main .case-scenario-gateway>p.pdf-scenario-scroll-righ
 body.trial-design-system #main .reflection-note-entry>.note-linked-actions{display:flex!important;justify-content:center!important;width:100%!important;margin-inline:auto!important}
 body.trial-design-system #main #reencuentro>.curation-case-summary{margin-block:1.5rem!important}
 body.trial-design-system #main #reencuentro>.comparison-infographic{margin-block-end:clamp(2rem,5vw,4rem)!important}
+
+body.trial-design-system #main #mariposa .pdf-native-contributions{max-width:90rem!important;width:100%!important;background:transparent!important}
+body.trial-design-system #main .pdf-mariposa-original{display:block!important;width:100%!important;max-width:100%!important;height:auto!important;object-fit:contain!important;background:transparent!important;border:0!important;box-shadow:none!important}
+body.trial-design-system #main .pdf-contributions-transcript{margin:1rem auto;max-width:68ch}
+body.trial-design-system #main .pdf-contributions-transcript>summary{min-height:2.75rem;cursor:pointer;color:#315b50}
