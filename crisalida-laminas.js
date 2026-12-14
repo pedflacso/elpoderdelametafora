@@ -11,6 +11,7 @@
    const closing=first.cloneNode(true);closing.classList.add('lamina-naming-question');
    closing.querySelectorAll('[id]').forEach(el=>el.removeAttribute('id'));
    closing.querySelector('.concept-stack-body').replaceChildren(question);
+   const write=document.createElement('button');write.type='button';write.className='notebook-entry';write.dataset.notePage='ideas';write.dataset.noteEntry='personal:association-note';write.setAttribute('aria-haspopup','dialog');write.setAttribute('aria-controls','my-notes');write.textContent='Escribir en mi cuaderno';closing.querySelector('.concept-stack-body').append(write);
    closing.querySelector('.concept-layer-copy>.naming-guiding-question')?.remove();
    closing.querySelector('.concept-stack-title').textContent='Una pregunta para seguir pensando';
    closing.dataset.layerSide='left';first.closest('.concept-card-stack').append(closing);
