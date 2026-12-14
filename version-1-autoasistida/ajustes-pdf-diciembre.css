@@ -267,3 +267,16 @@ body.trial-design-system #main .oruga-ecosystem>.oruga-moving-art{width:38%;heig
 body.trial-design-system #main .oruga-ecosystem>.oruga-ecosystem-backdrop{top:-24%!important;left:-24%!important;opacity:.3!important}
 body.trial-design-system #main .oruga-ecosystem>.oruga-ecosystem-middle{width:148%!important;height:148%!important;left:-28%!important;top:-3%!important;opacity:.24!important;transform:rotate(-8deg) scaleX(-1)!important;z-index:-1}
 body.trial-design-system #main .oruga-ecosystem>.oruga-moving-art canvas{opacity:.65;filter:grayscale(1) contrast(.78) blur(.035rem)}
+
+/* Fondo de borde a borde; capas sincronizadas con los fotogramas de la oruga. */
+body.trial-design-system #main #entrada-hilos{overflow:visible!important;border-radius:0!important}
+body.trial-design-system #main .oruga-ecosystem-field{position:absolute;left:var(--oruga-field-left,0);top:0;width:var(--oruga-field-width,100%);height:100%;overflow:clip!important;isolation:isolate;background:#d9e2c8;pointer-events:none}
+body.trial-design-system #main .oruga-ecosystem-field>.oruga-branch-art{opacity:.48!important;filter:grayscale(1) contrast(.85) blur(.055rem)!important}
+body.trial-design-system #main .oruga-ecosystem-field>.oruga-ecosystem-backdrop{opacity:calc(.3 * var(--oruga-layer-one,0))!important;filter:grayscale(1) blur(.12rem)!important}
+body.trial-design-system #main .oruga-ecosystem-field>.oruga-ecosystem-middle{opacity:calc(.28 * var(--oruga-layer-two,0))!important;filter:grayscale(1) blur(.08rem)!important}
+body.trial-design-system #main .oruga-ecosystem>.oruga-moving-art{transform:translateX(155%)}
+@keyframes oruga-advance{from{transform:translateX(-100%)}to{transform:translateX(155%)}}
+@media(prefers-reduced-motion:reduce){body.trial-design-system #main .oruga-ecosystem>.oruga-moving-art{transform:translateX(155%)!important}}
+
+body.trial-design-system #main .oruga-ecosystem-field{top:var(--oruga-field-top,0);height:var(--oruga-field-height,100%);mask-image:linear-gradient(to bottom,transparent,#000 1.5rem,#000 calc(100% - 1.5rem),transparent)}
+body.trial-design-system #main .oruga-ecosystem>.oruga-moving-art{top:var(--oruga-perch-top,43%)}
