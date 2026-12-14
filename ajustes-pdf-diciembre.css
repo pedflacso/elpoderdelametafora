@@ -220,3 +220,8 @@ body.trial-design-system #main #organizar .pdf-compact-question-film .pdf-scroll
 /* La invitación a investigar lleva el scroll al extremo derecho. */
 body.trial-design-system #main .case-scenario-gateway>p.pdf-scenario-scroll-right{display:flex!important;align-items:center!important;gap:1rem!important;text-align:left!important;max-inline-size:75ch!important;margin-inline:auto!important}
 body.trial-design-system #main .case-scenario-gateway>p.pdf-scenario-scroll-right>.trial-scroll-cue{order:2;flex-shrink:0!important;inline-size:2.75rem!important;block-size:4.5rem!important;min-block-size:4.5rem!important}
+
+/* La escritura cierra la investigación con una acción centrada. */
+body.trial-design-system #main .reflection-note-entry>.note-linked-actions{display:flex!important;justify-content:center!important;width:100%!important;margin-inline:auto!important}
+body.trial-design-system #main #reencuentro>.curation-case-summary{margin-block:1.5rem!important}
+body.trial-design-system #main #reencuentro>.comparison-infographic{margin-block-end:clamp(2rem,5vw,4rem)!important}
