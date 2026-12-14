@@ -133,3 +133,18 @@ body.trial-design-system #main .analogy-sequence-arrow{font-size:1.5rem!importan
 @media(max-width:30rem){body.trial-design-system #main .analogy-illustrated>li{grid-template-columns:minmax(0,1fr) 1.25rem minmax(0,1fr)!important;gap:.25rem}body.trial-design-system #main .analogy-vignette{padding:.25rem!important}}
 
 body.trial-design-system #main .concept-stack-drawing-reading:empty{display:none!important}
+
+/* La lectura permanece estable; solo se animan los recursos que explican algo. */
+body.trial-design-system #crisalida{overflow-anchor:none}
+body.trial-design-system #crisalida .concept-stack-card{--layer-shift:0px!important;--copy-shift:0px!important;--stack-drift:0px!important}
+body.trial-design-system #crisalida :is(.concept-layer-copy,.concept-layer-art,.concept-layer-caption){translate:none!important;transform:none!important;transition:none!important}
+body.trial-design-system #main .stage-question-paper{isolation:isolate}
+body.trial-design-system #main .relation-learning-diagram{position:relative;display:grid;grid-template-columns:minmax(5rem,1fr) minmax(0,2fr);gap:1.5rem;align-items:center;margin:1.5rem 0 0;padding:1rem;min-inline-size:0;background:#fbfaf344}
+body.trial-design-system #main .relation-diagram-center{display:grid;justify-items:center;gap:.5rem;text-align:center;color:#6e4665;font-family:'Lora',Georgia,serif}
+body.trial-design-system #main .relation-diagram-center img{inline-size:3.5rem;block-size:8rem;object-fit:contain;opacity:.75}
+body.trial-design-system #main .relation-diagram-threads{position:absolute;inset:0;inline-size:100%;block-size:100%;z-index:0;pointer-events:none}
+body.trial-design-system #main .relation-diagram-actions{position:relative;list-style:none;display:grid;gap:1.5rem;padding:0;margin:0;z-index:1;min-inline-size:0}
+body.trial-design-system #main .relation-diagram-actions li{background:#fbfaf3c9;padding:.6rem .75rem;color:#315b50;font-size:var(--product-body);line-height:1.45;clip-path:polygon(1% 2%,100% 0,99% 94%,78% 98%,53% 96%,24% 100%,0 96%)}
+body.trial-design-system #main #crisalida .has-learning-diagram>.concept-layer-art{opacity:.12!important}
+@media(max-width:30rem){body.trial-design-system #main .relation-learning-diagram{gap:.75rem;padding:.5rem;grid-template-columns:5rem minmax(0,1fr)}body.trial-design-system #main .relation-diagram-actions li{padding:.5rem}}
+body.trial-design-system #main #crisalida .has-learning-diagram>.concept-layer-art{display:none!important}
