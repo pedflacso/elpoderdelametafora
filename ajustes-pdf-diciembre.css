@@ -316,3 +316,10 @@ body.trial-design-system #main #comparison .comparison-fact:nth-child(1) .route-
 body.trial-design-system #main #comparison .comparison-fact:nth-child(2) .route-reading-paper{--journey-fill:#dcebe4!important;background-color:#dcebe4!important}
 body.trial-design-system #main #comparison .comparison-fact:nth-child(3) .route-reading-paper{--journey-fill:#dce9ef!important;background-color:#dce9ef!important}
 body.trial-design-system #main #comparison .comparison-fact:nth-child(4) .route-reading-paper{--journey-fill:#eaddeb!important;background-color:#eaddeb!important}
+
+/* Una única lamparita sobre papel para señalar ideas del recorrido. */
+body.trial-design-system #main .curation-idea>.module-idea-icon{width:clamp(3rem,5vw,4.25rem)!important;min-width:0!important;height:auto!important;flex:0 0 auto;object-fit:contain!important;transform:none!important;filter:none!important;box-shadow:none!important;background:transparent!important}
+body.trial-design-system #main .module-idea-marker{display:inline-flex;align-items:center;justify-content:center;width:3rem!important;min-width:3rem!important;height:auto!important;background:transparent!important}
+body.trial-design-system #main .module-idea-marker>.module-idea-icon{display:block!important;width:100%!important;height:auto!important;object-fit:contain!important;transform:none!important;filter:none!important}
+body.trial-design-system #main .curation-idea>div{min-width:0}
+@media(max-width:40rem){body.trial-design-system #main .curation-idea{gap:.75rem!important}}
