@@ -323,3 +323,7 @@ body.trial-design-system #main .module-idea-marker{display:inline-flex;align-ite
 body.trial-design-system #main .module-idea-marker>.module-idea-icon{display:block!important;width:100%!important;height:auto!important;object-fit:contain!important;transform:none!important;filter:none!important}
 body.trial-design-system #main .curation-idea>div{min-width:0}
 @media(max-width:40rem){body.trial-design-system #main .curation-idea{gap:.75rem!important}}
+
+/* La tapa se abre al llegar visualmente a la caja, antes de quedar abierta. */
+body.trial-design-system #main #caso .restored-lid-motion .design-box-lid{transform-origin:50% 55%!important;transform:translate(calc((1 - var(--box-lid-opening,0))*8%),calc((1 - var(--box-lid-opening,0))*18%)) scale(calc(1.1 - var(--box-lid-opening,0)*.1),calc(.28 + var(--box-lid-opening,0)*.72))!important;transition:none!important;will-change:transform}
+@media(prefers-reduced-motion:reduce){body.trial-design-system #main #caso .restored-lid-motion .design-box-lid{transform:none!important;will-change:auto}}
