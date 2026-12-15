@@ -1,0 +1,392 @@
+[
+  {
+    "width": 360,
+    "sections": [
+      {
+        "sel": "#entrada-hilos",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#larva",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#organizar",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#dar-forma",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": ".expedition-example",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#caso",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": ".design-question-unified",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#reencuentro",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#mariposa",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": ".pdf-native-contributions",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#tu-objeto",
+        "overflow": false,
+        "small": []
+      }
+    ],
+    "zoom": {
+      "overflow": false,
+      "scroll": 360
+    },
+    "errors": []
+  },
+  {
+    "width": 390,
+    "sections": [
+      {
+        "sel": "#entrada-hilos",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#larva",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#organizar",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#dar-forma",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": ".expedition-example",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#caso",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": ".design-question-unified",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#reencuentro",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#mariposa",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": ".pdf-native-contributions",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#tu-objeto",
+        "overflow": false,
+        "small": []
+      }
+    ],
+    "zoom": {
+      "overflow": false,
+      "scroll": 390
+    },
+    "errors": []
+  },
+  {
+    "width": 768,
+    "sections": [
+      {
+        "sel": "#entrada-hilos",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#larva",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#organizar",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#dar-forma",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": ".expedition-example",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#caso",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": ".design-question-unified",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#reencuentro",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#mariposa",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": ".pdf-native-contributions",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#tu-objeto",
+        "overflow": false,
+        "small": []
+      }
+    ],
+    "zoom": {
+      "overflow": false,
+      "scroll": 768
+    },
+    "errors": []
+  },
+  {
+    "width": 1024,
+    "sections": [
+      {
+        "sel": "#entrada-hilos",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#larva",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#organizar",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#dar-forma",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": ".expedition-example",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#caso",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": ".design-question-unified",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#reencuentro",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#mariposa",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": ".pdf-native-contributions",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#tu-objeto",
+        "overflow": false,
+        "small": []
+      }
+    ],
+    "zoom": {
+      "overflow": false,
+      "scroll": 1024
+    },
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "sections": [
+      {
+        "sel": "#entrada-hilos",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#larva",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#organizar",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#dar-forma",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": ".expedition-example",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#caso",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": ".design-question-unified",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#reencuentro",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#mariposa",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": ".pdf-native-contributions",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#tu-objeto",
+        "overflow": false,
+        "small": []
+      }
+    ],
+    "zoom": {
+      "overflow": false,
+      "scroll": 1440
+    },
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "sections": [
+      {
+        "sel": "#entrada-hilos",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#larva",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#organizar",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#dar-forma",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": ".expedition-example",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#caso",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": ".design-question-unified",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#reencuentro",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#mariposa",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": ".pdf-native-contributions",
+        "overflow": false,
+        "small": []
+      },
+      {
+        "sel": "#tu-objeto",
+        "overflow": false,
+        "small": []
+      }
+    ],
+    "zoom": {
+      "overflow": false,
+      "scroll": 1920
+    },
+    "errors": []
+  }
+]
