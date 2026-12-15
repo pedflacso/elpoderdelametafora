@@ -302,3 +302,11 @@ body.trial-design-system #main .pdf-contributions-accessible{position:absolute!i
 
 @media(max-width:64rem){body.trial-design-system #main .six-scroll-hint .six-scroll-copy{white-space:normal!important}}
 @media(max-width:64rem){body.trial-design-system #main #caso .design-question-unified .design-question-card:nth-child(n){transition:none!important;animation:none!important}}
+/* Investigación con voces: se conserva la escala inmersiva y se suaviza la paleta. */
+body.trial-design-system #main #comparison :is(.route-scene img,.route-inline-scene){filter:saturate(.35) contrast(.94)!important}
+body.trial-design-system #main #comparison .route-scene img.is-current,body.trial-design-system #main #comparison .route-inline-scene{opacity:.9!important}
+body.trial-design-system #main #comparison .route-scene img:not(.is-current){opacity:0!important}
+body.trial-design-system #main #comparison .route-reading-paper{--journey-fill:#f3efe2!important;background-color:#f3efe2!important;border:0!important;box-shadow:none!important}
+body.trial-design-system #main #comparison .route-reading-paper h5{color:#315b50!important;background:transparent!important}
+body.trial-design-system #main #comparison .route-reading-paper p{color:#263c30!important;background:transparent!important;box-shadow:none!important;backdrop-filter:none!important}
+body.trial-design-system #main #comparison .comparison-fact-icon{background:transparent!important;box-shadow:none!important}
