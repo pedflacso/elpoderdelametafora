@@ -280,3 +280,25 @@ body.trial-design-system #main .oruga-ecosystem-field{top:var(--oruga-field-top,
 body.trial-design-system #main .oruga-ecosystem>.oruga-moving-art{top:var(--oruga-perch-top,43%)}
 
 body.trial-design-system #main .pdf-contributions-accessible{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;clip-path:inset(50%)!important;white-space:nowrap!important;border:0!important}
+/* Lectura móvil del gráfico: los mismos textos y papeles, apilados y legibles. */
+@media(max-width:64rem){
+ body.trial-design-system #main .pdf-native-contributions>.pdf-mariposa-original{display:none!important}
+ body.trial-design-system #main .pdf-contributions-accessible{position:relative!important;width:100%!important;height:auto!important;padding:0!important;margin:0!important;overflow:visible!important;clip:auto!important;clip-path:none!important;white-space:normal!important}
+ body.trial-design-system #main .pdf-contributions-accessible>h3{font:400 1.2rem/1.45 'Lora',Georgia,serif!important;color:#6e4665!important;text-align:center;margin:0 auto 1.5rem!important;max-width:28ch}
+ body.trial-design-system #main .pdf-contributions-accessible>h3 em{color:#315b50}
+ body.trial-design-system #main .pdf-contributions-accessible .metaphor-contribution-cards{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:1rem!important}
+ body.trial-design-system #main .pdf-contributions-accessible .metaphor-contribution-cards article{min-height:0!important;padding:1.25rem!important}
+ body.trial-design-system #main .pdf-contributions-accessible .metaphor-contribution-cards h4{font-size:1.1rem!important;line-height:1.4!important}
+ body.trial-design-system #main .pdf-contributions-accessible p{font-size:1rem!important;line-height:1.5!important}
+ body.trial-design-system #main #caso .design-question-unified .blackbox-core{display:flex!important;flex-direction:column!important;height:auto!important;gap:1rem!important;padding:1rem!important;position:relative!important;top:auto!important}
+ body.trial-design-system #main #caso .design-question-unified .blackbox-core>p.journey-instruction{order:0;width:100%!important}
+ body.trial-design-system #main #caso .design-question-unified .design-question-controls{order:1;width:100%!important}
+ body.trial-design-system #main #caso .design-question-unified .design-question-illustration{order:2;position:relative!important;inset:auto!important;width:min(70%,12rem)!important;height:8rem!important;align-self:center;margin:0!important}
+ body.trial-design-system #main #caso .design-question-unified .design-question-stack{order:3;display:flex!important;flex-direction:column!important;position:relative!important;inset:auto!important;width:100%!important;height:auto!important;gap:1rem!important;min-width:0!important}
+ body.trial-design-system #main #caso .design-question-unified .design-question-card{position:relative!important;inset:auto!important;width:100%!important;max-width:100%!important;min-width:0!important;transform:none!important;box-sizing:border-box!important;margin:0!important;flex:none!important}
+ body.trial-design-system #main #caso .design-question-unified .design-question-card h4.stage-question-paper{font-size:1.125rem!important;line-height:1.45!important;min-width:0!important;width:100%!important}
+ body.trial-design-system #main #caso .design-question-unified .design-question-card .case-question-detail p{font-size:1rem!important;line-height:1.5!important}
+}
+
+@media(max-width:64rem){body.trial-design-system #main .six-scroll-hint .six-scroll-copy{white-space:normal!important}}
+@media(max-width:64rem){body.trial-design-system #main #caso .design-question-unified .design-question-card:nth-child(n){transition:none!important;animation:none!important}}
