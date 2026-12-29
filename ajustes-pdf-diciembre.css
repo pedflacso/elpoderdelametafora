@@ -327,3 +327,11 @@ body.trial-design-system #main .curation-idea>div{min-width:0}
 /* La tapa se abre al llegar visualmente a la caja, antes de quedar abierta. */
 body.trial-design-system #main #caso .restored-lid-motion .design-box-lid{transform-origin:50% 55%!important;transform:translate(calc((1 - var(--box-lid-opening,0))*8%),calc((1 - var(--box-lid-opening,0))*18%)) scale(calc(1.1 - var(--box-lid-opening,0)*.1),calc(.28 + var(--box-lid-opening,0)*.72))!important;transition:none!important;will-change:transform}
 @media(prefers-reduced-motion:reduce){body.trial-design-system #main #caso .restored-lid-motion .design-box-lid{transform:none!important;will-change:auto}}
+/* Entrada en celular: el texto desplegado ocupa su altura real y el scroll va después. */
+@media(max-width:56rem){
+ body.trial-design-system #main #entrada-hilos{height:auto!important;min-height:0!important}
+ body.trial-design-system #main #entrada-hilos .entrance-scene{position:relative!important;inset:auto!important;height:auto!important;min-height:0!important;max-height:none!important;display:flex!important;flex-direction:column!important;gap:1rem!important;padding-block:1rem!important}
+ body.trial-design-system #main #entrada-hilos .entrance-listening-card{position:relative!important;inset:auto!important;transform:none!important;translate:none!important;width:100%!important;max-width:100%!important;height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;opacity:1!important;visibility:visible!important;pointer-events:auto!important;box-sizing:border-box!important}
+ body.trial-design-system #main #entrada-hilos .entrance-listening-card details{max-height:none!important;overflow:visible!important}
+ body.trial-design-system #main #entrada-hilos .entrance-scene>.pdf-scroll-space{position:relative!important;inset:auto!important;transform:none!important;translate:none!important;flex:none!important;order:10;align-self:center;width:100%!important;margin:1rem auto 0!important;padding:.75rem 1rem!important;min-height:5rem!important;clear:both}
+}
