@@ -348,3 +348,14 @@ body.trial-design-system #main .case-redesign-invitation{text-align:center;margi
 body.trial-design-system #main .case-redesign-actions{display:flex;justify-content:center;margin:1rem 0 0}
 body.trial-design-system #main .case-redesign-actions>.notebook-entry{display:inline-flex;align-items:center;justify-content:center;gap:.75rem;max-width:100%;min-height:3rem;padding:.75rem 1.2rem;background:#e9dce5!important;color:#603c54!important;border:1px solid #a7879d!important;border-radius:2rem;font:600 1rem/1.4 'Source Sans 3',Arial,sans-serif;text-align:center;white-space:normal;box-sizing:border-box}
 body.trial-design-system #main .case-redesign-actions>.notebook-entry:before{content:'';width:2.75rem;height:2rem;flex:0 0 2.75rem;background:url('imagenes-responsive/scrap/mano-escritura.webp') center/contain no-repeat}
+/* Mesa de trabajo: el laboratorio de fuentes se presenta sobre el fondo aprobado. */
+body.trial-design-system #main #caso-al-rediseno{width:100%;max-width:none;margin:clamp(1.5rem,4vw,3rem) auto;padding:clamp(1.75rem,5vw,4.5rem) clamp(1rem,3vw,2rem);box-sizing:border-box;isolation:isolate;background:#e7ead8 url('diseno-prueba/mesa-laboratorio-fuentes-1672.webp') center/cover no-repeat}
+body.trial-design-system #main #caso-al-rediseno>:is(h3,p,.case-redesign-story,.case-redesign-actions){width:100%;max-width:36rem;margin-inline:auto!important;box-sizing:border-box}
+body.trial-design-system #main #caso-al-rediseno>h3,body.trial-design-system #main #caso-al-rediseno>p:not(.case-redesign-question){padding:.65rem .9rem;background:#fbfaf3e8}
+body.trial-design-system #main #caso-al-rediseno>.case-redesign-story{background:linear-gradient(#f5efdfed,#f5efdfed),url('diseno-prueba/papel-preguntas.webp') center/cover}
+body.trial-design-system #main #caso-al-rediseno>.case-redesign-actions{margin-top:1rem}
+@media(max-width:64rem){body.trial-design-system #main #caso-al-rediseno{background-image:url('diseno-prueba/mesa-laboratorio-fuentes-1024.webp')}}
+@media(max-width:48rem){
+ body.trial-design-system #main #caso-al-rediseno{padding:1.5rem 1rem;background-color:#e7ead8;background-image:url('diseno-prueba/mesa-laboratorio-fuentes-640.webp'),linear-gradient(#e7ead8,#eee9dc);background-position:center top,center;background-size:100% auto,100% 100%;background-repeat:no-repeat}
+ body.trial-design-system #main #caso-al-rediseno>.case-redesign-story{padding:1rem 1rem 1.5rem}
+}
