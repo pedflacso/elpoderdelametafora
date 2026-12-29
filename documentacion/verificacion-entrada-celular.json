@@ -1,0 +1,443 @@
+[
+  {
+    "width": 360,
+    "entry": {
+      "position": "relative",
+      "gap": 36
+    },
+    "checks": [
+      {
+        "selector": "#entrada-hilos",
+        "overflow": false
+      },
+      {
+        "selector": "#larva",
+        "overflow": false
+      },
+      {
+        "selector": "#organizar",
+        "overflow": false
+      },
+      {
+        "selector": "#dar-forma",
+        "overflow": false
+      },
+      {
+        "selector": ".expedition-example",
+        "overflow": false
+      },
+      {
+        "selector": "#caso",
+        "overflow": false
+      },
+      {
+        "selector": ".design-question-unified",
+        "overflow": false
+      },
+      {
+        "selector": "#reencuentro",
+        "overflow": false
+      },
+      {
+        "selector": "#comparison",
+        "overflow": false
+      },
+      {
+        "selector": "#mariposa",
+        "overflow": false
+      },
+      {
+        "selector": "#tu-objeto",
+        "overflow": false
+      }
+    ],
+    "dialogs": [
+      [
+        {
+          "id": "case-lab-dialog",
+          "inViewport": true
+        }
+      ]
+    ],
+    "zoomOverflow": false,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "entry": {
+      "position": "relative",
+      "gap": 36
+    },
+    "checks": [
+      {
+        "selector": "#entrada-hilos",
+        "overflow": false
+      },
+      {
+        "selector": "#larva",
+        "overflow": false
+      },
+      {
+        "selector": "#organizar",
+        "overflow": false
+      },
+      {
+        "selector": "#dar-forma",
+        "overflow": false
+      },
+      {
+        "selector": ".expedition-example",
+        "overflow": false
+      },
+      {
+        "selector": "#caso",
+        "overflow": false
+      },
+      {
+        "selector": ".design-question-unified",
+        "overflow": false
+      },
+      {
+        "selector": "#reencuentro",
+        "overflow": false
+      },
+      {
+        "selector": "#comparison",
+        "overflow": false
+      },
+      {
+        "selector": "#mariposa",
+        "overflow": false
+      },
+      {
+        "selector": "#tu-objeto",
+        "overflow": false
+      }
+    ],
+    "dialogs": [
+      [
+        {
+          "id": "case-lab-dialog",
+          "inViewport": true
+        }
+      ]
+    ],
+    "zoomOverflow": false,
+    "errors": []
+  },
+  {
+    "width": 430,
+    "entry": {
+      "position": "relative",
+      "gap": 36
+    },
+    "checks": [
+      {
+        "selector": "#entrada-hilos",
+        "overflow": false
+      },
+      {
+        "selector": "#larva",
+        "overflow": false
+      },
+      {
+        "selector": "#organizar",
+        "overflow": false
+      },
+      {
+        "selector": "#dar-forma",
+        "overflow": false
+      },
+      {
+        "selector": ".expedition-example",
+        "overflow": false
+      },
+      {
+        "selector": "#caso",
+        "overflow": false
+      },
+      {
+        "selector": ".design-question-unified",
+        "overflow": false
+      },
+      {
+        "selector": "#reencuentro",
+        "overflow": false
+      },
+      {
+        "selector": "#comparison",
+        "overflow": false
+      },
+      {
+        "selector": "#mariposa",
+        "overflow": false
+      },
+      {
+        "selector": "#tu-objeto",
+        "overflow": false
+      }
+    ],
+    "dialogs": [
+      [
+        {
+          "id": "case-lab-dialog",
+          "inViewport": true
+        }
+      ]
+    ],
+    "zoomOverflow": false,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "entry": {
+      "position": "relative",
+      "gap": 36
+    },
+    "checks": [
+      {
+        "selector": "#entrada-hilos",
+        "overflow": false
+      },
+      {
+        "selector": "#larva",
+        "overflow": false
+      },
+      {
+        "selector": "#organizar",
+        "overflow": false
+      },
+      {
+        "selector": "#dar-forma",
+        "overflow": false
+      },
+      {
+        "selector": ".expedition-example",
+        "overflow": false
+      },
+      {
+        "selector": "#caso",
+        "overflow": false
+      },
+      {
+        "selector": ".design-question-unified",
+        "overflow": false
+      },
+      {
+        "selector": "#reencuentro",
+        "overflow": false
+      },
+      {
+        "selector": "#comparison",
+        "overflow": false
+      },
+      {
+        "selector": "#mariposa",
+        "overflow": false
+      },
+      {
+        "selector": "#tu-objeto",
+        "overflow": false
+      }
+    ],
+    "dialogs": [
+      [
+        {
+          "id": "case-lab-dialog",
+          "inViewport": true
+        }
+      ]
+    ],
+    "zoomOverflow": false,
+    "errors": []
+  },
+  {
+    "width": 1024,
+    "entry": {
+      "position": "absolute",
+      "gap": -128
+    },
+    "checks": [
+      {
+        "selector": "#entrada-hilos",
+        "overflow": false
+      },
+      {
+        "selector": "#larva",
+        "overflow": false
+      },
+      {
+        "selector": "#organizar",
+        "overflow": false
+      },
+      {
+        "selector": "#dar-forma",
+        "overflow": false
+      },
+      {
+        "selector": ".expedition-example",
+        "overflow": false
+      },
+      {
+        "selector": "#caso",
+        "overflow": false
+      },
+      {
+        "selector": ".design-question-unified",
+        "overflow": false
+      },
+      {
+        "selector": "#reencuentro",
+        "overflow": false
+      },
+      {
+        "selector": "#comparison",
+        "overflow": false
+      },
+      {
+        "selector": "#mariposa",
+        "overflow": false
+      },
+      {
+        "selector": "#tu-objeto",
+        "overflow": false
+      }
+    ],
+    "dialogs": [
+      [
+        {
+          "id": "case-lab-dialog",
+          "inViewport": true
+        }
+      ]
+    ],
+    "zoomOverflow": false,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "entry": {
+      "position": "absolute",
+      "gap": -128
+    },
+    "checks": [
+      {
+        "selector": "#entrada-hilos",
+        "overflow": false
+      },
+      {
+        "selector": "#larva",
+        "overflow": false
+      },
+      {
+        "selector": "#organizar",
+        "overflow": false
+      },
+      {
+        "selector": "#dar-forma",
+        "overflow": false
+      },
+      {
+        "selector": ".expedition-example",
+        "overflow": false
+      },
+      {
+        "selector": "#caso",
+        "overflow": false
+      },
+      {
+        "selector": ".design-question-unified",
+        "overflow": false
+      },
+      {
+        "selector": "#reencuentro",
+        "overflow": false
+      },
+      {
+        "selector": "#comparison",
+        "overflow": false
+      },
+      {
+        "selector": "#mariposa",
+        "overflow": false
+      },
+      {
+        "selector": "#tu-objeto",
+        "overflow": false
+      }
+    ],
+    "dialogs": [
+      [
+        {
+          "id": "case-lab-dialog",
+          "inViewport": true
+        }
+      ]
+    ],
+    "zoomOverflow": false,
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "entry": {
+      "position": "absolute",
+      "gap": -128
+    },
+    "checks": [
+      {
+        "selector": "#entrada-hilos",
+        "overflow": false
+      },
+      {
+        "selector": "#larva",
+        "overflow": false
+      },
+      {
+        "selector": "#organizar",
+        "overflow": false
+      },
+      {
+        "selector": "#dar-forma",
+        "overflow": false
+      },
+      {
+        "selector": ".expedition-example",
+        "overflow": false
+      },
+      {
+        "selector": "#caso",
+        "overflow": false
+      },
+      {
+        "selector": ".design-question-unified",
+        "overflow": false
+      },
+      {
+        "selector": "#reencuentro",
+        "overflow": false
+      },
+      {
+        "selector": "#comparison",
+        "overflow": false
+      },
+      {
+        "selector": "#mariposa",
+        "overflow": false
+      },
+      {
+        "selector": "#tu-objeto",
+        "overflow": false
+      }
+    ],
+    "dialogs": [
+      [
+        {
+          "id": "case-lab-dialog",
+          "inViewport": true
+        }
+      ]
+    ],
+    "zoomOverflow": false,
+    "errors": []
+  }
+]
