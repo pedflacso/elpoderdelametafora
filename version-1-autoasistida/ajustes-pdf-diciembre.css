@@ -335,3 +335,16 @@ body.trial-design-system #main #caso .restored-lid-motion .design-box-lid{transf
  body.trial-design-system #main #entrada-hilos .entrance-listening-card details{max-height:none!important;overflow:visible!important}
  body.trial-design-system #main #entrada-hilos .entrance-scene>.pdf-scroll-space{position:relative!important;inset:auto!important;transform:none!important;translate:none!important;flex:none!important;order:10;align-self:center;width:100%!important;margin:1rem auto 0!important;padding:.75rem 1rem!important;min-height:5rem!important;clear:both}
 }
+
+/* El cierre vuelve al trabajo práctico de la docente y lleva la metáfora a una decisión. */
+body.trial-design-system #main .case-redesign{position:relative;margin:clamp(1.5rem,4vw,3rem) auto;padding:clamp(1rem,3vw,2rem);max-width:74ch;min-width:0;color:#263c30;scroll-margin-top:calc(var(--reading-header-height,5rem) + 1rem)}
+body.trial-design-system #main .case-redesign>h3{font-family:'Source Sans 3',Arial,sans-serif;color:#315b50;margin:0 0 1rem;line-height:1.35}
+body.trial-design-system #main .case-redesign p{font-size:var(--product-body,1rem);line-height:1.5}
+body.trial-design-system #main .case-redesign-story{margin:1.25rem 0;padding:clamp(1rem,3vw,1.6rem) clamp(1rem,3vw,1.5rem) 1.75rem;background:linear-gradient(#f1eadbe8,#f1eadbe8),url('diseno-prueba/papel-preguntas.webp') center/cover;clip-path:polygon(0 1%,23% 0,52% 1%,78% 0,100% 1%,100% 97%,88% 98%,75% 97%,62% 100%,48% 98%,33% 99%,19% 97%,6% 99%,0 97%)}
+body.trial-design-system #main .case-redesign-story>h4{color:#6e4665;font-family:'Lora',Georgia,serif;font-size:1.15rem;line-height:1.4;margin:0 0 .75rem}
+body.trial-design-system #main .case-redesign-story>p:last-child{margin-bottom:0}
+body.trial-design-system #main .case-redesign-question{margin:1.5rem auto 1rem!important;text-align:center!important;max-width:100%!important;font-size:calc(var(--product-body,1rem) + .125rem)!important;line-height:1.5!important}
+body.trial-design-system #main .case-redesign-invitation{text-align:center;margin:.75rem 0}
+body.trial-design-system #main .case-redesign-actions{display:flex;justify-content:center;margin:1rem 0 0}
+body.trial-design-system #main .case-redesign-actions>.notebook-entry{display:inline-flex;align-items:center;justify-content:center;gap:.75rem;max-width:100%;min-height:3rem;padding:.75rem 1.2rem;background:#e9dce5!important;color:#603c54!important;border:1px solid #a7879d!important;border-radius:2rem;font:600 1rem/1.4 'Source Sans 3',Arial,sans-serif;text-align:center;white-space:normal;box-sizing:border-box}
+body.trial-design-system #main .case-redesign-actions>.notebook-entry:before{content:'';width:2.75rem;height:2rem;flex:0 0 2.75rem;background:url('imagenes-responsive/scrap/mano-escritura.webp') center/contain no-repeat}
